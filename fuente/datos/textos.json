@@ -4,76 +4,87 @@
   "Menu",
   "Carte",
   "Speisekarte",
-  "Menù"
+  "Menù",
+  "Carta"
  ],
  "book": [
   "Reservar",
   "Book",
   "Réserver",
   "Reservieren",
-  "Prenota"
+  "Prenota",
+  "Reservar"
  ],
  "visit": [
   "Cómo llegar",
   "Find us",
   "Nous trouver",
   "Anfahrt",
-  "Dove siamo"
+  "Dove siamo",
+  "Com arribar"
  ],
  "bookTable": [
   "Reservar mesa",
   "Book a table",
   "Réserver une table",
   "Tisch reservieren",
-  "Prenota un tavolo"
+  "Prenota un tavolo",
+  "Reservar taula"
  ],
  "seeMenu": [
   "Ver la carta",
   "See the menu",
   "Voir la carte",
   "Speisekarte ansehen",
-  "Vedi il menù"
+  "Vedi il menù",
+  "Veure la carta"
  ],
  "food": [
   "Comida",
   "Food",
   "Plats",
   "Speisen",
-  "Cucina"
+  "Cucina",
+  "Menjar"
  ],
  "wines": [
   "Vinos",
   "Wines",
   "Vins",
   "Weine",
-  "Vini"
+  "Vini",
+  "Vins"
  ],
  "cocktails": [
   "Cócteles",
   "Cocktails",
   "Cocktails",
   "Cocktails",
-  "Cocktail"
+  "Cocktail",
+  "Còctels"
  ],
  "contains": [
   "Contiene",
   "Contains",
   "Contient",
   "Enthält",
-  "Contiene"
+  "Contiene",
+  "Conté"
  ],
  "psm": [
   "Según mercado",
   "Market price",
   "Prix du marché",
   "Tagespreis",
-  "Prezzo di mercato"
+  "Prezzo di mercato",
+  "Segons mercat"
  ],
  "pp": [
   "p. p.",
   "p.p.",
   "p. p.",
   "p. P.",
+  "p. p.",
   "p. p."
  ],
  "add": [
@@ -81,609 +92,696 @@
   "Add to my list",
   "Ajouter à ma liste",
   "Zu meiner Liste hinzufügen",
-  "Aggiungi alla mia lista"
+  "Aggiungi alla mia lista",
+  "Afegir a la meva llista"
  ],
  "pick": [
   "Mi lista",
   "My list",
   "Ma liste",
   "Meine Liste",
-  "La mia lista"
+  "La mia lista",
+  "La meva llista"
  ],
  "pickHelp": [
   "Enséñala al camarero al pedir. No envía nada a cocina.",
   "Show it to your waiter when ordering: dish names are in Spanish. Nothing is sent to the kitchen.",
   "Montrez-la au serveur : les noms des plats sont en espagnol. Rien n’est envoyé en cuisine.",
   "Zeig sie beim Bestellen dem Kellner: Die Gerichte stehen auf Spanisch. Es wird nichts an die Küche gesendet.",
-  "Mostrala al cameriere: i nomi dei piatti sono in spagnolo. Non viene inviato nulla in cucina."
+  "Mostrala al cameriere: i nomi dei piatti sono in spagnolo. Non viene inviato nulla in cucina.",
+  "Mostra-la al cambrer en demanar. No envia res a la cuina."
  ],
  "empty": [
   "Aún no has elegido nada. Toca + junto a un plato para añadirlo.",
   "Nothing here yet. Tap + next to a dish to add it.",
   "Votre liste est vide. Touchez + à côté d’un plat pour l’ajouter.",
   "Noch nichts ausgewählt. Tippe auf + neben einem Gericht.",
-  "Non hai ancora scelto nulla. Tocca + accanto a un piatto per aggiungerlo."
+  "Non hai ancora scelto nulla. Tocca + accanto a un piatto per aggiungerlo.",
+  "Encara no has triat res. Toca + al costat d’un plat per afegir-lo."
  ],
  "total": [
   "Total aproximado",
   "Approximate total",
   "Total approximatif",
   "Ungefähre Summe",
-  "Totale indicativo"
+  "Totale indicativo",
+  "Total aproximat"
  ],
  "plusPsm": [
   "más platos según mercado",
   "plus market-price dishes",
   "plus les plats au prix du marché",
   "zuzüglich Gerichte zum Tagespreis",
-  "più i piatti a prezzo di mercato"
+  "più i piatti a prezzo di mercato",
+  "més plats segons mercat"
  ],
  "clear": [
   "Vaciar lista",
   "Clear list",
   "Vider la liste",
   "Liste leeren",
-  "Svuota la lista"
+  "Svuota la lista",
+  "Buidar la llista"
  ],
  "close": [
   "Cerrar",
   "Close",
   "Fermer",
   "Schließen",
-  "Chiudi"
+  "Chiudi",
+  "Tancar"
  ],
  "photosH": [
   "La terraza, la mesa y el mar",
   "The terrace, the table and the sea",
   "La terrasse, la table et la mer",
   "Terrasse, Tisch und Meer",
-  "La terrazza, la tavola e il mare"
+  "La terrazza, la tavola e il mare",
+  "La terrassa, la taula i la mar"
  ],
  "date": [
   "Día",
   "Day",
   "Jour",
   "Tag",
-  "Giorno"
+  "Giorno",
+  "Dia"
  ],
  "people": [
   "Personas",
   "People",
   "Personnes",
   "Personen",
-  "Persone"
+  "Persone",
+  "Persones"
  ],
  "lunch": [
   "Mediodía",
   "Lunch",
   "Midi",
   "Mittag",
-  "Pranzo"
+  "Pranzo",
+  "Migdia"
  ],
  "dinner": [
   "Noche",
   "Dinner",
   "Soir",
   "Abend",
-  "Cena"
+  "Cena",
+  "Vespre"
  ],
  "name": [
   "Nombre",
   "Name",
   "Nom",
   "Name",
-  "Nome"
+  "Nome",
+  "Nom"
  ],
  "request": [
   "Petición",
   "Special request",
   "Demande",
   "Wunsch",
-  "Richiesta"
+  "Richiesta",
+  "Petició"
  ],
  "ask": [
   "Pedir reserva",
   "Request booking",
   "Demander la réservation",
   "Reservierung anfragen",
-  "Richiedi prenotazione"
+  "Richiedi prenotazione",
+  "Demanar reserva"
  ],
  "address": [
   "Dirección",
   "Address",
   "Adresse",
   "Adresse",
-  "Indirizzo"
+  "Indirizzo",
+  "Adreça"
  ],
  "hours": [
   "Horario",
   "Hours",
   "Horaires",
   "Öffnungszeiten",
-  "Orari"
+  "Orari",
+  "Horari"
  ],
  "hoursV": [
   "Todos los días, de 11:00 a 23:00. Fuera de temporada, confirma por teléfono.",
   "Every day, 11:00 to 23:00. Out of season, please call to check.",
   "Tous les jours, de 11 h 00 à 23 h 00. Hors saison, vérifiez par téléphone.",
   "Täglich 11:00 bis 23:00 Uhr. In der Nebensaison bitte telefonisch nachfragen.",
-  "Tutti i giorni, dalle 11:00 alle 23:00. Fuori stagione, conferma per telefono."
+  "Tutti i giorni, dalle 11:00 alle 23:00. Fuori stagione, conferma per telefono.",
+  "Cada dia, d’11:00 a 23:00. Fora de temporada, confirma-ho per telèfon."
  ],
  "phone": [
   "Teléfono",
   "Phone",
   "Téléphone",
   "Telefon",
-  "Telefono"
+  "Telefono",
+  "Telèfon"
  ],
  "online": [
   "Correo y redes",
   "Email and social",
   "E-mail et réseaux",
   "E-Mail und Social Media",
-  "Email e social"
+  "Email e social",
+  "Correu i xarxes"
  ],
  "directions": [
   "Abrir en el mapa",
   "Open in maps",
   "Ouvrir sur la carte",
   "In Karten öffnen",
-  "Apri nella mappa"
+  "Apri nella mappa",
+  "Obrir al mapa"
  ],
  "call": [
   "Llamar",
   "Call",
   "Appeler",
   "Anrufen",
-  "Chiama"
+  "Chiama",
+  "Trucar"
  ],
  "introH": [
   "Paralia significa playa en griego. La nuestra es Cala Blanca.",
   "Paralia means beach in Greek. Ours is Cala Blanca.",
   "Paralia signifie plage en grec. La nôtre est Cala Blanca.",
   "Paralia heißt Strand auf Griechisch. Unserer ist Cala Blanca.",
-  "Paralia significa spiaggia in greco. La nostra è Cala Blanca."
+  "Paralia significa spiaggia in greco. La nostra è Cala Blanca.",
+  "Paralia vol dir platja en grec. La nostra és Cala Blanca."
  ],
  "introP": [
   "Arroces para compartir, pescado a la plancha y cócteles de la casa, con las mesas a unos pasos del agua.",
   "Rice dishes to share, grilled fish and house cocktails, at tables a few steps from the water.",
   "Des riz à partager, du poisson grillé et des cocktails maison, à quelques pas de l’eau.",
   "Reisgerichte zum Teilen, gegrillter Fisch und hauseigene Cocktails, nur wenige Schritte vom Wasser.",
-  "Risi da condividere, pesce alla piastra e cocktail della casa, a pochi passi dall’acqua."
+  "Risi da condividere, pesce alla piastra e cocktail della casa, a pochi passi dall’acqua.",
+  "Arrossos per compartir, peix a la planxa i còctels de la casa, amb les taules a unes passes de l’aigua."
  ],
  "lead": [
   "Cocina mediterránea en una terraza junto al agua, en Cala Blanca, Menorca.",
   "Mediterranean cooking on a waterside terrace in Cala Blanca, Menorca.",
   "Cuisine méditerranéenne sur une terrasse au bord de l’eau, à Cala Blanca, Minorque.",
   "Mediterrane Küche auf einer Terrasse am Wasser, in Cala Blanca auf Menorca.",
-  "Cucina mediterranea su una terrazza in riva all’acqua, a Cala Blanca, Minorca."
+  "Cucina mediterranea su una terrazza in riva all’acqua, a Cala Blanca, Minorca.",
+  "Cuina mediterrània en una terrassa vora l’aigua, a Cala Blanca, Menorca."
  ],
  "visitH": [
   "En la playa de Cala Blanca",
   "On the beach at Cala Blanca",
   "Sur la plage de Cala Blanca",
   "Am Strand von Cala Blanca",
-  "Sulla spiaggia di Cala Blanca"
+  "Sulla spiaggia di Cala Blanca",
+  "A la platja de Cala Blanca"
  ],
  "sunToday": [
   "Hoy el sol se pone a las {t}",
   "Sunset today is at {t}",
   "Aujourd’hui, le soleil se couche à {t}",
   "Sonnenuntergang heute um {t} Uhr",
-  "Oggi il sole tramonta alle {t}"
+  "Oggi il sole tramonta alle {t}",
+  "Avui el sol es pon a les {t}"
  ],
  "sunDay": [
   "Ese día el sol se pone a las {t}.",
   "Sunset that day is at {t}.",
   "Ce jour-là, le soleil se couche à {t}.",
   "Sonnenuntergang an diesem Tag um {t} Uhr.",
-  "Quel giorno il sole tramonta alle {t}."
+  "Quel giorno il sole tramonta alle {t}.",
+  "Aquell dia el sol es pon a les {t}."
  ],
  "demo": [
   "Demo de la nueva web. Las reservas aún no funcionan.",
   "Demo of the new website. Bookings don’t work yet.",
   "Démo du nouveau site. Les réservations ne fonctionnent pas encore.",
   "Demo der neuen Website. Reservierungen funktionieren noch nicht.",
-  "Demo del nuovo sito. Le prenotazioni non funzionano ancora."
+  "Demo del nuovo sito. Le prenotazioni non funzionano ancora.",
+  "Demo del nou web. Les reserves encara no funcionen."
  ],
  "skip": [
   "Saltar al contenido",
   "Skip to content",
   "Aller au contenu",
   "Zum Inhalt springen",
-  "Vai al contenuto"
+  "Vai al contenuto",
+  "Anar al contingut"
  ],
  "h1": [
   "Arroces y cócteles a pie de cala",
   "Paella and cocktails by the sea",
   "Paella, riz et cocktails au bord de l’eau",
   "Paella, Reis und Cocktails direkt am Meer",
-  "Paella, riso e cocktail in riva al mare"
+  "Paella, riso e cocktail in riva al mare",
+  "Arrossos i còctels vora la mar"
  ],
  "langL": [
   "Idioma",
   "Language",
   "Langue",
   "Sprache",
-  "Lingua"
+  "Lingua",
+  "Idioma"
  ],
  "mainNav": [
   "Principal",
   "Main",
   "Principale",
   "Hauptmenü",
-  "Principale"
+  "Principale",
+  "Principal"
  ],
  "quick": [
   "Accesos rápidos",
   "Quick actions",
   "Accès rapides",
   "Schnellzugriff",
-  "Accesso rapido"
+  "Accesso rapido",
+  "Accessos ràpids"
  ],
  "specH": [
   "Lo que se viene a comer",
   "What people come for",
   "Les incontournables",
   "Unsere Klassiker",
-  "I nostri classici"
+  "I nostri classici",
+  "Allò que es ve a menjar"
  ],
  "sp1": [
   "Arroces",
   "Paella and rice",
   "Paella et riz",
   "Paella und Reis",
-  "Paella e riso"
+  "Paella e riso",
+  "Arrossos"
  ],
  "sp2": [
   "Pescados",
   "Fish",
   "Poissons",
   "Fisch",
-  "Pesce"
+  "Pesce",
+  "Peix"
  ],
  "sp3": [
   "Cócteles",
   "Cocktails",
   "Cocktails",
   "Cocktails",
-  "Cocktail"
+  "Cocktail",
+  "Còctels"
  ],
  "sp1d": [
   "Marinera, de verduras, arroz negro o de langosta. Desde dos personas.",
   "Seafood, vegetable, black rice or lobster. For two or more.",
   "Marinière, aux légumes, riz noir ou à la langouste. Dès deux personnes.",
   "Mit Meeresfrüchten, Gemüse, schwarzer Reis oder Languste. Ab zwei Personen.",
-  "Ai frutti di mare, di verdure, riso nero o all’aragosta. Da due persone."
+  "Ai frutti di mare, di verdure, riso nero o all’aragosta. Da due persone.",
+  "Marinera, de verdures, arròs negre o de llagosta. Des de dues persones."
  ],
  "sp2d": [
   "Lubina, calamar o gamba roja de Menorca, a la plancha.",
   "Sea bass, squid or Menorcan red prawns, all grilled.",
   "Bar, calamar ou crevettes rouges de Minorque, grillés.",
   "Wolfsbarsch, Tintenfisch oder rote Garnelen aus Menorca, gegrillt.",
-  "Branzino, calamaro o gambero rosso di Minorca, alla piastra."
+  "Branzino, calamaro o gambero rosso di Minorca, alla piastra.",
+  "Llobarro, calamar o gamba vermella de Menorca, a la planxa."
  ],
  "sp3d": [
   "Los clásicos y cinco creaciones de la casa.",
   "The classics and five house creations.",
   "Les classiques et cinq créations maison.",
   "Klassiker und fünf eigene Kreationen.",
-  "I classici e cinque creazioni della casa."
+  "I classici e cinque creazioni della casa.",
+  "Els clàssics i cinc creacions de la casa."
  ],
  "sunP": [
   "Al elegir día en la reserva verás a qué hora atardece.",
   "Pick a day when booking and you’ll see its sunset time.",
   "En choisissant votre jour, vous verrez l’heure du coucher du soleil.",
   "Wähle beim Reservieren einen Tag und du siehst, wann die Sonne untergeht.",
-  "Scegliendo il giorno della prenotazione vedrai l’ora del tramonto."
+  "Scegliendo il giorno della prenotazione vedrai l’ora del tramonto.",
+  "En triar el dia de la reserva veuràs a quina hora es pon el sol."
  ],
  "sunS": [
   "El atardecer en Cala Blanca",
   "Sunset in Cala Blanca",
   "Coucher de soleil à Cala Blanca",
   "Sonnenuntergang in Cala Blanca",
-  "Tramonto a Cala Blanca"
+  "Tramonto a Cala Blanca",
+  "La posta de sol a Cala Blanca"
  ],
  "sunTag": [
   "atardecer",
   "sunset",
   "coucher",
   "Abendsonne",
-  "tramonto"
+  "tramonto",
+  "posta de sol"
  ],
  "reviews": [
   "Leer opiniones en Google",
   "Read reviews on Google",
   "Lire les avis sur Google",
   "Bewertungen auf Google lesen",
-  "Leggi le recensioni su Google"
+  "Leggi le recensioni su Google",
+  "Llegir opinions a Google"
  ],
  "bookHelp": [
   "Dinos cuándo quieres venir. La mesa no está reservada hasta que el restaurante te lo confirme.",
   "Tell us when you’d like to come. Your table isn’t booked until the restaurant confirms.",
   "Dites-nous quand vous souhaitez venir. La table n’est réservée qu’après confirmation du restaurant.",
   "Sag uns, wann du kommen möchtest. Der Tisch ist erst reserviert, wenn das Restaurant bestätigt.",
-  "Dicci quando vuoi venire. Il tavolo è prenotato solo dopo la conferma del ristorante."
+  "Dicci quando vuoi venire. Il tavolo è prenotato solo dopo la conferma del ristorante.",
+  "Digues-nos quan vols venir. La taula no està reservada fins que el restaurant t’ho confirmi."
  ],
  "slotsEx": [
   "En esta demo las horas son un ejemplo.",
   "Times are examples in this demo.",
   "Dans cette démo, les horaires sont des exemples.",
   "Die Uhrzeiten in dieser Demo sind Beispiele.",
-  "In questa demo gli orari sono un esempio."
+  "In questa demo gli orari sono un esempio.",
+  "En aquesta demo les hores són un exemple."
  ],
  "service": [
   "Servicio",
   "Meal",
   "Service",
   "Mahlzeit",
-  "Servizio"
+  "Servizio",
+  "Servei"
  ],
  "hour": [
   "Hora deseada",
   "Preferred time",
   "Heure souhaitée",
   "Gewünschte Uhrzeit",
-  "Orario desiderato"
+  "Orario desiderato",
+  "Hora desitjada"
  ],
  "contact": [
   "Teléfono o correo",
   "Phone or email",
   "Téléphone ou e-mail",
   "Telefon oder E-Mail",
-  "Telefono o email"
+  "Telefono o email",
+  "Telèfon o correu"
  ],
  "less": [
   "Quitar una persona",
   "Remove one person",
   "Retirer une personne",
   "Eine Person weniger",
-  "Togli una persona"
+  "Togli una persona",
+  "Treure una persona"
  ],
  "more": [
   "Añadir una persona",
   "Add one person",
   "Ajouter une personne",
   "Eine Person mehr",
-  "Aggiungi una persona"
+  "Aggiungi una persona",
+  "Afegir una persona"
  ],
  "noSlots": [
   "Ya no quedan horas para ese servicio. Elige otro servicio u otro día.",
   "No times left for that meal. Pick another meal or day.",
   "Plus d’horaires pour ce service. Choisissez un autre service ou jour.",
   "Für diese Mahlzeit gibt es keine Uhrzeiten mehr. Wähle eine andere oder einen anderen Tag.",
-  "Non ci sono più orari per questo servizio. Scegli un altro servizio o giorno."
+  "Non ci sono più orari per questo servizio. Scegli un altro servizio o giorno.",
+  "Ja no queden hores per a aquest servei. Tria un altre servei o un altre dia."
  ],
  "eDate": [
   "Elige un día a partir de hoy.",
   "Pick today or a later day.",
   "Choisissez aujourd’hui ou un jour ultérieur.",
   "Wähle heute oder einen späteren Tag.",
-  "Scegli oggi o un giorno successivo."
+  "Scegli oggi o un giorno successivo.",
+  "Tria un dia a partir d’avui."
  ],
  "eTime": [
   "Elige una hora.",
   "Pick a time.",
   "Choisissez une heure.",
   "Wähle eine Uhrzeit.",
-  "Scegli un orario."
+  "Scegli un orario.",
+  "Tria una hora."
  ],
  "eName": [
   "Escribe tu nombre.",
   "Enter your name.",
   "Indiquez votre nom.",
   "Gib deinen Namen ein.",
-  "Scrivi il tuo nome."
+  "Scrivi il tuo nome.",
+  "Escriu el teu nom."
  ],
  "eContact": [
   "Escribe un teléfono con prefijo o un correo válido.",
   "Enter a phone number with country code or a valid email.",
   "Indiquez un téléphone avec indicatif ou un e-mail valide.",
   "Gib eine Telefonnummer mit Vorwahl oder eine gültige E-Mail ein.",
-  "Scrivi un telefono con prefisso o un’email valida."
+  "Scrivi un telefono con prefisso o un’email valida.",
+  "Escriu un telèfon amb prefix o un correu vàlid."
  ],
  "doneH": [
   "Solicitud preparada",
   "Request ready",
   "Demande prête",
   "Anfrage bereit",
-  "Richiesta pronta"
+  "Richiesta pronta",
+  "Sol·licitud preparada"
  ],
  "doneDemo": [
   "Es una demo: no se ha enviado nada. Este es el mensaje que recibiría el restaurante, siempre en español:",
   "This is a demo: nothing was sent. This is the message the restaurant would receive, always in Spanish:",
   "Ceci est une démo : rien n’a été envoyé. Voici le message que recevrait le restaurant, toujours en espagnol :",
   "Dies ist eine Demo: Es wurde nichts gesendet. Diese Nachricht bekäme das Restaurant, immer auf Spanisch:",
-  "Questa è una demo: nulla è stato inviato. Questo è il messaggio che riceverebbe il ristorante, sempre in spagnolo:"
+  "Questa è una demo: nulla è stato inviato. Questo è il messaggio che riceverebbe il ristorante, sempre in spagnolo:",
+  "És una demo: no s’ha enviat res. Aquest és el missatge que rebria el restaurant, sempre en castellà:"
  ],
  "doneReal": [
   "Envía el mensaje para completar la solicitud. La mesa no está reservada hasta que el restaurante te responda.",
   "Send the message to complete your request. Your table isn’t booked until the restaurant replies.",
   "Envoyez le message pour terminer votre demande. La table n’est réservée qu’après réponse du restaurant.",
   "Sende die Nachricht ab, um die Anfrage abzuschließen. Der Tisch ist erst reserviert, wenn das Restaurant antwortet.",
-  "Invia il messaggio per completare la richiesta. Il tavolo è prenotato solo quando il ristorante risponde."
+  "Invia il messaggio per completare la richiesta. Il tavolo è prenotato solo quando il ristorante risponde.",
+  "Envia el missatge per completar la sol·licitud. La taula no està reservada fins que el restaurant et respongui."
  ],
  "sendMsg": [
   "Abrir el mensaje",
   "Open the message",
   "Ouvrir le message",
   "Nachricht öffnen",
-  "Apri il messaggio"
+  "Apri il messaggio",
+  "Obrir el missatge"
  ],
  "faqH": [
   "Antes de venir",
   "Before you come",
   "Avant de venir",
   "Vor deinem Besuch",
-  "Prima di venire"
+  "Prima di venire",
+  "Abans de venir"
  ],
  "q1": [
   "¿Cuántas personas hacen falta para un arroz?",
   "How many people do you need for a paella?",
   "Combien de personnes pour une paella ?",
   "Ab wie vielen Personen gibt es Paella?",
-  "Quante persone servono per una paella?"
+  "Quante persone servono per una paella?",
+  "Quantes persones calen per a un arròs?"
  ],
  "a1": [
   "Dos como mínimo. El precio de la carta es por persona.",
   "At least two. The price on the menu is per person.",
   "Deux au minimum. Le prix indiqué est par personne.",
   "Ab zwei Personen. Der Preis auf der Karte gilt pro Person.",
-  "Almeno due. Il prezzo indicato è a persona."
+  "Almeno due. Il prezzo indicato è a persona.",
+  "Dues com a mínim. El preu de la carta és per persona."
  ],
  "q2": [
   "¿Hay platos para niños?",
   "Is there food for children?",
   "Y a-t-il des plats pour enfants ?",
   "Gibt es Kindergerichte?",
-  "Ci sono piatti per bambini?"
+  "Ci sono piatti per bambini?",
+  "Hi ha plats per a infants?"
  ],
  "a2": [
   "Sí: hamburguesa, espaguetis a la boloñesa o pollo empanado con patatas.",
   "Yes: a burger, spaghetti bolognese or breaded chicken with chips.",
   "Oui : hamburger, spaghettis à la bolognaise ou poulet pané avec frites.",
   "Ja: Burger, Spaghetti Bolognese oder paniertes Hähnchen mit Pommes.",
-  "Sì: hamburger, spaghetti alla bolognese o pollo impanato con patatine."
+  "Sì: hamburger, spaghetti alla bolognese o pollo impanato con patatine.",
+  "Sí: hamburguesa, espaguetis a la bolonyesa o pollastre arrebossat amb patates."
  ],
  "q3": [
   "¿Y si tengo alergia o soy celíaco?",
   "What if I have an allergy or coeliac disease?",
   "Et si j’ai une allergie ou une maladie cœliaque ?",
   "Was ist bei Allergien oder Zöliakie?",
-  "E se ho un’allergia o sono celiaco?"
+  "E se ho un’allergia o sono celiaco?",
+  "I si tinc al·lèrgia o som celíac?"
  ],
  "a3": [
   "Avísanos al reservar y confírmalo con el personal antes de pedir. Varios platos de la carta llevan gluten.",
   "Tell us when booking and check with the staff before ordering. Several dishes on the menu contain gluten.",
   "Prévenez-nous à la réservation et vérifiez avec le personnel avant de commander. Plusieurs plats contiennent du gluten.",
   "Sag uns bei der Reservierung Bescheid und frag vor der Bestellung beim Personal nach. Mehrere Gerichte enthalten Gluten.",
-  "Avvisaci quando prenoti e verifica con il personale prima di ordinare. Diversi piatti contengono glutine."
+  "Avvisaci quando prenoti e verifica con il personale prima di ordinare. Diversi piatti contengono glutine.",
+  "Avisa’ns en reservar i confirma-ho amb el personal abans de demanar. Diversos plats de la carta porten gluten."
  ],
  "q4": [
   "¿Se puede pagar con tarjeta?",
   "Can I pay by card?",
   "Peut-on payer par carte ?",
   "Kann ich mit Karte zahlen?",
-  "Si può pagare con carta?"
+  "Si può pagare con carta?",
+  "Es pot pagar amb targeta?"
  ],
  "a4": [
   "Sí, con Visa y Mastercard.",
   "Yes, Visa and Mastercard.",
   "Oui, Visa et Mastercard.",
   "Ja, mit Visa und Mastercard.",
-  "Sì, con Visa e Mastercard."
+  "Sì, con Visa e Mastercard.",
+  "Sí, amb Visa i Mastercard."
  ],
  "search": [
   "Buscar un plato, vino o cóctel",
   "Search dishes, wines or cocktails",
   "Chercher un plat, un vin ou un cocktail",
   "Gericht, Wein oder Cocktail suchen",
-  "Cerca un piatto, un vino o un cocktail"
+  "Cerca un piatto, un vino o un cocktail",
+  "Cercar un plat, vi o còctel"
  ],
  "noRes": [
   "No hay resultados. Prueba con otra palabra.",
   "No results. Try another word.",
   "Aucun résultat. Essayez un autre mot.",
   "Keine Treffer. Versuche ein anderes Wort.",
-  "Nessun risultato. Prova con un’altra parola."
+  "Nessun risultato. Prova con un’altra parola.",
+  "No hi ha resultats. Prova amb una altra paraula."
  ],
  "found": [
   "Resultados: {n}",
   "Results: {n}",
   "Résultats : {n}",
   "Treffer: {n}",
-  "Risultati: {n}"
+  "Risultati: {n}",
+  "Resultats: {n}"
  ],
  "allergy": [
   "¿Alergia o intolerancia? Dilo siempre al personal antes de pedir. Aquí ves los alérgenos que marca la carta; puede haber otros o trazas.",
   "Allergy or intolerance? Always tell the staff before ordering. We show the allergens marked on the menu; there may be others or traces.",
   "Allergie ou intolérance ? Prévenez toujours le personnel avant de commander. Nous affichons les allergènes indiqués sur la carte ; d’autres ou des traces sont possibles.",
   "Allergie oder Unverträglichkeit? Sag dem Personal vor der Bestellung immer Bescheid. Hier stehen die auf der Karte markierten Allergene; andere oder Spuren sind möglich.",
-  "Allergia o intolleranza? Avvisa sempre il personale prima di ordinare. Qui vedi gli allergeni indicati nel menù; possono essercene altri o tracce."
+  "Allergia o intolleranza? Avvisa sempre il personale prima di ordinare. Qui vedi gli allergeni indicati nel menù; possono essercene altri o tracce.",
+  "Al·lèrgia o intolerància? Digues-ho sempre al personal abans de demanar. Aquí veus els al·lèrgens que marca la carta; n’hi pot haver d’altres o traces."
  ],
  "noAl": [
   "Alérgenos sin indicar: pregunta al personal",
   "Allergens not stated: ask the staff",
   "Allergènes non indiqués : demandez au personnel",
   "Allergene nicht angegeben: Personal fragen",
-  "Allergeni non indicati: chiedi al personale"
+  "Allergeni non indicati: chiedi al personale",
+  "Al·lèrgens sense indicar: demana al personal"
  ],
  "pending": [
   "Ingredientes por confirmar con el restaurante",
   "Ingredients to be confirmed by the restaurant",
   "Ingrédients à confirmer par le restaurant",
   "Zutaten vom Restaurant noch zu bestätigen",
-  "Ingredienti da confermare con il ristorante"
+  "Ingredienti da confermare con il ristorante",
+  "Ingredients per confirmar amb el restaurant"
  ],
  "ppFull": [
   "por persona",
   "per person",
   "par personne",
   "pro Person",
-  "a persona"
+  "a persona",
+  "per persona"
  ],
  "pdf": [
   "Carta original en PDF",
   "Original menu as PDF",
   "Carte originale en PDF",
   "Originalkarte als PDF",
-  "Menù originale in PDF"
+  "Menù originale in PDF",
+  "Carta original en PDF"
  ],
  "wineL": [
   "Vinos y cócteles",
   "Wines and cocktails",
   "Vins et cocktails",
   "Weine und Cocktails",
-  "Vini e cocktail"
+  "Vini e cocktail",
+  "Vins i còctels"
  ],
  "credit": [
   "Algunas fotos: © Menorcatour.com",
   "Some photos: © Menorcatour.com",
   "Certaines photos : © Menorcatour.com",
   "Einige Fotos: © Menorcatour.com",
-  "Alcune foto: © Menorcatour.com"
+  "Alcune foto: © Menorcatour.com",
+  "Algunes fotos: © Menorcatour.com"
  ],
  "cookies": [
   "Política de cookies",
   "Cookie policy",
   "Politique de cookies",
   "Cookie-Richtlinie",
-  "Politica dei cookie"
+  "Politica dei cookie",
+  "Política de galetes"
  ],
  "foot1": [
   "Demo de la nueva web de Paralia, pendiente de aprobación. Carta, precios y alérgenos copiados de los PDF de la web actual, por revisar.",
   "Demo of Paralia’s new website, pending approval. Menu, prices and allergens copied from the current site’s PDFs, to be reviewed.",
   "Démo du nouveau site de Paralia, en attente d’approbation. Carte, prix et allergènes repris des PDF du site actuel, à vérifier.",
   "Demo der neuen Paralia-Website, noch nicht freigegeben. Speisen, Preise und Allergene aus den PDFs der aktuellen Website, noch zu prüfen.",
-  "Demo del nuovo sito di Paralia, in attesa di approvazione. Menù, prezzi e allergeni copiati dai PDF del sito attuale, da verificare."
+  "Demo del nuovo sito di Paralia, in attesa di approvazione. Menù, prezzi e allergeni copiati dai PDF del sito attuale, da verificare.",
+  "Demo del nou web de Paralia, pendent d’aprovació. Carta, preus i al·lèrgens copiats dels PDF del web actual, per revisar."
  ],
  "tHome": [
   "Paralia Menorca | Restaurante y coctelería en Cala Blanca",
   "Paralia Menorca | Restaurant and cocktail bar, Cala Blanca",
   "Paralia Minorque | Restaurant et bar à cocktails, Cala Blanca",
   "Paralia Menorca | Restaurant und Cocktailbar, Cala Blanca",
-  "Paralia Minorca | Ristorante e cocktail bar, Cala Blanca"
+  "Paralia Minorca | Ristorante e cocktail bar, Cala Blanca",
+  "Paralia Menorca | Restaurant i cocteleria a Cala Blanca"
  ],
  "dHome": [
   "Arroces, pescados y cócteles frente al mar en Cala Blanca, Ciutadella. Consulta la carta y pide mesa en Paralia Menorca.",
   "Paella, grilled fish and cocktails by the sea in Cala Blanca, Ciutadella. See the menu and request a table at Paralia Menorca.",
   "Paella, poisson grillé et cocktails face à la mer à Cala Blanca, Ciutadella. Consultez la carte et demandez une table.",
   "Paella, gegrillter Fisch und Cocktails am Meer in Cala Blanca, Ciutadella. Speisekarte ansehen und Tisch anfragen.",
-  "Paella, pesce alla piastra e cocktail sul mare a Cala Blanca, Ciutadella. Guarda il menù e richiedi un tavolo."
+  "Paella, pesce alla piastra e cocktail sul mare a Cala Blanca, Ciutadella. Guarda il menù e richiedi un tavolo.",
+  "Arrossos, peix i còctels vora la mar a Cala Blanca, Ciutadella. Consulta la carta i demana taula a Paralia Menorca."
  ],
  "tMenu": [
   "Carta y precios | Paralia, Cala Blanca (Menorca)",
   "Menu and prices | Paralia, Cala Blanca (Menorca)",
   "Carte et prix | Paralia, Cala Blanca (Minorque)",
   "Speisekarte und Preise | Paralia, Cala Blanca (Menorca)",
-  "Menù e prezzi | Paralia, Cala Blanca (Minorca)"
+  "Menù e prezzi | Paralia, Cala Blanca (Minorca)",
+  "Carta i preus | Paralia, Cala Blanca (Menorca)"
  ],
  "dMenu": [
   "Carta de Paralia con precios: para picar, arroces, pescados, carnes, vinos y cócteles en Cala Blanca, Menorca.",
   "Paralia’s menu with prices: sharing plates, paella, fish, meat, wines and cocktails in Cala Blanca, Menorca.",
   "La carte de Paralia avec les prix : à partager, paellas, poissons, viandes, vins et cocktails à Cala Blanca, Minorque.",
   "Die Speisekarte von Paralia mit Preisen: Vorspeisen, Paella, Fisch, Fleisch, Weine und Cocktails in Cala Blanca, Menorca.",
-  "Il menù di Paralia con i prezzi: antipasti, paella, pesce, carne, vini e cocktail a Cala Blanca, Minorca."
+  "Il menù di Paralia con i prezzi: antipasti, paella, pesce, carne, vini e cocktail a Cala Blanca, Minorca.",
+  "Carta de Paralia amb preus: per picar, arrossos, peix, carn, vins i còctels a Cala Blanca, Menorca."
  ],
  "_peticiones": [
   [
@@ -715,6 +813,92 @@
    "Vicino al mare, se possibile",
    "Seggiolone",
    "Allergia o intolleranza"
+  ],
+  [
+   "Cap",
+   "Vora la mar, si és possible",
+   "Trona per a un infant",
+   "Al·lèrgia o intolerància"
   ]
+ ],
+ "soldOut": [
+  "Hoy no disponible",
+  "Not available today",
+  "Pas disponible aujourd’hui",
+  "Heute nicht verfügbar",
+  "Oggi non disponibile",
+  "Avui no disponible"
+ ],
+ "localNote": [
+  "Ves cambios de prueba hechos en el panel. Solo están en este dispositivo.",
+  "You’re seeing test changes from the panel, on this device only.",
+  "Vous voyez des modifications d’essai du panneau, sur cet appareil uniquement.",
+  "Du siehst Teständerungen aus dem Panel, nur auf diesem Gerät.",
+  "Vedi modifiche di prova dal pannello, solo su questo dispositivo.",
+  "Veus canvis de prova fets al tauler, només en aquest dispositiu."
+ ],
+ "extra": [
+  "Añadir una petición (opcional)",
+  "Add a special request (optional)",
+  "Ajouter une demande (facultatif)",
+  "Wunsch hinzufügen (optional)",
+  "Aggiungi una richiesta (facoltativo)",
+  "Afegir una petició (opcional)"
+ ],
+ "zoom": [
+  "Ampliar foto",
+  "Enlarge photo",
+  "Agrandir la photo",
+  "Foto vergrößern",
+  "Ingrandisci foto",
+  "Ampliar foto"
+ ],
+ "prev": [
+  "Anterior",
+  "Previous",
+  "Précédente",
+  "Zurück",
+  "Precedente",
+  "Anterior"
+ ],
+ "next": [
+  "Siguiente",
+  "Next",
+  "Suivante",
+  "Weiter",
+  "Successiva",
+  "Següent"
+ ],
+ "revH": [
+  "Lo que cuentan los clientes",
+  "What guests say",
+  "Ce que disent les clients",
+  "Was Gäste sagen",
+  "Cosa dicono i clienti",
+  "Què diuen els clients"
+ ],
+ "revPh": [
+  "Aquí irá una reseña real de Google, elegida por el restaurante.",
+  "A real Google review, chosen by the restaurant, will go here.",
+  "Ici, un véritable avis Google choisi par le restaurant.",
+  "Hier steht später eine echte Google-Bewertung, vom Restaurant ausgewählt.",
+  "Qui andrà una vera recensione Google, scelta dal ristorante.",
+  "Aquí hi anirà una ressenya real de Google, triada pel restaurant."
+ ],
+ "panel": [
+  "Ver el panel del restaurante",
+  "See the restaurant’s panel",
+  "Voir le panneau du restaurant",
+  "Restaurant-Panel ansehen",
+  "Vedi il pannello del ristorante",
+  "Veure el tauler del restaurant"
+ ],
+ "seePanel": [
+  "Ver cómo le llega al restaurante",
+  "See how the restaurant receives it",
+  "Voir comment le restaurant la reçoit",
+  "So kommt sie beim Restaurant an",
+  "Vedi come arriva al ristorante",
+  "Veure com arriba al restaurant"
  ]
 }

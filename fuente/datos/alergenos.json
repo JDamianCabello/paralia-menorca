@@ -4,97 +4,111 @@
   "gluten",
   "gluten",
   "Gluten",
-  "glutine"
+  "glutine",
+  "gluten"
  ],
  "L": [
   "lácteos",
   "dairy",
   "lait",
   "Milch",
-  "latticini"
+  "latticini",
+  "lactis"
  ],
  "H": [
   "huevo",
   "egg",
   "œuf",
   "Ei",
-  "uova"
+  "uova",
+  "ou"
  ],
  "P": [
   "pescado",
   "fish",
   "poisson",
   "Fisch",
-  "pesce"
+  "pesce",
+  "peix"
  ],
  "C": [
   "crustáceos",
   "crustaceans",
   "crustacés",
   "Krebstiere",
-  "crostacei"
+  "crostacei",
+  "crustacis"
  ],
  "M": [
   "moluscos",
   "molluscs",
   "mollusques",
   "Weichtiere",
-  "molluschi"
+  "molluschi",
+  "mol·luscs"
  ],
  "J": [
   "soja",
   "soya",
   "soja",
   "Soja",
-  "soia"
+  "soia",
+  "soja"
  ],
  "S": [
   "sulfitos",
   "sulphites",
   "sulfites",
   "Sulfite",
-  "solfiti"
+  "solfiti",
+  "sulfits"
  ],
  "Z": [
   "mostaza",
   "mustard",
   "moutarde",
   "Senf",
-  "senape"
+  "senape",
+  "mostassa"
  ],
  "E": [
   "sésamo",
   "sesame",
   "sésame",
   "Sesam",
-  "sesamo"
+  "sesamo",
+  "sèsam"
  ],
  "O": [
   "apio",
   "celery",
   "céleri",
   "Sellerie",
-  "sedano"
+  "sedano",
+  "api"
  ],
  "F": [
   "frutos de cáscara",
   "nuts",
   "fruits à coque",
   "Schalenfrüchte",
-  "frutta a guscio"
+  "frutta a guscio",
+  "fruita seca de closca"
  ],
  "K": [
   "cacahuetes",
   "peanuts",
   "arachides",
   "Erdnüsse",
-  "arachidi"
+  "arachidi",
+  "cacauets"
  ],
  "U": [
   "altramuces",
   "lupin",
   "lupin",
   "Lupinen",
-  "lupini"
+  "lupini",
+  "tramussos"
  ]
 }

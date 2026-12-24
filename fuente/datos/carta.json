@@ -9,7 +9,8 @@
      "Starters and sharing plates",
      "À partager",
      "Zum Teilen",
-     "Da condividere"
+     "Da condividere",
+     "Per picar"
     ],
     "porPersona": false,
     "platos": [
@@ -20,7 +21,8 @@
        "Tomato salad with piparra pepper",
        "Salade de tomates aux piments piparra",
        "Tomatensalat mit Piparra-Peperoni",
-       "Insalata di pomodori con peperoncini piparra"
+       "Insalata di pomodori con peperoncini piparra",
+       "Tomàtigues amanides amb piparra"
       ],
       "precio": 14,
       "alergenos": [
@@ -34,7 +36,8 @@
        "House Greek salad",
        "Salade grecque maison",
        "Griechischer Salat nach Art des Hauses",
-       "Insalata greca della casa"
+       "Insalata greca della casa",
+       "Amanida grega de la casa"
       ],
       "precio": 14,
       "alergenos": [
@@ -49,7 +52,8 @@
        "Burrata salad with seasonal fruit",
        "Salade de burrata aux fruits de saison",
        "Burrata-Salat mit Früchten der Saison",
-       "Insalata di burrata con frutta di stagione"
+       "Insalata di burrata con frutta di stagione",
+       "Amanida de burrata amb fruita de temporada"
       ],
       "precio": 14.5,
       "alergenos": [
@@ -63,7 +67,8 @@
        "Sweet potato ensaladilla",
        "Salade de patate douce",
        "Süßkartoffelsalat",
-       "Insalata russa di patate dolci"
+       "Insalata russa di patate dolci",
+       "Ensaladilla de moniato"
       ],
       "precio": 13.5,
       "alergenos": [
@@ -79,7 +84,8 @@
        "Prawns in garlic oil",
        "Crevettes à l’ail",
        "Garnelen in Knoblauchöl",
-       "Gamberi all’aglio"
+       "Gamberi all’aglio",
+       "Gambes a l’allet"
       ],
       "precio": 20,
       "alergenos": [
@@ -93,7 +99,8 @@
        "Fried squid rings",
        "Calamar à l’andalouse",
        "Frittierte Tintenfischringe",
-       "Calamari fritti all’andalusa"
+       "Calamari fritti all’andalusa",
+       "Calamar a l’andalusa"
       ],
       "precio": 19.5,
       "alergenos": [
@@ -107,7 +114,8 @@
        "Mixed fried fish",
        "Friture de poissons",
        "Gemischter frittierter Fisch",
-       "Frittura di pesce"
+       "Frittura di pesce",
+       "Peix fregit variat"
       ],
       "precio": 23,
       "alergenos": [
@@ -123,7 +131,8 @@
        "Mussels, steamed or marinera",
        "Moules à la vapeur ou marinière",
        "Miesmuscheln, gedämpft oder in Marinera-Sauce",
-       "Cozze al vapore o alla marinara"
+       "Cozze al vapore o alla marinara",
+       "Musclos al vapor o a la marinera"
       ],
       "precio": 14,
       "alergenos": [
@@ -140,7 +149,8 @@
        "Prawns fried in black tempura",
        "Crevettes en tempura noire",
        "Garnelen in schwarzer Tempura",
-       "Gamberi in tempura nera"
+       "Gamberi in tempura nera",
+       "Gamba fregida amb tempura negra"
       ],
       "precio": 15.5,
       "alergenos": [
@@ -159,7 +169,8 @@
        "Cheese board",
        "Planche de fromages",
        "Käseplatte",
-       "Tagliere di formaggi"
+       "Tagliere di formaggi",
+       "Taula de formatges"
       ],
       "precio": 14.5,
       "alergenos": [
@@ -173,7 +184,8 @@
        "Sobrasada and cheese croquette",
        "Croquette de sobrasada et fromage",
        "Krokette mit Sobrasada und Käse",
-       "Crocchetta di sobrasada e formaggio"
+       "Crocchetta di sobrasada e formaggio",
+       "Croqueta de sobrassada i formatge"
       ],
       "precio": 2.5,
       "alergenos": [
@@ -188,7 +200,8 @@
        "Grilled vegetables",
        "Légumes grillés",
        "Gegrilltes Gemüse",
-       "Verdure alla griglia"
+       "Verdure alla griglia",
+       "Graellada de verdures"
       ],
       "precio": 13,
       "alergenos": []
@@ -200,7 +213,8 @@
        "Chips with kimchi foam and tajín",
        "Frites, mousse de kimchi et tajín",
        "Pommes mit Kimchi-Schaum und Tajín",
-       "Patatine con spuma di kimchi e tajín"
+       "Patatine con spuma di kimchi e tajín",
+       "Patates amb escuma de kimchi i tajín"
       ],
       "precio": 15.5,
       "alergenos": [
@@ -215,7 +229,8 @@
        "Brioche with stewed beef cheek",
        "Brioche à la joue de veau",
        "Brioche mit geschmorten Bäckchen",
-       "Brioche con guancia brasata"
+       "Brioche con guancia brasata",
+       "Brioix amb galta"
       ],
       "precio": 15.5,
       "alergenos": [
@@ -232,7 +247,8 @@
        "Artichoke with Mahón cheese and Iberian ham",
        "Artichaut au fromage de Mahón et jambon ibérique",
        "Artischocke mit Mahón-Käse und Ibérico-Schinken",
-       "Carciofo con formaggio di Mahón e prosciutto iberico"
+       "Carciofo con formaggio di Mahón e prosciutto iberico",
+       "Carxofa amb formatge de Maó i ibèric"
       ],
       "precio": 14,
       "alergenos": [
@@ -246,7 +262,8 @@
        "Spinach and Menorcan prawn fritters",
        "Beignets d’épinards et crevettes de Minorque",
        "Spinatkrapfen mit Menorca-Garnelen",
-       "Frittelle di spinaci e gamberi di Minorca"
+       "Frittelle di spinaci e gamberi di Minorca",
+       "Bunyols d’espinacs i gamba de Menorca"
       ],
       "precio": 14.5,
       "alergenos": [
@@ -266,7 +283,8 @@
        "House steak tartare",
        "Steak tartare maison",
        "Steak Tartar des Hauses",
-       "Tartare di manzo della casa"
+       "Tartare di manzo della casa",
+       "Steak tartar de la casa"
       ],
       "precio": 20.5,
       "alergenos": [
@@ -282,7 +300,8 @@
        "Tuna tartare",
        "Tartare de thon",
        "Thunfischtatar",
-       "Tartare di tonno"
+       "Tartare di tonno",
+       "Tàrtar de tonyina"
       ],
       "precio": 23,
       "alergenos": [
@@ -301,7 +320,8 @@
        "Scallops with garlic, ginger and coriander oil",
        "Saint-Jacques à l’huile, ail, gingembre et coriandre",
        "Jakobsmuscheln mit Öl, Knoblauch, Ingwer und Koriander",
-       "Capesante con olio, aglio, zenzero e coriandolo"
+       "Capesante con olio, aglio, zenzero e coriandolo",
+       "Vieires amb picada d’oli, all, gingebre i coriandre"
       ],
       "precio": 15,
       "alergenos": [
@@ -315,7 +335,8 @@
        "Our anchovy gilda with Mahón cheese",
        "Notre gilda d’anchois et fromage de Mahón",
        "Unsere Gilda mit Sardelle und Mahón-Käse",
-       "La nostra gilda con acciuga e formaggio di Mahón"
+       "La nostra gilda con acciuga e formaggio di Mahón",
+       "La nostra gilda amb formatge de Maó"
       ],
       "precio": 3.8,
       "alergenos": [
@@ -333,14 +354,16 @@
      "Rice dishes",
      "Riz",
      "Reisgerichte",
-     "Risi"
+     "Risi",
+     "Arrossos"
     ],
     "nota": [
      "Mínimo dos personas. Pueden contener trazas de crustáceos, pescado, soja, huevo, apio y moluscos. Pregunta por el arroz del día.",
      "Minimum two people. May contain traces of crustaceans, fish, soya, egg, celery and molluscs. Ask about our rice of the day.",
      "Minimum deux personnes. Traces possibles de crustacés, poisson, soja, œuf, céleri et mollusques. Demandez le riz du jour.",
      "Ab zwei Personen. Kann Spuren von Krebstieren, Fisch, Soja, Ei, Sellerie und Weichtieren enthalten. Frag nach dem Reis des Tages.",
-     "Minimo due persone. Possibili tracce di crostacei, pesce, soia, uova, sedano e molluschi. Chiedi del riso del giorno."
+     "Minimo due persone. Possibili tracce di crostacei, pesce, soia, uova, sedano e molluschi. Chiedi del riso del giorno.",
+     "Mínim dues persones. Poden contenir traces de crustacis, peix, soja, ou, api i mol·luscs. Demana per l’arròs del dia."
     ],
     "porPersona": true,
     "platos": [
@@ -351,7 +374,8 @@
        "Fish and shellfish paella",
        "Paella marinière",
        "Paella mit Fisch und Meeresfrüchten",
-       "Paella di pesce e frutti di mare"
+       "Paella di pesce e frutti di mare",
+       "Paella marinera"
       ],
       "precio": 24.5,
       "alergenos": [
@@ -365,7 +389,8 @@
        "Meat and shellfish paella",
        "Paella mixte",
        "Gemischte Paella mit Fleisch und Meeresfrüchten",
-       "Paella mista di carne e frutti di mare"
+       "Paella mista di carne e frutti di mare",
+       "Paella mixta"
       ],
       "precio": 20.5,
       "alergenos": [
@@ -379,7 +404,8 @@
        "Vegetable paella",
        "Paella aux légumes",
        "Gemüse-Paella",
-       "Paella di verdure"
+       "Paella di verdure",
+       "Paella de verdures"
       ],
       "precio": 19.5,
       "alergenos": []
@@ -391,7 +417,8 @@
        "Black rice",
        "Riz noir",
        "Schwarzer Reis",
-       "Riso nero"
+       "Riso nero",
+       "Arròs negre"
       ],
       "precio": 22.5,
       "alergenos": [
@@ -407,7 +434,8 @@
        "Arroz del senyoret (seafood rice, all peeled)",
        "Arroz del senyoret (fruits de mer décortiqués)",
        "Arroz del senyoret (Reis mit geschälten Meeresfrüchten)",
-       "Arroz del senyoret (riso ai frutti di mare sgusciati)"
+       "Arroz del senyoret (riso ai frutti di mare sgusciati)",
+       "Arròs del senyoret"
       ],
       "precio": 22.5,
       "alergenos": [
@@ -421,7 +449,8 @@
        "Beef fillet rice",
        "Riz au filet de bœuf",
        "Reis mit Rinderfilet",
-       "Riso con filetto di manzo"
+       "Riso con filetto di manzo",
+       "Arròs de filet de vedella"
       ],
       "precio": 25,
       "alergenos": [
@@ -436,7 +465,8 @@
        "Lobster rice",
        "Riz à la langouste",
        "Reis mit Languste",
-       "Riso all’aragosta"
+       "Riso all’aragosta",
+       "Arròs de llagosta"
       ],
       "precio": 36.5,
       "alergenos": [
@@ -452,14 +482,16 @@
      "Fish",
      "Poissons",
      "Fisch",
-     "Pesce"
+     "Pesce",
+     "Peix"
     ],
     "nota": [
      "Pregunta por el pescado del día.",
      "Ask about our fish of the day.",
      "Demandez le poisson du jour.",
      "Frag nach dem Fisch des Tages.",
-     "Chiedi del pesce del giorno."
+     "Chiedi del pesce del giorno.",
+     "Demana pel peix del dia."
     ],
     "porPersona": false,
     "platos": [
@@ -470,7 +502,8 @@
        "Grilled squid",
        "Calamar grillé",
        "Gegrillter Tintenfisch",
-       "Calamaro alla piastra"
+       "Calamaro alla piastra",
+       "Calamar a la planxa"
       ],
       "precio": 21,
       "alergenos": [
@@ -485,7 +518,8 @@
        "Fried cod with piquillo pepper sauce",
        "Morue frite, sauce aux poivrons piquillo",
        "Frittierter Kabeljau mit Piquillo-Sauce",
-       "Baccalà fritto con salsa di peperoni piquillo"
+       "Baccalà fritto con salsa di peperoni piquillo",
+       "Bacallà fregit amb salsa de piquillo"
       ],
       "precio": 17.5,
       "alergenos": [
@@ -502,7 +536,8 @@
        "Grilled sea bass",
        "Bar grillé",
        "Gegrillter Wolfsbarsch",
-       "Branzino alla piastra"
+       "Branzino alla piastra",
+       "Llobarro a la planxa"
       ],
       "precio": 19.5,
       "alergenos": [
@@ -516,7 +551,8 @@
        "Grilled salmon",
        "Saumon grillé",
        "Gegrillter Lachs",
-       "Salmone alla piastra"
+       "Salmone alla piastra",
+       "Salmó a la planxa"
       ],
       "precio": 22,
       "alergenos": [
@@ -530,7 +566,8 @@
        "Grilled Menorcan red prawns",
        "Crevettes rouges de Minorque grillées",
        "Gegrillte rote Garnelen aus Menorca",
-       "Gambero rosso di Minorca alla piastra"
+       "Gambero rosso di Minorca alla piastra",
+       "Gamba vermella de Menorca a la planxa"
       ],
       "precio": null,
       "alergenos": [
@@ -544,7 +581,8 @@
        "Fried lobster with potatoes and eggs",
        "Langouste frite, pommes de terre et œufs",
        "Gebratene Languste mit Kartoffeln und Eiern",
-       "Aragosta fritta con patate e uova"
+       "Aragosta fritta con patate e uova",
+       "Llagosta fregida amb patates i ous"
       ],
       "precio": null,
       "alergenos": [
@@ -561,14 +599,16 @@
      "Meat",
      "Viandes",
      "Fleisch",
-     "Carne"
+     "Carne",
+     "Carn"
     ],
     "nota": [
      "Salsa de queso de Mahón o de pimienta: 3,00 €",
      "Mahón cheese or peppercorn sauce: €3.00",
      "Sauce au fromage de Mahón ou au poivre : 3,00 €",
      "Mahón-Käse- oder Pfeffersauce: 3,00 €",
-     "Salsa al formaggio di Mahón o al pepe: 3,00 €"
+     "Salsa al formaggio di Mahón o al pepe: 3,00 €",
+     "Salsa de formatge de Maó o de pebre: 3,00 €"
     ],
     "porPersona": false,
     "platos": [
@@ -579,7 +619,8 @@
        "Beef entrecôte",
        "Entrecôte de bœuf",
        "Rinder-Entrecôte",
-       "Entrecôte di manzo"
+       "Entrecôte di manzo",
+       "Entrecot de vedella"
       ],
       "precio": 23,
       "alergenos": []
@@ -591,7 +632,8 @@
        "Beef fillet",
        "Filet de bœuf",
        "Rinderfilet",
-       "Filetto di manzo"
+       "Filetto di manzo",
+       "Filet de vedella"
       ],
       "precio": 26,
       "alergenos": []
@@ -603,7 +645,8 @@
        "Chicken in Sarangi Mahón cheese sauce",
        "Poulet, sauce au fromage de Minorque",
        "Hähnchen in Käsesauce von Sarangi",
-       "Pollo con salsa al formaggio di Sarangi"
+       "Pollo con salsa al formaggio di Sarangi",
+       "Pollastre amb salsa de formatge de Sarangi"
       ],
       "precio": 17.5,
       "alergenos": [
@@ -617,7 +660,8 @@
        "Pork fillet with our peppercorn sauce",
        "Filet mignon de porc, sauce au poivre",
        "Schweinefilet mit unserer Pfeffersauce",
-       "Filetto di maiale con la nostra salsa al pepe"
+       "Filetto di maiale con la nostra salsa al pepe",
+       "Filet de porc amb la nostra salsa de pebre"
       ],
       "precio": 21,
       "alergenos": [
@@ -639,7 +683,8 @@
      "Burgers",
      "Hamburgers",
      "Burger",
-     "Hamburger"
+     "Hamburger",
+     "Hamburgueses"
     ],
     "porPersona": false,
     "platos": [
@@ -650,14 +695,16 @@
        "Classic beef burger",
        "Hamburger classique au bœuf",
        "Klassischer Rindfleischburger",
-       "Hamburger classico di manzo"
+       "Hamburger classico di manzo",
+       "Hamburguesa clàssica de vedella"
       ],
       "detalle": [
        "Lechuga, tomate y cebolla",
        "Lettuce, tomato and onion",
        "Salade, tomate et oignon",
        "Salat, Tomate und Zwiebel",
-       "Lattuga, pomodoro e cipolla"
+       "Lattuga, pomodoro e cipolla",
+       "Enciam, tomàtiga i ceba"
       ],
       "precio": 13,
       "alergenos": [
@@ -673,14 +720,16 @@
        "Crispy chicken burger",
        "Hamburger au poulet croustillant",
        "Knuspriger Hähnchenburger",
-       "Hamburger di pollo croccante"
+       "Hamburger di pollo croccante",
+       "Hamburguesa de pollastre cruixent"
       ],
       "detalle": [
        "Lechuga, tomate y cebolla",
        "Lettuce, tomato and onion",
        "Salade, tomate et oignon",
        "Salat, Tomate und Zwiebel",
-       "Lattuga, pomodoro e cipolla"
+       "Lattuga, pomodoro e cipolla",
+       "Enciam, tomàtiga i ceba"
       ],
       "precio": 12.5,
       "alergenos": [
@@ -698,14 +747,16 @@
        "Vegan burger",
        "Hamburger végan",
        "Veganer Burger",
-       "Hamburger vegano"
+       "Hamburger vegano",
+       "Hamburguesa vegana"
       ],
       "detalle": [
        "Aguacate y tomate",
        "Avocado and tomato",
        "Avocat et tomate",
        "Avocado und Tomate",
-       "Avocado e pomodoro"
+       "Avocado e pomodoro",
+       "Alvocat i tomàtiga"
       ],
       "precio": 13.5,
       "alergenos": [
@@ -722,14 +773,16 @@
        "Double smash burger",
        "Hamburger double smash",
        "Double Smash Burger",
-       "Double smash burger"
+       "Double smash burger",
+       "Hamburguesa double smash"
       ],
       "detalle": [
        "Queso de Mahón y beicon",
        "Mahón cheese and bacon",
        "Fromage de Mahón et bacon",
        "Mahón-Käse und Bacon",
-       "Formaggio di Mahón e bacon"
+       "Formaggio di Mahón e bacon",
+       "Formatge de Maó i bacó"
       ],
       "precio": 14.5,
       "alergenos": [
@@ -747,14 +800,16 @@
        "Menorcan burger",
        "Hamburger minorquin",
        "Menorquinischer Burger",
-       "Hamburger minorchino"
+       "Hamburger minorchino",
+       "Hamburguesa menorquina"
       ],
       "detalle": [
        "Mermelada de sobrasada y queso de Mahón",
        "Sobrasada jam and Mahón cheese",
        "Confiture de sobrasada et fromage de Mahón",
        "Sobrasada-Marmelade und Mahón-Käse",
-       "Marmellata di sobrasada e formaggio di Mahón"
+       "Marmellata di sobrasada e formaggio di Mahón",
+       "Melmelada de sobrassada i formatge de Maó"
       ],
       "precio": 14,
       "alergenos": [
@@ -773,7 +828,8 @@
      "For the kids",
      "Pour les enfants",
      "Für Kinder",
-     "Per i bambini"
+     "Per i bambini",
+     "Per als infants"
     ],
     "porPersona": false,
     "platos": [
@@ -784,7 +840,8 @@
        "Kids’ burger",
        "Hamburger enfant",
        "Kinderburger",
-       "Hamburger per bambini"
+       "Hamburger per bambini",
+       "Hamburguesa per a infants"
       ],
       "precio": 8,
       "alergenos": [
@@ -800,7 +857,8 @@
        "Spaghetti bolognese",
        "Spaghettis à la bolognaise",
        "Spaghetti Bolognese",
-       "Spaghetti alla bolognese"
+       "Spaghetti alla bolognese",
+       "Espaguetis a la bolonyesa"
       ],
       "precio": 8,
       "alergenos": [
@@ -815,7 +873,8 @@
        "Breaded chicken with chips",
        "Poulet pané avec frites",
        "Paniertes Hähnchen mit Pommes",
-       "Pollo impanato con patatine"
+       "Pollo impanato con patatine",
+       "Pollastre arrebossat amb patates"
       ],
       "precio": 8,
       "alergenos": [
@@ -836,7 +895,8 @@
      "White",
      "Blancs",
      "Weißweine",
-     "Bianchi"
+     "Bianchi",
+     "Blancs"
     ],
     "porPersona": false,
     "platos": [
@@ -847,9 +907,11 @@
        "Binitord Blanc",
        "Binitord Blanc",
        "Binitord Blanc",
+       "Binitord Blanc",
        "Binitord Blanc"
       ],
       "detalle": [
+       "Menorca, Chardonnay, Malvasía, Macabeo",
        "Menorca, Chardonnay, Malvasía, Macabeo",
        "Menorca, Chardonnay, Malvasía, Macabeo",
        "Menorca, Chardonnay, Malvasía, Macabeo",
@@ -865,9 +927,11 @@
        "Habla de ti",
        "Habla de ti",
        "Habla de ti",
+       "Habla de ti",
        "Habla de ti"
       ],
       "detalle": [
+       "Extremadura, Sauvignon Blanc",
        "Extremadura, Sauvignon Blanc",
        "Extremadura, Sauvignon Blanc",
        "Extremadura, Sauvignon Blanc",
@@ -883,9 +947,11 @@
        "Txomin Etxaniz",
        "Txomin Etxaniz",
        "Txomin Etxaniz",
+       "Txomin Etxaniz",
        "Txomin Etxaniz"
       ],
       "detalle": [
+       "Getariako Txakolina, Hondarrabi Zuri",
        "Getariako Txakolina, Hondarrabi Zuri",
        "Getariako Txakolina, Hondarrabi Zuri",
        "Getariako Txakolina, Hondarrabi Zuri",
@@ -901,9 +967,11 @@
        "Nereida",
        "Nereida",
        "Nereida",
+       "Nereida",
        "Nereida"
       ],
       "detalle": [
+       "Ribeiro, Treixadura, Godello, Torrontés",
        "Ribeiro, Treixadura, Godello, Torrontés",
        "Ribeiro, Treixadura, Godello, Torrontés",
        "Ribeiro, Treixadura, Godello, Torrontés",
@@ -919,9 +987,11 @@
        "Gotas de Mar",
        "Gotas de Mar",
        "Gotas de Mar",
+       "Gotas de Mar",
        "Gotas de Mar"
       ],
       "detalle": [
+       "Ribeiro, Godello",
        "Ribeiro, Godello",
        "Ribeiro, Godello",
        "Ribeiro, Godello",
@@ -937,9 +1007,11 @@
        "Pazo de Seoanes",
        "Pazo de Seoanes",
        "Pazo de Seoanes",
+       "Pazo de Seoanes",
        "Pazo de Seoanes"
       ],
       "detalle": [
+       "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
@@ -955,9 +1027,11 @@
        "Mar de Frades",
        "Mar de Frades",
        "Mar de Frades",
+       "Mar de Frades",
        "Mar de Frades"
       ],
       "detalle": [
+       "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
@@ -973,9 +1047,11 @@
        "Terras Gauda",
        "Terras Gauda",
        "Terras Gauda",
+       "Terras Gauda",
        "Terras Gauda"
       ],
       "detalle": [
+       "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
        "Rías Baixas, Albariño",
@@ -991,9 +1067,11 @@
        "Peces de Ciudad",
        "Peces de Ciudad",
        "Peces de Ciudad",
+       "Peces de Ciudad",
        "Peces de Ciudad"
       ],
       "detalle": [
+       "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
@@ -1009,9 +1087,11 @@
        "Javier Sanz",
        "Javier Sanz",
        "Javier Sanz",
+       "Javier Sanz",
        "Javier Sanz"
       ],
       "detalle": [
+       "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
@@ -1027,9 +1107,11 @@
        "Pecho Liebre",
        "Pecho Liebre",
        "Pecho Liebre",
+       "Pecho Liebre",
        "Pecho Liebre"
       ],
       "detalle": [
+       "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
@@ -1045,9 +1127,11 @@
        "José Pariente",
        "José Pariente",
        "José Pariente",
+       "José Pariente",
        "José Pariente"
       ],
       "detalle": [
+       "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
@@ -1063,9 +1147,11 @@
        "Bicicletas y Peces",
        "Bicicletas y Peces",
        "Bicicletas y Peces",
+       "Bicicletas y Peces",
        "Bicicletas y Peces"
       ],
       "detalle": [
+       "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
        "Rueda, Verdejo",
@@ -1081,9 +1167,11 @@
        "Cyatho",
        "Cyatho",
        "Cyatho",
+       "Cyatho",
        "Cyatho"
       ],
       "detalle": [
+       "Rueda, Sauvignon Blanc",
        "Rueda, Sauvignon Blanc",
        "Rueda, Sauvignon Blanc",
        "Rueda, Sauvignon Blanc",
@@ -1099,9 +1187,11 @@
        "Can Sumoi",
        "Can Sumoi",
        "Can Sumoi",
+       "Can Sumoi",
        "Can Sumoi"
       ],
       "detalle": [
+       "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
@@ -1117,9 +1207,11 @@
        "Il·lusió Raventós Rosell",
        "Il·lusió Raventós Rosell",
        "Il·lusió Raventós Rosell",
+       "Il·lusió Raventós Rosell",
        "Il·lusió Raventós Rosell"
       ],
       "detalle": [
+       "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
        "Penedès, Xarel·lo",
@@ -1135,9 +1227,11 @@
        "O Luar do Sil",
        "O Luar do Sil",
        "O Luar do Sil",
+       "O Luar do Sil",
        "O Luar do Sil"
       ],
       "detalle": [
+       "Bierzo, Godello",
        "Bierzo, Godello",
        "Bierzo, Godello",
        "Bierzo, Godello",
@@ -1153,9 +1247,11 @@
        "Ladairo",
        "Ladairo",
        "Ladairo",
+       "Ladairo",
        "Ladairo"
       ],
       "detalle": [
+       "Monterrei, Treixadura, Godello",
        "Monterrei, Treixadura, Godello",
        "Monterrei, Treixadura, Godello",
        "Monterrei, Treixadura, Godello",
@@ -1171,9 +1267,11 @@
        "Ropiteau",
        "Ropiteau",
        "Ropiteau",
+       "Ropiteau",
        "Ropiteau"
       ],
       "detalle": [
+       "Bourgogne, Chardonnay",
        "Bourgogne, Chardonnay",
        "Bourgogne, Chardonnay",
        "Bourgogne, Chardonnay",
@@ -1189,9 +1287,11 @@
        "Cloudy Bay",
        "Cloudy Bay",
        "Cloudy Bay",
+       "Cloudy Bay",
        "Cloudy Bay"
       ],
       "detalle": [
+       "New Zealand, Sauvignon Blanc",
        "New Zealand, Sauvignon Blanc",
        "New Zealand, Sauvignon Blanc",
        "New Zealand, Sauvignon Blanc",
@@ -1209,7 +1309,8 @@
      "Rosé",
      "Rosés",
      "Roséweine",
-     "Rosati"
+     "Rosati",
+     "Rosats"
     ],
     "porPersona": false,
     "platos": [
@@ -1220,9 +1321,11 @@
        "Binitord",
        "Binitord",
        "Binitord",
+       "Binitord",
        "Binitord"
       ],
       "detalle": [
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah",
        "Menorca, Cabernet Sauvignon, Merlot, Syrah",
        "Menorca, Cabernet Sauvignon, Merlot, Syrah",
        "Menorca, Cabernet Sauvignon, Merlot, Syrah",
@@ -1238,9 +1341,11 @@
        "Chivite Las Fincas",
        "Chivite Las Fincas",
        "Chivite Las Fincas",
+       "Chivite Las Fincas",
        "Chivite Las Fincas"
       ],
       "detalle": [
+       "Navarra, Garnacha, Tempranillo",
        "Navarra, Garnacha, Tempranillo",
        "Navarra, Garnacha, Tempranillo",
        "Navarra, Garnacha, Tempranillo",
@@ -1256,9 +1361,11 @@
        "Muga",
        "Muga",
        "Muga",
+       "Muga",
        "Muga"
       ],
       "detalle": [
+       "Rioja, Garnacha, Viura, Tempranillo",
        "Rioja, Garnacha, Viura, Tempranillo",
        "Rioja, Garnacha, Viura, Tempranillo",
        "Rioja, Garnacha, Viura, Tempranillo",
@@ -1274,9 +1381,11 @@
        "Barcolobo",
        "Barcolobo",
        "Barcolobo",
+       "Barcolobo",
        "Barcolobo"
       ],
       "detalle": [
+       "Castilla y León, Tempranillo",
        "Castilla y León, Tempranillo",
        "Castilla y León, Tempranillo",
        "Castilla y León, Tempranillo",
@@ -1292,9 +1401,11 @@
        "Château de Berne Romance",
        "Château de Berne Romance",
        "Château de Berne Romance",
+       "Château de Berne Romance",
        "Château de Berne Romance"
       ],
       "detalle": [
+       "Côtes de Provence, Garnacha",
        "Côtes de Provence, Garnacha",
        "Côtes de Provence, Garnacha",
        "Côtes de Provence, Garnacha",
@@ -1312,7 +1423,8 @@
      "Red",
      "Rouges",
      "Rotweine",
-     "Rossi"
+     "Rossi",
+     "Negres"
     ],
     "porPersona": false,
     "platos": [
@@ -1323,9 +1435,11 @@
        "Binitord",
        "Binitord",
        "Binitord",
+       "Binitord",
        "Binitord"
       ],
       "detalle": [
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot",
        "Menorca, Cabernet Sauvignon, Syrah, Merlot",
        "Menorca, Cabernet Sauvignon, Syrah, Merlot",
        "Menorca, Cabernet Sauvignon, Syrah, Merlot",
@@ -1341,9 +1455,11 @@
        "Luis Cañas",
        "Luis Cañas",
        "Luis Cañas",
+       "Luis Cañas",
        "Luis Cañas"
       ],
       "detalle": [
+       "Rioja, Tempranillo, Garnacha",
        "Rioja, Tempranillo, Garnacha",
        "Rioja, Tempranillo, Garnacha",
        "Rioja, Tempranillo, Garnacha",
@@ -1359,9 +1475,11 @@
        "Muga",
        "Muga",
        "Muga",
+       "Muga",
        "Muga"
       ],
       "detalle": [
+       "Rioja, Tempranillo, Garnacha, Mazuelo",
        "Rioja, Tempranillo, Garnacha, Mazuelo",
        "Rioja, Tempranillo, Garnacha, Mazuelo",
        "Rioja, Tempranillo, Garnacha, Mazuelo",
@@ -1377,9 +1495,11 @@
        "Peces de Ciudad",
        "Peces de Ciudad",
        "Peces de Ciudad",
+       "Peces de Ciudad",
        "Peces de Ciudad"
       ],
       "detalle": [
+       "Rioja, Tempranillo",
        "Rioja, Tempranillo",
        "Rioja, Tempranillo",
        "Rioja, Tempranillo",
@@ -1395,9 +1515,11 @@
        "200 Monges",
        "200 Monges",
        "200 Monges",
+       "200 Monges",
        "200 Monges"
       ],
       "detalle": [
+       "Rioja, Tempranillo, Graciano, Garnacha",
        "Rioja, Tempranillo, Graciano, Garnacha",
        "Rioja, Tempranillo, Graciano, Garnacha",
        "Rioja, Tempranillo, Graciano, Garnacha",
@@ -1413,9 +1535,11 @@
        "Montelaguna",
        "Montelaguna",
        "Montelaguna",
+       "Montelaguna",
        "Montelaguna"
       ],
       "detalle": [
+       "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
@@ -1431,9 +1555,11 @@
        "Prado Rey Origen",
        "Prado Rey Origen",
        "Prado Rey Origen",
+       "Prado Rey Origen",
        "Prado Rey Origen"
       ],
       "detalle": [
+       "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
@@ -1449,9 +1575,11 @@
        "Arzuaga",
        "Arzuaga",
        "Arzuaga",
+       "Arzuaga",
        "Arzuaga"
       ],
       "detalle": [
+       "Ribera, Albillo, Merlot, Tempranillo",
        "Ribera, Albillo, Merlot, Tempranillo",
        "Ribera, Albillo, Merlot, Tempranillo",
        "Ribera, Albillo, Merlot, Tempranillo",
@@ -1467,9 +1595,11 @@
        "Pago de Capellanes Crianza",
        "Pago de Capellanes Crianza",
        "Pago de Capellanes Crianza",
+       "Pago de Capellanes Crianza",
        "Pago de Capellanes Crianza"
       ],
       "detalle": [
+       "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
@@ -1485,9 +1615,11 @@
        "Carantoña",
        "Carantoña",
        "Carantoña",
+       "Carantoña",
        "Carantoña"
       ],
       "detalle": [
+       "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
        "Ribera, Tempranillo",
@@ -1503,9 +1635,11 @@
        "Scala Dei Prior",
        "Scala Dei Prior",
        "Scala Dei Prior",
+       "Scala Dei Prior",
        "Scala Dei Prior"
       ],
       "detalle": [
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
        "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
        "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
        "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
@@ -1521,9 +1655,11 @@
        "Mimetic",
        "Mimetic",
        "Mimetic",
+       "Mimetic",
        "Mimetic"
       ],
       "detalle": [
+       "Calatayud, Garnacha",
        "Calatayud, Garnacha",
        "Calatayud, Garnacha",
        "Calatayud, Garnacha",
@@ -1539,9 +1675,11 @@
        "Habla del Silencio",
        "Habla del Silencio",
        "Habla del Silencio",
+       "Habla del Silencio",
        "Habla del Silencio"
       ],
       "detalle": [
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
        "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
        "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
        "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
@@ -1557,9 +1695,11 @@
        "Lopetitó",
        "Lopetitó",
        "Lopetitó",
+       "Lopetitó",
        "Lopetitó"
       ],
       "detalle": [
+       "Montsant, Syrah, Merlot",
        "Montsant, Syrah, Merlot",
        "Montsant, Syrah, Merlot",
        "Montsant, Syrah, Merlot",
@@ -1575,9 +1715,11 @@
        "Viñaredo",
        "Viñaredo",
        "Viñaredo",
+       "Viñaredo",
        "Viñaredo"
       ],
       "detalle": [
+       "Valdeorras, Mencía",
        "Valdeorras, Mencía",
        "Valdeorras, Mencía",
        "Valdeorras, Mencía",
@@ -1595,7 +1737,8 @@
      "Cava",
      "Cavas",
      "Cava",
-     "Cava"
+     "Cava",
+     "Caves"
     ],
     "porPersona": false,
     "platos": [
@@ -1606,9 +1749,11 @@
        "Ivette",
        "Ivette",
        "Ivette",
+       "Ivette",
        "Ivette"
       ],
       "detalle": [
+       "Cava, Macabeo, Xarel·lo, Parellada",
        "Cava, Macabeo, Xarel·lo, Parellada",
        "Cava, Macabeo, Xarel·lo, Parellada",
        "Cava, Macabeo, Xarel·lo, Parellada",
@@ -1624,9 +1769,11 @@
        "Parxet",
        "Parxet",
        "Parxet",
+       "Parxet",
        "Parxet"
       ],
       "detalle": [
+       "Cava, Pansa Blanca, Macabeo, Parellada",
        "Cava, Pansa Blanca, Macabeo, Parellada",
        "Cava, Pansa Blanca, Macabeo, Parellada",
        "Cava, Pansa Blanca, Macabeo, Parellada",
@@ -1642,9 +1789,11 @@
        "Portium",
        "Portium",
        "Portium",
+       "Portium",
        "Portium"
       ],
       "detalle": [
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
        "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
        "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
        "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
@@ -1660,9 +1809,11 @@
        "Portium Rosé",
        "Portium Rosé",
        "Portium Rosé",
+       "Portium Rosé",
        "Portium Rosé"
       ],
       "detalle": [
+       "Cava, Pinot Noir",
        "Cava, Pinot Noir",
        "Cava, Pinot Noir",
        "Cava, Pinot Noir",
@@ -1680,7 +1831,8 @@
      "Champagne",
      "Champagnes",
      "Champagner",
-     "Champagne"
+     "Champagne",
+     "Xampany"
     ],
     "porPersona": false,
     "platos": [
@@ -1691,9 +1843,11 @@
        "Veuve Clicquot",
        "Veuve Clicquot",
        "Veuve Clicquot",
+       "Veuve Clicquot",
        "Veuve Clicquot"
       ],
       "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
@@ -1709,9 +1863,11 @@
        "Gosset",
        "Gosset",
        "Gosset",
+       "Gosset",
        "Gosset"
       ],
       "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
@@ -1727,9 +1883,11 @@
        "Lallier",
        "Lallier",
        "Lallier",
+       "Lallier",
        "Lallier"
       ],
       "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
        "Champagne, Chardonnay, Pinot Noir, Meunier",
@@ -1752,13 +1910,15 @@
      "House cocktails",
      "Créations maison",
      "Cocktails des Hauses",
-     "Della casa"
+     "Della casa",
+     "De la casa"
     ],
     "porPersona": false,
     "platos": [
      {
       "id": "pa-polen-de-xoriguer",
       "nombre": [
+       "Polen de Xoriguer",
        "Polen de Xoriguer",
        "Polen de Xoriguer",
        "Polen de Xoriguer",
@@ -1770,7 +1930,8 @@
        "Gin, pollen, lemon, egg white and camomile",
        "Gin, pollen, citron, blanc d’œuf et camomille",
        "Gin, Blütenpollen, Zitrone, Eiweiß und Kamille",
-       "Gin, polline, limone, albume e camomilla"
+       "Gin, polline, limone, albume e camomilla",
+       "Ginebra, pol·len, llimona, clara d’ou i camamilla"
       ],
       "precio": 9.5,
       "foto": "polen-de-xoriguer"
@@ -1782,6 +1943,7 @@
        "Pinche Paloma",
        "Pinche Paloma",
        "Pinche Paloma",
+       "Pinche Paloma",
        "Pinche Paloma"
       ],
       "detalle": [
@@ -1789,13 +1951,15 @@
        "Tequila, grapefruit and chilli soda, lime and camomile",
        "Tequila, soda pamplemousse-piment, citron vert et camomille",
        "Tequila, Grapefruit-Chili-Soda, Limette und Kamille",
-       "Tequila, soda al pompelmo e peperoncino, lime e camomilla"
+       "Tequila, soda al pompelmo e peperoncino, lime e camomilla",
+       "Tequila, soda d’aranja i xili, llima i camamilla"
       ],
       "precio": 11
      },
      {
       "id": "pa-torrijas",
       "nombre": [
+       "Torrijas",
        "Torrijas",
        "Torrijas",
        "Torrijas",
@@ -1807,13 +1971,15 @@
        "Vodka, toasted bread, lemon, cinnamon and egg white",
        "Vodka, pain, citron, cannelle et blanc d’œuf",
        "Wodka, Brot, Zitrone, Zimt und Eiweiß",
-       "Vodka, pane, limone, cannella e albume"
+       "Vodka, pane, limone, cannella e albume",
+       "Vodka, pa, llimona, canyella i clara d’ou"
       ],
       "precio": 10
      },
      {
       "id": "pa-tiki-paralia",
       "nombre": [
+       "Tiki Paralia",
        "Tiki Paralia",
        "Tiki Paralia",
        "Tiki Paralia",
@@ -1825,7 +1991,8 @@
        "Rum, coffee, mango, lemon and tropical juice",
        "Rhum, café, mangue, citron et jus tropical",
        "Rum, Kaffee, Mango, Zitrone und Tropensaft",
-       "Rum, caffè, mango, limone e succo tropicale"
+       "Rum, caffè, mango, limone e succo tropicale",
+       "Rom, cafè, mango, llimona i suc tropical"
       ],
       "precio": 11,
       "porConfirmar": true
@@ -1837,6 +2004,7 @@
        "Garillonga",
        "Garillonga",
        "Garillonga",
+       "Garillonga",
        "Garillonga"
       ],
       "detalle": [
@@ -1844,7 +2012,8 @@
        "Campari, passion fruit, red vermouth and orange juice",
        "Campari, fruit de la passion, vermouth rouge et jus d’orange",
        "Campari, Maracuja, roter Wermut und Orangensaft",
-       "Campari, frutto della passione, vermut rosso e succo d’arancia"
+       "Campari, frutto della passione, vermut rosso e succo d’arancia",
+       "Campari, maracujà, vermut vermell i suc de taronja"
       ],
       "precio": 9
      }
@@ -1857,13 +2026,15 @@
      "Classics",
      "Classiques",
      "Klassiker",
-     "Classici"
+     "Classici",
+     "Clàssics"
     ],
     "porPersona": false,
     "platos": [
      {
       "id": "cl-parchita-venezolana",
       "nombre": [
+       "Parchita Venezolana",
        "Parchita Venezolana",
        "Parchita Venezolana",
        "Parchita Venezolana",
@@ -1875,13 +2046,15 @@
        "Rum, lime and passion fruit",
        "Rhum, citron vert et fruit de la passion",
        "Rum, Limette und Passionsfrucht",
-       "Rum, lime e frutto della passione"
+       "Rum, lime e frutto della passione",
+       "Rom, llima i fruita de la passió"
       ],
       "precio": 9
      },
      {
       "id": "cl-pina-colada",
       "nombre": [
+       "Piña Colada",
        "Piña Colada",
        "Piña Colada",
        "Piña Colada",
@@ -1893,13 +2066,15 @@
        "Rum, coconut, pineapple and lime",
        "Rhum, coco, ananas et citron vert",
        "Rum, Kokos, Ananas und Limette",
-       "Rum, cocco, ananas e lime"
+       "Rum, cocco, ananas e lime",
+       "Rom, coco, pinya i llima"
       ],
       "precio": 9
      },
      {
       "id": "cl-clover-club",
       "nombre": [
+       "Clover Club",
        "Clover Club",
        "Clover Club",
        "Clover Club",
@@ -1911,13 +2086,15 @@
        "Vodka, lemon, raspberry, sugar and egg white",
        "Vodka, citron, framboise, sucre et blanc d’œuf",
        "Wodka, Zitrone, Himbeere, Zucker und Eiweiß",
-       "Vodka, limone, lampone, zucchero e albume"
+       "Vodka, limone, lampone, zucchero e albume",
+       "Vodka, llimona, gerds, sucre i clara d’ou"
       ],
       "precio": 9
      },
      {
       "id": "cl-gin-basil",
       "nombre": [
+       "Gin Basil",
        "Gin Basil",
        "Gin Basil",
        "Gin Basil",
@@ -1929,13 +2106,15 @@
        "Gin, lemon, sugar and basil",
        "Gin, citron, sucre et basilic",
        "Gin, Zitrone, Zucker und Basilikum",
-       "Gin, limone, zucchero e basilico"
+       "Gin, limone, zucchero e basilico",
+       "Ginebra, llimona, sucre i alfàbrega"
       ],
       "precio": 9
      },
      {
       "id": "cl-mojito",
       "nombre": [
+       "Mojito",
        "Mojito",
        "Mojito",
        "Mojito",
@@ -1947,13 +2126,15 @@
        "White rum, sugar, lime, mint and soda",
        "Rhum blanc, sucre, citron vert, menthe et soda",
        "Weißer Rum, Zucker, Limette, Minze und Soda",
-       "Rum bianco, zucchero, lime, menta e soda"
+       "Rum bianco, zucchero, lime, menta e soda",
+       "Rom blanc, sucre, llima, menta i soda"
       ],
       "precio": 8.5
      },
      {
       "id": "cl-espresso-martini",
       "nombre": [
+       "Espresso Martini",
        "Espresso Martini",
        "Espresso Martini",
        "Espresso Martini",
@@ -1965,13 +2146,15 @@
        "Vodka, coffee and coffee liqueur",
        "Vodka, café et liqueur de café",
        "Wodka, Kaffee und Kaffeelikör",
-       "Vodka, caffè e liquore al caffè"
+       "Vodka, caffè e liquore al caffè",
+       "Vodka, cafè i licor de cafè"
       ],
       "precio": 9
      },
      {
       "id": "cl-pisco-sour",
       "nombre": [
+       "Pisco Sour",
        "Pisco Sour",
        "Pisco Sour",
        "Pisco Sour",
@@ -1983,13 +2166,15 @@
        "Pisco, lime, sugar and egg white",
        "Pisco, citron vert, sucre et blanc d’œuf",
        "Pisco, Limette, Zucker und Eiweiß",
-       "Pisco, lime, zucchero e albume"
+       "Pisco, lime, zucchero e albume",
+       "Pisco, llima, sucre i clara d’ou"
       ],
       "precio": 10
      },
      {
       "id": "cl-whisky-sour",
       "nombre": [
+       "Whisky Sour",
        "Whisky Sour",
        "Whisky Sour",
        "Whisky Sour",
@@ -2001,13 +2186,15 @@
        "Whisky, lemon, sugar and egg white",
        "Whisky, citron, sucre et blanc d’œuf",
        "Whisky, Zitrone, Zucker und Eiweiß",
-       "Whisky, limone, zucchero e albume"
+       "Whisky, limone, zucchero e albume",
+       "Whisky, llimona, sucre i clara d’ou"
       ],
       "precio": 10
      },
      {
       "id": "cl-moscow-mule",
       "nombre": [
+       "Moscow Mule",
        "Moscow Mule",
        "Moscow Mule",
        "Moscow Mule",
@@ -2019,13 +2206,15 @@
        "Vodka, lime and ginger beer",
        "Vodka, citron vert et ginger beer",
        "Wodka, Limette und Ingwerbier",
-       "Vodka, lime e ginger beer"
+       "Vodka, lime e ginger beer",
+       "Vodka, llima i refresc de gingebre"
       ],
       "precio": 9
      },
      {
       "id": "cl-mai-tai",
       "nombre": [
+       "Mai Tai",
        "Mai Tai",
        "Mai Tai",
        "Mai Tai",
@@ -2037,7 +2226,8 @@
        "Rums, orgeat (almond), lime and orange liqueur",
        "Rhums, orgeat (amande), citron vert et liqueur d’orange",
        "Rumsorten, Orgeat (Mandel), Limette und Orangenlikör",
-       "Rum, orzata (mandorla), lime e liquore all’arancia"
+       "Rum, orzata (mandorla), lime e liquore all’arancia",
+       "Roms, orxata d’ametlla (orgeat), llima i licor de taronja"
       ],
       "precio": 10
      }

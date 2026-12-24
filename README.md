@@ -5,11 +5,9 @@
 
 ## Cambiar algo
 
-1. Edita `fuente/datos/carta.json` (platos, precios, alérgenos), `textos.json` (cinco idiomas) o `config.json`.
+1. Edita `fuente/datos/carta.json` (platos, precios, alérgenos), `textos.json` (seis idiomas) o `config.json`.
 2. Ejecuta `node fuente/build.mjs` (Node 18 o superior, sin instalar nada).
 3. Sube los cambios.
-
-También genera `Paralia 3.0 demo.html`, la web en un solo archivo, que no se sube al repositorio.
 
 ## config.json
 
@@ -27,3 +25,8 @@ También genera `Paralia 3.0 demo.html`, la web en un solo archivo, que no se su
 - [ ] Añadir aviso legal y política de privacidad.
 - [ ] Copiar de la web antigua los PDF de `carta/` y `politica-de-cookies.html`, para no romper enlaces.
 - [ ] Revisar las traducciones con nativos.
+
+## Panel y tarjetas
+
+- `/panel/`: muestra para enseñar al restaurante. Guarda todo en el dispositivo de quien lo abre y no se genera con `publicada: true`. Uno de verdad necesita servidor y contraseña.
+- `/mesa/`: tarjetas con QR para imprimir. El QR usa `dominio`: vuelve a imprimirlas si cambia.
