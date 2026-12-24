@@ -24,6 +24,22 @@ window.paraliaInit = () => {
   // QR de las mesas: abre la carta en el idioma del móvil
   if (new URLSearchParams(location.search).has('mesa')) { const l = (navigator.languages || [navigator.language]).map(x => x.slice(0, 2)).find(x => D.cartas[x]) || 'en'; if (l != D.lang) return location.replace(D.raiz + D.cartas[l]) }
 
+  // Cambio de idioma: misma sección, categoría, búsqueda y datos del formulario. Se guardan solo hasta que carga la otra página.
+  const PASO = 'paralia-paso', campos = ['date', 'name', 'contact', 'rice', 'req'];
+  let paso = null; try { paso = JSON.parse(sessionStorage.getItem(PASO)); sessionStorage.removeItem(PASO) } catch {}
+  if (paso && Date.now() - paso.t > 20000) paso = null;
+  $$('.lang li a').forEach(a => on(a, 'click', () => {
+    const lista = $('#carta-lista'), line = lista ? 60 + $('.tools').offsetHeight + 60 : 140, vis = $$(lista ? '.kind:not([hidden]) .group:not([hidden])' : 'main>section[id]:not([hidden])'); let cur = null;
+    vis.forEach(e => { if (e.getBoundingClientRect().top <= line) cur = e });
+    const f = $('#form'), sel = lista && $('.cats [aria-current]')?.hash.slice(1), id = cur?.id || (lista && $('[data-kind][aria-pressed=true]')?.dataset.kind != 'comida' && !$('#search').value ? sel : '') || '';
+    const b = cur?.getBoundingClientRect(), g = { t: Date.now(), id: cur?.id, r: b ? (line - b.top) / b.height : 0, line, q: $('#search')?.value };
+    if (f) { g.f = Object.fromEntries(campos.map(k => [k, $('#' + k).value])); g.f.meal = f.meal.value; g.f.slot = $('#slots input:checked')?.value; g.f.pax = +$('#pax').textContent; g.f.ab = $$('.extra').map(x => x.open) }
+    try { sessionStorage.setItem(PASO, JSON.stringify(g)) } catch {}
+    a.href = a.href.split('#')[0] + (id && !g.q ? '#' + id : '');
+  }));
+  const volver = () => { const e = paso?.id && document.getElementById(paso.id); if (!e || e.hidden) return; const b = e.getBoundingClientRect(); scrollTo({ top: scrollY + b.top + b.height * paso.r - paso.line, behavior: 'instant' }) };
+  if (paso) { requestAnimationFrame(volver); on(window, 'load', () => setTimeout(volver, 0), { once: true }) }
+
   // Idioma: cerrar con Escape o al pulsar fuera
   const lang = $('.lang');
   on(document, 'click', e => { if (!lang.contains(e.target)) lang.open = false; if (e.target.matches('dialog')) e.target.close(); const c = e.target.closest('[data-close]'); c?.closest('dialog').close() });
@@ -77,6 +93,9 @@ window.paraliaInit = () => {
     const chg = D.demo && store.get('paralia-carta') || {}, rice = $('#rice'); $$('option', rice).forEach(o => { if (chg[o.dataset.id]?.off) o.remove() });
     on(rice, 'change', () => err('rice')); if (D.demo) on(window, 'storage', () => { slots(); pax = Math.min(G(), pax); out.textContent = pax; grupo() });
     slots(); on(date, 'change', () => { err('date'); slots() }); $$('[name=meal]').forEach(m => on(m, 'change', slots)); on(box, 'change', () => { err('slot'); $('#sug').hidden = true }); ['name', 'contact'].forEach(i => on($('#' + i), 'input', () => err(i)));
+    if (paso?.f) { const v = paso.f; if (v.date >= n.day) date.value = v.date; f.meal.value = v.meal; ['name', 'contact', 'rice', 'req'].forEach(k => { $('#' + k).value = v[k] }); if (rice.selectedIndex < 0) rice.value = ''; $$('.extra').forEach((x, i) => { x.open = !!v.ab[i] }); pax = Math.min(G(), Math.max(1, v.pax || 2)); out.textContent = pax; slots(); const o = v.slot && $(`input[value="${v.slot}"]`, box); if (o) o.checked = true; grupo() }
+    // Botón del atardecer: solo si ese día hay cenas antes de la puesta de sol
+    const sb = $('#sunBtn'), hoySol = mins(sunset(date.value)) >= mins(hrs('cena')[0]?.hora || '23:59'); if (hoySol) { sb.textContent = t('sunBtn'); on(sb, 'click', () => { f.meal.value = 'cena'; slots() }) }
     $$('[data-pax]').forEach(b => on(b, 'click', () => { pax = Math.min(G(), Math.max(1, pax + +b.dataset.pax)); out.textContent = pax; err('rice'); grupo() }));
     on(f, 'submit', e => {
       e.preventDefault(); if (pax >= G()) return; const slot = $('input:checked', box)?.value, nm = $('#name').value.trim(), ct = $('#contact').value.trim(), v = date.value;
@@ -113,12 +132,15 @@ window.paraliaInit = () => {
       $$('.group').forEach(g => g.hidden = !$('.dish:not([hidden])', g)); kinds.forEach(k => k.hidden = q.length ? !$('.dish:not([hidden])', k) : k.id != kind);
       btns.forEach(b => b.setAttribute('aria-pressed', !q.length && b.dataset.kind == kind)); cats.forEach(a => a.hidden = !!q.length || a.dataset.k != kind); $('.cats').hidden = !!q.length;
       $('#found').textContent = q.length ? n ? t('found', { n }) : t('noRes') : ''; const g = $$('.group', $('#' + kind))[0]; if (!q.length) mark(g.id) };
-    on(se, 'input', () => { show(); const y = $('.tools').offsetTop; if (scrollY > y) scrollTo({ top: list.offsetTop - 170, behavior: 'auto' }) });
+    on(se, 'input', () => { show(); if (scrollY > list.offsetTop - 160) scrollTo({ top: list.offsetTop - 170, behavior: 'auto' }) });
     btns.forEach(b => on(b, 'click', () => { kind = b.dataset.kind; se.value = ''; show(); if (scrollY > list.offsetTop - 200) scrollTo({ top: list.offsetTop - 190, behavior: 'auto' }) }));
-    on(window, 'scroll', () => { io ||= requestAnimationFrame(() => { io = 0; if (se.value) return; const lim = $('.tools').getBoundingClientRect().bottom + 60; let cur; $$('.group', $('#' + kind)).forEach(g => { if (!cur || g.getBoundingClientRect().top < lim) cur = g }); mark(cur.id) }) }, { passive: true });
+    on(window, 'scroll', () => { io ||= requestAnimationFrame(() => { io = 0; if (se.value) return; const lim = 60 + $('.tools').offsetHeight + 60; let cur; $$('.group', $('#' + kind)).forEach(g => { if (!cur || g.getBoundingClientRect().top < lim) cur = g }); mark(cur.id) }) }, { passive: true });
     cats.forEach(a => on(a, 'click', () => mark(a.hash.slice(1))));
     window.paraliaGoto = h => { const g = h && document.getElementById(h); if (g && g.closest('.kind')) { kind = g.closest('.kind').id; se.value = ''; show(); g.scrollIntoView({ behavior: 'auto' }); mark(h); return true } };
-    show(); if (location.hash) paraliaGoto(location.hash.slice(1)); if (new URLSearchParams(location.search).has('imprimir')) setTimeout(() => print(), 600);
+    show(); if (location.hash) paraliaGoto(location.hash.slice(1)); if (paso?.q) { se.value = paso.q; show() }
+    // En móvil, el buscador se esconde bajo la cabecera al bajar y vuelve al subir. No cambia la altura, así que no hay saltos.
+    { const tl = $('.tools'), sb = $('.tools .wrap>div'); let y0 = scrollY; const fija = () => { const m = innerWidth < 900; tl.style.setProperty('--hide', (m ? sb.offsetHeight + 8 : 0) + 'px') }; fija(); on(window, 'resize', fija);
+      on(window, 'scroll', () => { const y = scrollY, d = y - y0; if (Math.abs(d) < 8) return; y0 = y; tl.classList.toggle('corta', d > 0 && y > list.offsetTop - 180 && !se.value && document.activeElement != se) }, { passive: true }); on(se, 'focus', () => tl.classList.remove('corta')) } if (new URLSearchParams(location.search).has('imprimir')) setTimeout(() => print(), 600);
 
     const item = Object.fromEntries(dish.map(d => { const b = $('b', d); return [d.dataset.id, { es: b.dataset.es, n: b.textContent, p: d.dataset.p === '' ? null : +d.dataset.p, pp: 'pp' in d.dataset, d }] }));
     const sel = new Map((store.get('paralia-lista') || []).filter(([k, v]) => item[k] && !item[k].d.classList.contains('off') && v > 0)), mine = $('#mine'), dl = $('#pick');

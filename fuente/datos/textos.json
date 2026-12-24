@@ -584,12 +584,12 @@
   "Obrir el missatge"
  ],
  "faqH": [
-  "Antes de venir",
-  "Before you come",
-  "Avant de venir",
-  "Vor deinem Besuch",
-  "Prima di venire",
-  "Abans de venir"
+  "Prepara tu visita",
+  "Plan your visit",
+  "Préparez votre visite",
+  "Plane deinen Besuch",
+  "Prepara la tua visita",
+  "Prepara la teva visita"
  ],
  "q1": [
   "¿Cuántas personas hacen falta para un arroz?",
@@ -1092,5 +1092,13 @@
   "Ruf uns vorher an, wir sagen dir, wo du am besten hineinkommst.",
   "Chiamaci prima di venire e ti diremo da dove è meglio entrare.",
   "Truca’ns abans de venir i et direm per on és millor entrar."
+ ],
+ "sunBtn": [
+  "Reservar para el atardecer",
+  "Book for sunset",
+  "Réserver pour le coucher du soleil",
+  "Zum Sonnenuntergang reservieren",
+  "Prenota per il tramonto",
+  "Reservar per a la posta de sol"
  ]
 }
