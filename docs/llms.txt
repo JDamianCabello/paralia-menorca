@@ -1,0 +1,41 @@
+# Paralia
+
+> Restaurante y coctelería junto a la playa de Cala Blanca, en Ciutadella de Menorca (Islas Baleares, España). Arroces, pescado, cócteles y vinos.
+
+Dirección: Av. de la Platja, 07769 Cala Blanca, Ciutadella de Menorca. Teléfono: +34 971 38 51 10. Esta es una demo: los precios y alérgenos están pendientes de validar y las reservas no se envían.
+
+## Español
+
+- [Paralia Menorca | Restaurante y coctelería en Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/): Arroces, pescado a la plancha y cócteles frente al mar en Cala Blanca, Ciutadella. Consulta la carta con precios y pide mesa en Paralia.
+- [Carta y precios | Paralia, Cala Blanca (Menorca)](https://jdamiancabello.github.io/paralia-menorca/carta/): La carta de Paralia con precios y alérgenos: platos para picar, paellas, pescados, carnes, vinos y cócteles en Cala Blanca, Menorca.
+- [Paella y arroces en Cala Blanca, Menorca | Paralia](https://jdamiancabello.github.io/paralia-menorca/arroces/): Siete arroces junto a la playa de Cala Blanca: paella marinera, mixta o de verduras, arroz negro, del senyoret y de langosta. Precios y reservas.
+
+## English
+
+- [Paralia Menorca | Restaurant and cocktail bar, Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/en/): Paella, grilled fish and cocktails by the sea in Cala Blanca, Ciutadella. See the menu with prices and request a table at Paralia.
+- [Menu and prices | Paralia, Cala Blanca (Menorca)](https://jdamiancabello.github.io/paralia-menorca/en/menu/): Paralia’s menu with prices and allergens: sharing plates, paella, fish, meat, wines and cocktails by the beach in Cala Blanca, Menorca.
+- [Paella by the beach in Cala Blanca, Menorca | Paralia](https://jdamiancabello.github.io/paralia-menorca/en/paella/): Seven rice dishes by the beach in Cala Blanca: seafood, mixed or vegetable paella, black rice, senyoret and lobster. Prices and bookings.
+
+## Français
+
+- [Paralia Minorque | Restaurant et cocktails à Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/fr/): Paella, poisson grillé et cocktails face à la mer à Cala Blanca, Ciutadella. Consultez la carte et les prix et demandez une table.
+- [Carte et prix | Paralia, Cala Blanca (Minorque)](https://jdamiancabello.github.io/paralia-menorca/fr/carte/): La carte de Paralia avec prix et allergènes : plats à partager, paellas, poissons, viandes, vins et cocktails à Cala Blanca, Minorque.
+- [Paella en bord de mer à Cala Blanca, Minorque | Paralia](https://jdamiancabello.github.io/paralia-menorca/fr/paella/): Sept plats de riz près de la plage de Cala Blanca : paella marinière, mixte ou aux légumes, riz noir, senyoret et langouste. Prix et réservation.
+
+## Deutsch
+
+- [Paralia Menorca | Restaurant und Cocktailbar, Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/de/): Paella, gegrillter Fisch und Cocktails am Meer in Cala Blanca, Ciutadella. Speisekarte mit Preisen ansehen und Tisch anfragen.
+- [Speisekarte und Preise | Paralia, Cala Blanca (Menorca)](https://jdamiancabello.github.io/paralia-menorca/de/speisekarte/): Die Speisekarte von Paralia mit Preisen und Allergenen: Vorspeisen, Paella, Fisch, Fleisch, Weine und Cocktails in Cala Blanca, Menorca.
+- [Paella am Strand von Cala Blanca, Menorca | Paralia](https://jdamiancabello.github.io/paralia-menorca/de/paella/): Sieben Reisgerichte am Strand von Cala Blanca: Paella mit Meeresfrüchten, gemischt oder mit Gemüse, schwarzer Reis und Languste. Mit Preisen.
+
+## Italiano
+
+- [Paralia Minorca | Ristorante e cocktail bar, Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/it/): Paella, pesce alla piastra e cocktail sul mare a Cala Blanca, Ciutadella. Guarda il menù con i prezzi e richiedi un tavolo.
+- [Menù e prezzi | Paralia, Cala Blanca (Minorca)](https://jdamiancabello.github.io/paralia-menorca/it/menu/): Il menù di Paralia con prezzi e allergeni: piatti da condividere, paella, pesce, carne, vini e cocktail a Cala Blanca, Minorca.
+- [Paella sul mare a Cala Blanca, Minorca | Paralia](https://jdamiancabello.github.io/paralia-menorca/it/paella/): Sette risi vicino alla spiaggia di Cala Blanca: paella di mare, mista o di verdure, riso nero, senyoret e aragosta. Prezzi e prenotazioni.
+
+## Català
+
+- [Paralia Menorca | Restaurant i cocteleria a Cala Blanca](https://jdamiancabello.github.io/paralia-menorca/ca/): Arrossos, peix a la planxa i còctels vora la mar a Cala Blanca, Ciutadella. Consulta la carta amb preus i demana taula a Paralia.
+- [Carta i preus | Paralia, Cala Blanca (Menorca)](https://jdamiancabello.github.io/paralia-menorca/ca/carta/): La carta de Paralia amb preus i al·lèrgens: plats per picar, paelles, peix, carn, vins i còctels a la platja de Cala Blanca, Menorca.
+- [Paella i arrossos a Cala Blanca, Menorca | Paralia](https://jdamiancabello.github.io/paralia-menorca/ca/arrossos/): Set arrossos vora la platja de Cala Blanca: paella marinera, mixta o de verdures, arròs negre, del senyoret i de llagosta. Preus i reserves.

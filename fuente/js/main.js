@@ -19,7 +19,7 @@ window.paraliaInit = () => {
   const loc = D.lang == 'en' ? 'en-GB' : D.lang, eur = n => new Intl.NumberFormat(loc, { style: 'currency', currency: 'EUR' }).format(n);
 
   // Demo: visitas y clics contados solo en este dispositivo
-  if (D.demo) { track(document.body.className == 'home' ? 'inicio' : 'carta'); track('idioma-' + D.lang); on(document, 'click', e => { const h = e.target.closest('a')?.getAttribute('href') || ''; if (h.startsWith('tel:')) track('llamar'); else if (h.includes('/maps/dir')) track('mapa') }) }
+  if (D.demo) { track({ home: 'inicio', arroz: 'arroces' }[document.body.className] || 'carta'); track('idioma-' + D.lang); on(document, 'click', e => { const h = e.target.closest('a')?.getAttribute('href') || ''; if (h.startsWith('tel:')) track('llamar'); else if (h.includes('/maps/dir')) track('mapa') }) }
 
   // QR de las mesas: abre la carta en el idioma del móvil
   if (new URLSearchParams(location.search).has('mesa')) { const l = (navigator.languages || [navigator.language]).map(x => x.slice(0, 2)).find(x => D.cartas[x]) || 'en'; if (l != D.lang) return location.replace(D.raiz + D.cartas[l]) }

@@ -288,12 +288,12 @@
   "Arrossos per compartir, peix a la planxa i còctels de la casa, amb les taules a unes passes de l’aigua."
  ],
  "lead": [
-  "Cocina mediterránea en una terraza junto al agua, en Cala Blanca, Menorca.",
-  "Mediterranean cooking on a waterside terrace in Cala Blanca, Menorca.",
-  "Cuisine méditerranéenne sur une terrasse au bord de l’eau, à Cala Blanca, Minorque.",
-  "Mediterrane Küche auf einer Terrasse am Wasser, in Cala Blanca auf Menorca.",
-  "Cucina mediterranea su una terrazza in riva all’acqua, a Cala Blanca, Minorca.",
-  "Cuina mediterrània en una terrassa vora l’aigua, a Cala Blanca, Menorca."
+  "Cocina mediterránea en una terraza junto al agua, a las puertas de Ciutadella.",
+  "Mediterranean cooking on a waterside terrace, just outside Ciutadella.",
+  "Cuisine méditerranéenne sur une terrasse au bord de l’eau, aux portes de Ciutadella.",
+  "Mediterrane Küche auf einer Terrasse am Wasser, kurz vor Ciutadella.",
+  "Cucina mediterranea su una terrazza in riva all’acqua, alle porte di Ciutadella.",
+  "Cuina mediterrània en una terrassa vora l’aigua, a les portes de Ciutadella."
  ],
  "visitH": [
   "En la playa de Cala Blanca",
@@ -754,18 +754,18 @@
  "tHome": [
   "Paralia Menorca | Restaurante y coctelería en Cala Blanca",
   "Paralia Menorca | Restaurant and cocktail bar, Cala Blanca",
-  "Paralia Minorque | Restaurant et bar à cocktails, Cala Blanca",
+  "Paralia Minorque | Restaurant et cocktails à Cala Blanca",
   "Paralia Menorca | Restaurant und Cocktailbar, Cala Blanca",
   "Paralia Minorca | Ristorante e cocktail bar, Cala Blanca",
   "Paralia Menorca | Restaurant i cocteleria a Cala Blanca"
  ],
  "dHome": [
-  "Arroces, pescados y cócteles frente al mar en Cala Blanca, Ciutadella. Consulta la carta y pide mesa en Paralia Menorca.",
-  "Paella, grilled fish and cocktails by the sea in Cala Blanca, Ciutadella. See the menu and request a table at Paralia Menorca.",
-  "Paella, poisson grillé et cocktails face à la mer à Cala Blanca, Ciutadella. Consultez la carte et demandez une table.",
-  "Paella, gegrillter Fisch und Cocktails am Meer in Cala Blanca, Ciutadella. Speisekarte ansehen und Tisch anfragen.",
-  "Paella, pesce alla piastra e cocktail sul mare a Cala Blanca, Ciutadella. Guarda il menù e richiedi un tavolo.",
-  "Arrossos, peix i còctels vora la mar a Cala Blanca, Ciutadella. Consulta la carta i demana taula a Paralia Menorca."
+  "Arroces, pescado a la plancha y cócteles frente al mar en Cala Blanca, Ciutadella. Consulta la carta con precios y pide mesa en Paralia.",
+  "Paella, grilled fish and cocktails by the sea in Cala Blanca, Ciutadella. See the menu with prices and request a table at Paralia.",
+  "Paella, poisson grillé et cocktails face à la mer à Cala Blanca, Ciutadella. Consultez la carte et les prix et demandez une table.",
+  "Paella, gegrillter Fisch und Cocktails am Meer in Cala Blanca, Ciutadella. Speisekarte mit Preisen ansehen und Tisch anfragen.",
+  "Paella, pesce alla piastra e cocktail sul mare a Cala Blanca, Ciutadella. Guarda il menù con i prezzi e richiedi un tavolo.",
+  "Arrossos, peix a la planxa i còctels vora la mar a Cala Blanca, Ciutadella. Consulta la carta amb preus i demana taula a Paralia."
  ],
  "tMenu": [
   "Carta y precios | Paralia, Cala Blanca (Menorca)",
@@ -776,12 +776,12 @@
   "Carta i preus | Paralia, Cala Blanca (Menorca)"
  ],
  "dMenu": [
-  "Carta de Paralia con precios: para picar, arroces, pescados, carnes, vinos y cócteles en Cala Blanca, Menorca.",
-  "Paralia’s menu with prices: sharing plates, paella, fish, meat, wines and cocktails in Cala Blanca, Menorca.",
-  "La carte de Paralia avec les prix : à partager, paellas, poissons, viandes, vins et cocktails à Cala Blanca, Minorque.",
-  "Die Speisekarte von Paralia mit Preisen: Vorspeisen, Paella, Fisch, Fleisch, Weine und Cocktails in Cala Blanca, Menorca.",
-  "Il menù di Paralia con i prezzi: antipasti, paella, pesce, carne, vini e cocktail a Cala Blanca, Minorca.",
-  "Carta de Paralia amb preus: per picar, arrossos, peix, carn, vins i còctels a Cala Blanca, Menorca."
+  "La carta de Paralia con precios y alérgenos: platos para picar, paellas, pescados, carnes, vinos y cócteles en Cala Blanca, Menorca.",
+  "Paralia’s menu with prices and allergens: sharing plates, paella, fish, meat, wines and cocktails by the beach in Cala Blanca, Menorca.",
+  "La carte de Paralia avec prix et allergènes : plats à partager, paellas, poissons, viandes, vins et cocktails à Cala Blanca, Minorque.",
+  "Die Speisekarte von Paralia mit Preisen und Allergenen: Vorspeisen, Paella, Fisch, Fleisch, Weine und Cocktails in Cala Blanca, Menorca.",
+  "Il menù di Paralia con prezzi e allergeni: piatti da condividere, paella, pesce, carne, vini e cocktail a Cala Blanca, Minorca.",
+  "La carta de Paralia amb preus i al·lèrgens: plats per picar, paelles, peix, carn, vins i còctels a la platja de Cala Blanca, Menorca."
  ],
  "_peticiones": [
   [
@@ -1100,5 +1100,189 @@
   "Zum Sonnenuntergang reservieren",
   "Prenota per il tramonto",
   "Reservar per a la posta de sol"
+ ],
+ "where": [
+  "Cala Blanca, Menorca",
+  "Cala Blanca, Menorca",
+  "Cala Blanca, Minorque",
+  "Cala Blanca, Menorca",
+  "Cala Blanca, Minorca",
+  "Cala Blanca, Menorca"
+ ],
+ "rT": [
+  "Paella y arroces en Cala Blanca, Menorca | Paralia",
+  "Paella by the beach in Cala Blanca, Menorca | Paralia",
+  "Paella en bord de mer à Cala Blanca, Minorque | Paralia",
+  "Paella am Strand von Cala Blanca, Menorca | Paralia",
+  "Paella sul mare a Cala Blanca, Minorca | Paralia",
+  "Paella i arrossos a Cala Blanca, Menorca | Paralia"
+ ],
+ "rD": [
+  "Siete arroces junto a la playa de Cala Blanca: paella marinera, mixta o de verduras, arroz negro, del senyoret y de langosta. Precios y reservas.",
+  "Seven rice dishes by the beach in Cala Blanca: seafood, mixed or vegetable paella, black rice, senyoret and lobster. Prices and bookings.",
+  "Sept plats de riz près de la plage de Cala Blanca : paella marinière, mixte ou aux légumes, riz noir, senyoret et langouste. Prix et réservation.",
+  "Sieben Reisgerichte am Strand von Cala Blanca: Paella mit Meeresfrüchten, gemischt oder mit Gemüse, schwarzer Reis und Languste. Mit Preisen.",
+  "Sette risi vicino alla spiaggia di Cala Blanca: paella di mare, mista o di verdure, riso nero, senyoret e aragosta. Prezzi e prenotazioni.",
+  "Set arrossos vora la platja de Cala Blanca: paella marinera, mixta o de verdures, arròs negre, del senyoret i de llagosta. Preus i reserves."
+ ],
+ "rH": [
+  "Paellas y arroces en Cala Blanca, Menorca",
+  "Paella and rice dishes in Cala Blanca, Menorca",
+  "Paellas et riz à Cala Blanca, Minorque",
+  "Paella und Reisgerichte in Cala Blanca, Menorca",
+  "Paella e risi a Cala Blanca, Minorca",
+  "Paelles i arrossos a Cala Blanca, Menorca"
+ ],
+ "rI": [
+  "Paralia sirve {n} arroces en su terraza junto a la playa de Cala Blanca, en Ciutadella de Menorca. Cuestan desde {p} por persona y se piden para dos personas o más.",
+  "Paralia serves {n} rice dishes on its terrace by the beach in Cala Blanca, Ciutadella de Menorca. They start at {p} per person and are made for two people or more.",
+  "Paralia propose {n} plats de riz sur sa terrasse près de la plage de Cala Blanca, à Ciutadella de Minorque. À partir de {p} par personne, pour deux personnes ou plus.",
+  "Paralia serviert {n} Reisgerichte auf der Terrasse am Strand von Cala Blanca in Ciutadella de Menorca. Sie kosten ab {p} pro Person und werden ab zwei Personen zubereitet.",
+  "Paralia serve {n} risi sulla terrazza vicino alla spiaggia di Cala Blanca, a Ciutadella di Minorca. Costano da {p} a persona e si ordinano per almeno due persone.",
+  "Paralia serveix {n} arrossos a la terrassa vora la platja de Cala Blanca, a Ciutadella de Menorca. Costen des de {p} per persona i es demanen per a dues persones o més."
+ ],
+ "rL": [
+  "Nuestros arroces",
+  "Our rice dishes",
+  "Nos riz",
+  "Unsere Reisgerichte",
+  "I nostri risi",
+  "Els nostres arrossos"
+ ],
+ "rO": [
+  "Cómo pedir tu arroz",
+  "How to order",
+  "Comment commander",
+  "So bestellst du",
+  "Come ordinarlo",
+  "Com demanar l’arròs"
+ ],
+ "rO1": [
+  "Elige uno para toda la mesa. El mínimo son dos personas y el precio de la carta es por persona.",
+  "Choose one for the whole table. The minimum is two people and the menu price is per person.",
+  "Choisissez-en un pour toute la table. Le minimum est de deux personnes et le prix indiqué est par personne.",
+  "Wähle eines für den ganzen Tisch. Das Minimum sind zwei Personen, der Preis auf der Karte gilt pro Person.",
+  "Scegline uno per tutto il tavolo. Il minimo è di due persone e il prezzo indicato è a persona.",
+  "Tria’n un per a tota la taula. El mínim són dues persones i el preu de la carta és per persona."
+ ],
+ "rO2": [
+  "Encárgalo al reservar. Así cocina lo sabe antes de que llegues.",
+  "Pre-order it when you book, so the kitchen knows before you arrive.",
+  "Commandez-le en réservant : la cuisine sera prévenue avant votre arrivée.",
+  "Bestell es gleich bei der Reservierung vor. So weiß die Küche vorher Bescheid.",
+  "Ordinalo quando prenoti: così la cucina lo sa prima del tuo arrivo.",
+  "Encarrega’l en reservar. Així la cuina ho sap abans que arribis."
+ ],
+ "rO3": [
+  "Si tienes alergias, díselo al personal. Los arroces pueden contener trazas de crustáceos, pescado, soja, huevo, apio y moluscos.",
+  "If you have allergies, tell the staff. Rice dishes may contain traces of crustaceans, fish, soya, egg, celery and molluscs.",
+  "En cas d’allergie, prévenez le personnel. Les riz peuvent contenir des traces de crustacés, poisson, soja, œuf, céleri et mollusques.",
+  "Sag dem Personal bei Allergien Bescheid. Die Reisgerichte können Spuren von Krebstieren, Fisch, Soja, Ei, Sellerie und Weichtieren enthalten.",
+  "Se hai allergie, avvisa il personale. I risi possono contenere tracce di crostacei, pesce, soia, uova, sedano e molluschi.",
+  "Si tens al·lèrgies, digues-ho al personal. Els arrossos poden contenir traces de crustacis, peix, soja, ou, api i mol·luscs."
+ ],
+ "rQ1": [
+  "¿Qué es el arroz del senyoret?",
+  "What is arroz del senyoret?",
+  "Qu’est-ce que l’arroz del senyoret ?",
+  "Was ist Arroz del senyoret?",
+  "Che cos’è l’arroz del senyoret?",
+  "Què és l’arròs del senyoret?"
+ ],
+ "rA1": [
+  "Es un arroz de marisco en el que todo llega pelado a la mesa, para comerlo sin usar las manos. «Senyoret» significa señorito en valenciano y catalán.",
+  "It’s a seafood rice where everything comes to the table already peeled, so you can eat it without using your hands. “Senyoret” means “young gentleman” in Catalan and Valencian.",
+  "C’est un riz aux fruits de mer servi entièrement décortiqué, pour le manger sans se servir de ses mains. « Senyoret » signifie « jeune monsieur » en catalan et en valencien.",
+  "Ein Reis mit Meeresfrüchten, bei dem alles schon geschält auf den Tisch kommt, damit man ihn ohne Hände essen kann. „Senyoret“ heißt auf Katalanisch und Valencianisch „junger Herr“.",
+  "È un riso ai frutti di mare in cui tutto arriva a tavola già sgusciato, per mangiarlo senza usare le mani. «Senyoret» significa «signorino» in catalano e valenciano.",
+  "És un arròs de marisc en què tot arriba pelat a taula, per menjar-lo sense fer servir les mans. «Senyoret» és un senyor jove."
+ ],
+ "rQ2": [
+  "¿A qué hora se puede comer paella?",
+  "When can I have paella?",
+  "À quelle heure peut-on manger une paella ?",
+  "Wann kann ich Paella essen?",
+  "A che ora si può mangiare la paella?",
+  "A quina hora es pot menjar paella?"
+ ],
+ "rA2": [
+  "Al mediodía se reserva a las {c}. Por la noche, de {d} a {h}, cada {m} minutos.",
+  "Lunch tables are at {c}. Dinner tables run from {d} to {h}, every {m} minutes.",
+  "Le midi, on réserve à {c}. Le soir, de {d} à {h}, toutes les {m} minutes.",
+  "Mittags kannst du um {c} Uhr reservieren, abends von {d} bis {h} Uhr alle {m} Minuten.",
+  "A pranzo si prenota alle {c}. A cena, dalle {d} alle {h}, ogni {m} minuti.",
+  "Al migdia es reserva a les {c}. Al vespre, de {d} a {h}, cada {m} minuts."
+ ],
+ "rMore": [
+  "Ver la carta completa",
+  "See the full menu",
+  "Voir toute la carte",
+  "Ganze Speisekarte ansehen",
+  "Vedi il menù completo",
+  "Veure la carta completa"
+ ],
+ "rAlt": [
+  "Paella con gambas en la mesa",
+  "Paella with prawns on the table",
+  "Paella aux crevettes sur la table",
+  "Paella mit Garnelen auf dem Tisch",
+  "Paella con gamberi in tavola",
+  "Paella amb gambes a taula"
+ ],
+ "altCal": [
+  "Calamar a la plancha con ensalada",
+  "Grilled squid with salad",
+  "Calamar grillé et salade",
+  "Gegrillter Tintenfisch mit Salat",
+  "Calamaro alla piastra con insalata",
+  "Calamar a la planxa amb amanida"
+ ],
+ "altCoc": [
+  "Cóctel en un vaso con forma de piña",
+  "Cocktail in a pineapple-shaped cup",
+  "Cocktail dans un verre ananas",
+  "Cocktail im Ananasbecher",
+  "Cocktail in un bicchiere a forma di ananas",
+  "Còctel en un got amb forma de pinya"
+ ],
+ "ogAlt": [
+  "Mesa con platos y cócteles junto al mar en Paralia, Cala Blanca",
+  "Table with food and cocktails by the sea at Paralia, Cala Blanca",
+  "Table avec plats et cocktails face à la mer, Paralia, Cala Blanca",
+  "Tisch mit Speisen und Cocktails am Meer im Paralia, Cala Blanca",
+  "Tavola con piatti e cocktail sul mare da Paralia, Cala Blanca",
+  "Taula amb plats i còctels vora la mar a Paralia, Cala Blanca"
+ ],
+ "q5": [
+  "¿Dónde está Paralia?",
+  "Where is Paralia?",
+  "Où se trouve Paralia ?",
+  "Wo liegt das Paralia?",
+  "Dove si trova Paralia?",
+  "On és Paralia?"
+ ],
+ "a5": [
+  "En la Av. de la Platja, junto a la playa de Cala Blanca, en Ciutadella de Menorca. Es restaurante y coctelería.",
+  "On Av. de la Platja, beside Cala Blanca beach in Ciutadella de Menorca. It’s a restaurant and cocktail bar.",
+  "Av. de la Platja, près de la plage de Cala Blanca, à Ciutadella de Minorque. C’est un restaurant et un bar à cocktails.",
+  "An der Av. de la Platja, direkt am Strand von Cala Blanca in Ciutadella de Menorca. Es ist Restaurant und Cocktailbar.",
+  "In Av. de la Platja, accanto alla spiaggia di Cala Blanca, a Ciutadella di Minorca. È un ristorante e cocktail bar.",
+  "A l’Av. de la Platja, vora la platja de Cala Blanca, a Ciutadella de Menorca. És restaurant i cocteleria."
+ ],
+ "q6": [
+  "¿Cuánto cuesta comer en Paralia?",
+  "How much does it cost to eat at Paralia?",
+  "Combien coûte un repas chez Paralia ?",
+  "Was kostet ein Essen im Paralia?",
+  "Quanto costa mangiare da Paralia?",
+  "Quant costa menjar a Paralia?"
+ ],
+ "a6": [
+  "Los arroces cuestan desde {a} por persona, los pescados desde {b}, las hamburguesas desde {c} y los cócteles desde {d}.",
+  "Rice dishes start at {a} per person, fish at {b}, burgers at {c} and cocktails at {d}.",
+  "Les riz coûtent à partir de {a} par personne, les poissons {b}, les hamburgers {c} et les cocktails {d}.",
+  "Reisgerichte kosten ab {a} pro Person, Fisch ab {b}, Burger ab {c} und Cocktails ab {d}.",
+  "I risi partono da {a} a persona, il pesce da {b}, gli hamburger da {c} e i cocktail da {d}.",
+  "Els arrossos costen des de {a} per persona, el peix des de {b}, les hamburgueses des de {c} i els còctels des de {d}."
  ]
 }
