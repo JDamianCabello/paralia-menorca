@@ -1,0 +1,100 @@
+{
+ "G": [
+  "gluten",
+  "gluten",
+  "gluten",
+  "Gluten",
+  "glutine"
+ ],
+ "L": [
+  "lácteos",
+  "dairy",
+  "lait",
+  "Milch",
+  "latticini"
+ ],
+ "H": [
+  "huevo",
+  "egg",
+  "œuf",
+  "Ei",
+  "uova"
+ ],
+ "P": [
+  "pescado",
+  "fish",
+  "poisson",
+  "Fisch",
+  "pesce"
+ ],
+ "C": [
+  "crustáceos",
+  "crustaceans",
+  "crustacés",
+  "Krebstiere",
+  "crostacei"
+ ],
+ "M": [
+  "moluscos",
+  "molluscs",
+  "mollusques",
+  "Weichtiere",
+  "molluschi"
+ ],
+ "J": [
+  "soja",
+  "soya",
+  "soja",
+  "Soja",
+  "soia"
+ ],
+ "S": [
+  "sulfitos",
+  "sulphites",
+  "sulfites",
+  "Sulfite",
+  "solfiti"
+ ],
+ "Z": [
+  "mostaza",
+  "mustard",
+  "moutarde",
+  "Senf",
+  "senape"
+ ],
+ "E": [
+  "sésamo",
+  "sesame",
+  "sésame",
+  "Sesam",
+  "sesamo"
+ ],
+ "O": [
+  "apio",
+  "celery",
+  "céleri",
+  "Sellerie",
+  "sedano"
+ ],
+ "F": [
+  "frutos de cáscara",
+  "nuts",
+  "fruits à coque",
+  "Schalenfrüchte",
+  "frutta a guscio"
+ ],
+ "K": [
+  "cacahuetes",
+  "peanuts",
+  "arachides",
+  "Erdnüsse",
+  "arachidi"
+ ],
+ "U": [
+  "altramuces",
+  "lupin",
+  "lupin",
+  "Lupinen",
+  "lupini"
+ ]
+}

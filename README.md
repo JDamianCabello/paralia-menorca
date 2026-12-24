@@ -1,0 +1,29 @@
+# Paralia, nueva web (demo)
+
+- `docs/`: la web lista para GitHub Pages. Se genera sola, no la edites a mano.
+- `fuente/`: textos, carta, estilos y código.
+
+## Cambiar algo
+
+1. Edita `fuente/datos/carta.json` (platos, precios, alérgenos), `textos.json` (cinco idiomas) o `config.json`.
+2. Ejecuta `node fuente/build.mjs` (Node 18 o superior, sin instalar nada).
+3. Sube los cambios.
+
+También genera `Paralia 3.0 demo.html`, la web en un solo archivo, que no se sube al repositorio.
+
+## config.json
+
+- `publicada`: con `false` hay avisos de demo y Google no la indexa. Ponlo en `true` solo con todo validado.
+- `dominio`: dirección final, sin barra al final. La usan Google y la vista previa de WhatsApp.
+- `reservas.canal`: `demo`, `whatsapp` o `correo`. Para WhatsApp, rellena `whatsapp` con prefijo (34...).
+- `reservas.comida`, `cena` y `maxPersonas`: valores de ejemplo, por confirmar con el restaurante.
+
+## Antes de publicar en el dominio real
+
+- [ ] El restaurante valida precios, alérgenos, horario y temporada.
+- [ ] Resolver los platos con `porConfirmar` en `carta.json`: hamburguesa vegana, bacalao frito y Tiki Paralia.
+- [ ] Confirmar los derechos de las fotos de Menorcatour.com.
+- [ ] Decidir el canal de reservas.
+- [ ] Añadir aviso legal y política de privacidad.
+- [ ] Copiar de la web antigua los PDF de `carta/` y `politica-de-cookies.html`, para no romper enlaces.
+- [ ] Revisar las traducciones con nativos.

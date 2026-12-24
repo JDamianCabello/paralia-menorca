@@ -1,0 +1,2048 @@
+[
+ {
+  "id": "comida",
+  "grupos": [
+   {
+    "id": "picar",
+    "titulo": [
+     "Para picar",
+     "Starters and sharing plates",
+     "À partager",
+     "Zum Teilen",
+     "Da condividere"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "tomates-alinados-con-piparra",
+      "nombre": [
+       "Tomates aliñados con piparra",
+       "Tomato salad with piparra pepper",
+       "Salade de tomates aux piments piparra",
+       "Tomatensalat mit Piparra-Peperoni",
+       "Insalata di pomodori con peperoncini piparra"
+      ],
+      "precio": 14,
+      "alergenos": [
+       "S"
+      ]
+     },
+     {
+      "id": "ensalada-griega-de-la-casa",
+      "nombre": [
+       "Ensalada griega de la casa",
+       "House Greek salad",
+       "Salade grecque maison",
+       "Griechischer Salat nach Art des Hauses",
+       "Insalata greca della casa"
+      ],
+      "precio": 14,
+      "alergenos": [
+       "L",
+       "Z"
+      ]
+     },
+     {
+      "id": "ensalada-de-burrata-con-fruta-de-temporada",
+      "nombre": [
+       "Ensalada de burrata con fruta de temporada",
+       "Burrata salad with seasonal fruit",
+       "Salade de burrata aux fruits de saison",
+       "Burrata-Salat mit Früchten der Saison",
+       "Insalata di burrata con frutta di stagione"
+      ],
+      "precio": 14.5,
+      "alergenos": [
+       "L"
+      ]
+     },
+     {
+      "id": "ensaladilla-de-boniato",
+      "nombre": [
+       "Ensaladilla de boniato",
+       "Sweet potato ensaladilla",
+       "Salade de patate douce",
+       "Süßkartoffelsalat",
+       "Insalata russa di patate dolci"
+      ],
+      "precio": 13.5,
+      "alergenos": [
+       "P",
+       "L",
+       "J"
+      ]
+     },
+     {
+      "id": "gambas-al-ajillo",
+      "nombre": [
+       "Gambas al ajillo",
+       "Prawns in garlic oil",
+       "Crevettes à l’ail",
+       "Garnelen in Knoblauchöl",
+       "Gamberi all’aglio"
+      ],
+      "precio": 20,
+      "alergenos": [
+       "C"
+      ]
+     },
+     {
+      "id": "calamar-a-la-andaluza",
+      "nombre": [
+       "Calamar a la andaluza",
+       "Fried squid rings",
+       "Calamar à l’andalouse",
+       "Frittierte Tintenfischringe",
+       "Calamari fritti all’andalusa"
+      ],
+      "precio": 19.5,
+      "alergenos": [
+       "M"
+      ]
+     },
+     {
+      "id": "fritura-de-pescado",
+      "nombre": [
+       "Fritura de pescado",
+       "Mixed fried fish",
+       "Friture de poissons",
+       "Gemischter frittierter Fisch",
+       "Frittura di pesce"
+      ],
+      "precio": 23,
+      "alergenos": [
+       "P",
+       "C",
+       "M"
+      ]
+     },
+     {
+      "id": "mejillones-al-vapor-o-a-la-marinera",
+      "nombre": [
+       "Mejillones al vapor o a la marinera",
+       "Mussels, steamed or marinera",
+       "Moules à la vapeur ou marinière",
+       "Miesmuscheln, gedämpft oder in Marinera-Sauce",
+       "Cozze al vapore o alla marinara"
+      ],
+      "precio": 14,
+      "alergenos": [
+       "M",
+       "S",
+       "C",
+       "P"
+      ]
+     },
+     {
+      "id": "gamba-frita-con-tempura-negra",
+      "nombre": [
+       "Gamba frita con tempura negra",
+       "Prawns fried in black tempura",
+       "Crevettes en tempura noire",
+       "Garnelen in schwarzer Tempura",
+       "Gamberi in tempura nera"
+      ],
+      "precio": 15.5,
+      "alergenos": [
+       "C",
+       "L",
+       "H",
+       "M",
+       "J"
+      ],
+      "foto": "gamba-tempura-negra"
+     },
+     {
+      "id": "tabla-de-quesos",
+      "nombre": [
+       "Tabla de quesos",
+       "Cheese board",
+       "Planche de fromages",
+       "Käseplatte",
+       "Tagliere di formaggi"
+      ],
+      "precio": 14.5,
+      "alergenos": [
+       "L"
+      ]
+     },
+     {
+      "id": "croqueta-de-sobrasada-y-queso",
+      "nombre": [
+       "Croqueta de sobrasada y queso",
+       "Sobrasada and cheese croquette",
+       "Croquette de sobrasada et fromage",
+       "Krokette mit Sobrasada und Käse",
+       "Crocchetta di sobrasada e formaggio"
+      ],
+      "precio": 2.5,
+      "alergenos": [
+       "L",
+       "H"
+      ]
+     },
+     {
+      "id": "parrillada-de-verduras",
+      "nombre": [
+       "Parrillada de verduras",
+       "Grilled vegetables",
+       "Légumes grillés",
+       "Gegrilltes Gemüse",
+       "Verdure alla griglia"
+      ],
+      "precio": 13,
+      "alergenos": []
+     },
+     {
+      "id": "patatas-con-espuma-de-kimchi-y-tajin",
+      "nombre": [
+       "Patatas con espuma de kimchi y tajín",
+       "Chips with kimchi foam and tajín",
+       "Frites, mousse de kimchi et tajín",
+       "Pommes mit Kimchi-Schaum und Tajín",
+       "Patatine con spuma di kimchi e tajín"
+      ],
+      "precio": 15.5,
+      "alergenos": [
+       "G",
+       "H"
+      ]
+     },
+     {
+      "id": "brioche-con-carrillera",
+      "nombre": [
+       "Brioche con carrillera",
+       "Brioche with stewed beef cheek",
+       "Brioche à la joue de veau",
+       "Brioche mit geschmorten Bäckchen",
+       "Brioche con guancia brasata"
+      ],
+      "precio": 15.5,
+      "alergenos": [
+       "G",
+       "L",
+       "S",
+       "J"
+      ]
+     },
+     {
+      "id": "alcachofa-con-queso-de-mahon-e-iberico",
+      "nombre": [
+       "Alcachofa con queso de Mahón e ibérico",
+       "Artichoke with Mahón cheese and Iberian ham",
+       "Artichaut au fromage de Mahón et jambon ibérique",
+       "Artischocke mit Mahón-Käse und Ibérico-Schinken",
+       "Carciofo con formaggio di Mahón e prosciutto iberico"
+      ],
+      "precio": 14,
+      "alergenos": [
+       "L"
+      ]
+     },
+     {
+      "id": "bunuelos-de-espinaca-y-gamba-de-menorca",
+      "nombre": [
+       "Buñuelos de espinaca y gamba de Menorca",
+       "Spinach and Menorcan prawn fritters",
+       "Beignets d’épinards et crevettes de Minorque",
+       "Spinatkrapfen mit Menorca-Garnelen",
+       "Frittelle di spinaci e gamberi di Minorca"
+      ],
+      "precio": 14.5,
+      "alergenos": [
+       "C",
+       "P",
+       "L",
+       "H",
+       "O",
+       "J"
+      ],
+      "foto": "bunuelos"
+     },
+     {
+      "id": "steak-tartar-de-la-casa",
+      "nombre": [
+       "Steak tartar de la casa",
+       "House steak tartare",
+       "Steak tartare maison",
+       "Steak Tartar des Hauses",
+       "Tartare di manzo della casa"
+      ],
+      "precio": 20.5,
+      "alergenos": [
+       "P",
+       "Z",
+       "G"
+      ]
+     },
+     {
+      "id": "tartar-de-atun",
+      "nombre": [
+       "Tartar de atún",
+       "Tuna tartare",
+       "Tartare de thon",
+       "Thunfischtatar",
+       "Tartare di tonno"
+      ],
+      "precio": 23,
+      "alergenos": [
+       "G",
+       "J",
+       "P",
+       "E",
+       "S",
+       "H"
+      ]
+     },
+     {
+      "id": "vieiras-con-picada-de-aceite-ajo-jengibre-y-cilantro",
+      "nombre": [
+       "Vieiras con picada de aceite, ajo, jengibre y cilantro",
+       "Scallops with garlic, ginger and coriander oil",
+       "Saint-Jacques à l’huile, ail, gingembre et coriandre",
+       "Jakobsmuscheln mit Öl, Knoblauch, Ingwer und Koriander",
+       "Capesante con olio, aglio, zenzero e coriandolo"
+      ],
+      "precio": 15,
+      "alergenos": [
+       "M"
+      ]
+     },
+     {
+      "id": "nuestra-gilda-con-queso-de-mahon",
+      "nombre": [
+       "Nuestra gilda con queso de Mahón",
+       "Our anchovy gilda with Mahón cheese",
+       "Notre gilda d’anchois et fromage de Mahón",
+       "Unsere Gilda mit Sardelle und Mahón-Käse",
+       "La nostra gilda con acciuga e formaggio di Mahón"
+      ],
+      "precio": 3.8,
+      "alergenos": [
+       "L",
+       "P",
+       "S"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "arroces",
+    "titulo": [
+     "Arroces",
+     "Rice dishes",
+     "Riz",
+     "Reisgerichte",
+     "Risi"
+    ],
+    "nota": [
+     "Mínimo dos personas. Pueden contener trazas de crustáceos, pescado, soja, huevo, apio y moluscos. Pregunta por el arroz del día.",
+     "Minimum two people. May contain traces of crustaceans, fish, soya, egg, celery and molluscs. Ask about our rice of the day.",
+     "Minimum deux personnes. Traces possibles de crustacés, poisson, soja, œuf, céleri et mollusques. Demandez le riz du jour.",
+     "Ab zwei Personen. Kann Spuren von Krebstieren, Fisch, Soja, Ei, Sellerie und Weichtieren enthalten. Frag nach dem Reis des Tages.",
+     "Minimo due persone. Possibili tracce di crostacei, pesce, soia, uova, sedano e molluschi. Chiedi del riso del giorno."
+    ],
+    "porPersona": true,
+    "platos": [
+     {
+      "id": "paella-marinera",
+      "nombre": [
+       "Paella marinera",
+       "Fish and shellfish paella",
+       "Paella marinière",
+       "Paella mit Fisch und Meeresfrüchten",
+       "Paella di pesce e frutti di mare"
+      ],
+      "precio": 24.5,
+      "alergenos": [
+       "S"
+      ]
+     },
+     {
+      "id": "paella-mixta",
+      "nombre": [
+       "Paella mixta",
+       "Meat and shellfish paella",
+       "Paella mixte",
+       "Gemischte Paella mit Fleisch und Meeresfrüchten",
+       "Paella mista di carne e frutti di mare"
+      ],
+      "precio": 20.5,
+      "alergenos": [
+       "S"
+      ]
+     },
+     {
+      "id": "paella-de-verduras",
+      "nombre": [
+       "Paella de verduras",
+       "Vegetable paella",
+       "Paella aux légumes",
+       "Gemüse-Paella",
+       "Paella di verdure"
+      ],
+      "precio": 19.5,
+      "alergenos": []
+     },
+     {
+      "id": "arroz-negro",
+      "nombre": [
+       "Arroz negro",
+       "Black rice",
+       "Riz noir",
+       "Schwarzer Reis",
+       "Riso nero"
+      ],
+      "precio": 22.5,
+      "alergenos": [
+       "S",
+       "L"
+      ],
+      "foto": "arroz-negro"
+     },
+     {
+      "id": "arroz-del-senyoret",
+      "nombre": [
+       "Arroz del senyoret",
+       "Arroz del senyoret (seafood rice, all peeled)",
+       "Arroz del senyoret (fruits de mer décortiqués)",
+       "Arroz del senyoret (Reis mit geschälten Meeresfrüchten)",
+       "Arroz del senyoret (riso ai frutti di mare sgusciati)"
+      ],
+      "precio": 22.5,
+      "alergenos": [
+       "S"
+      ]
+     },
+     {
+      "id": "arroz-de-solomillo-de-ternera",
+      "nombre": [
+       "Arroz de solomillo de ternera",
+       "Beef fillet rice",
+       "Riz au filet de bœuf",
+       "Reis mit Rinderfilet",
+       "Riso con filetto di manzo"
+      ],
+      "precio": 25,
+      "alergenos": [
+       "S"
+      ],
+      "foto": "arroz-solomillo"
+     },
+     {
+      "id": "arroz-de-langosta",
+      "nombre": [
+       "Arroz de langosta",
+       "Lobster rice",
+       "Riz à la langouste",
+       "Reis mit Languste",
+       "Riso all’aragosta"
+      ],
+      "precio": 36.5,
+      "alergenos": [
+       "S"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pescados",
+    "titulo": [
+     "Pescados",
+     "Fish",
+     "Poissons",
+     "Fisch",
+     "Pesce"
+    ],
+    "nota": [
+     "Pregunta por el pescado del día.",
+     "Ask about our fish of the day.",
+     "Demandez le poisson du jour.",
+     "Frag nach dem Fisch des Tages.",
+     "Chiedi del pesce del giorno."
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "calamar-a-la-plancha",
+      "nombre": [
+       "Calamar a la plancha",
+       "Grilled squid",
+       "Calamar grillé",
+       "Gegrillter Tintenfisch",
+       "Calamaro alla piastra"
+      ],
+      "precio": 21,
+      "alergenos": [
+       "M"
+      ],
+      "foto": "calamar-plancha"
+     },
+     {
+      "id": "bacalao-frito-con-salsa-del-piquillo",
+      "nombre": [
+       "Bacalao frito con salsa del piquillo",
+       "Fried cod with piquillo pepper sauce",
+       "Morue frite, sauce aux poivrons piquillo",
+       "Frittierter Kabeljau mit Piquillo-Sauce",
+       "Baccalà fritto con salsa di peperoni piquillo"
+      ],
+      "precio": 17.5,
+      "alergenos": [
+       "P",
+       "H",
+       "L"
+      ],
+      "porConfirmar": true
+     },
+     {
+      "id": "lubina-a-la-plancha",
+      "nombre": [
+       "Lubina a la plancha",
+       "Grilled sea bass",
+       "Bar grillé",
+       "Gegrillter Wolfsbarsch",
+       "Branzino alla piastra"
+      ],
+      "precio": 19.5,
+      "alergenos": [
+       "P"
+      ]
+     },
+     {
+      "id": "salmon-a-la-plancha",
+      "nombre": [
+       "Salmón a la plancha",
+       "Grilled salmon",
+       "Saumon grillé",
+       "Gegrillter Lachs",
+       "Salmone alla piastra"
+      ],
+      "precio": 22,
+      "alergenos": [
+       "P"
+      ]
+     },
+     {
+      "id": "gamba-roja-de-menorca-a-la-plancha",
+      "nombre": [
+       "Gamba roja de Menorca a la plancha",
+       "Grilled Menorcan red prawns",
+       "Crevettes rouges de Minorque grillées",
+       "Gegrillte rote Garnelen aus Menorca",
+       "Gambero rosso di Minorca alla piastra"
+      ],
+      "precio": null,
+      "alergenos": [
+       "C"
+      ]
+     },
+     {
+      "id": "langosta-frita-con-patatas-y-huevos",
+      "nombre": [
+       "Langosta frita con patatas y huevos",
+       "Fried lobster with potatoes and eggs",
+       "Langouste frite, pommes de terre et œufs",
+       "Gebratene Languste mit Kartoffeln und Eiern",
+       "Aragosta fritta con patate e uova"
+      ],
+      "precio": null,
+      "alergenos": [
+       "C",
+       "H"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "carnes",
+    "titulo": [
+     "Carnes",
+     "Meat",
+     "Viandes",
+     "Fleisch",
+     "Carne"
+    ],
+    "nota": [
+     "Salsa de queso de Mahón o de pimienta: 3,00 €",
+     "Mahón cheese or peppercorn sauce: €3.00",
+     "Sauce au fromage de Mahón ou au poivre : 3,00 €",
+     "Mahón-Käse- oder Pfeffersauce: 3,00 €",
+     "Salsa al formaggio di Mahón o al pepe: 3,00 €"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "entrecot-de-ternera",
+      "nombre": [
+       "Entrecot de ternera",
+       "Beef entrecôte",
+       "Entrecôte de bœuf",
+       "Rinder-Entrecôte",
+       "Entrecôte di manzo"
+      ],
+      "precio": 23,
+      "alergenos": []
+     },
+     {
+      "id": "solomillo-de-ternera",
+      "nombre": [
+       "Solomillo de ternera",
+       "Beef fillet",
+       "Filet de bœuf",
+       "Rinderfilet",
+       "Filetto di manzo"
+      ],
+      "precio": 26,
+      "alergenos": []
+     },
+     {
+      "id": "pollo-con-salsa-de-queso-de-sarangi",
+      "nombre": [
+       "Pollo con salsa de queso de Sarangi",
+       "Chicken in Sarangi Mahón cheese sauce",
+       "Poulet, sauce au fromage de Minorque",
+       "Hähnchen in Käsesauce von Sarangi",
+       "Pollo con salsa al formaggio di Sarangi"
+      ],
+      "precio": 17.5,
+      "alergenos": [
+       "L"
+      ]
+     },
+     {
+      "id": "solomillo-de-cerdo-con-nuestra-salsa-de-pimienta",
+      "nombre": [
+       "Solomillo de cerdo con nuestra salsa de pimienta",
+       "Pork fillet with our peppercorn sauce",
+       "Filet mignon de porc, sauce au poivre",
+       "Schweinefilet mit unserer Pfeffersauce",
+       "Filetto di maiale con la nostra salsa al pepe"
+      ],
+      "precio": 21,
+      "alergenos": [
+       "G",
+       "H",
+       "L",
+       "J",
+       "M",
+       "P",
+       "C"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hamburguesas",
+    "titulo": [
+     "Hamburguesas",
+     "Burgers",
+     "Hamburgers",
+     "Burger",
+     "Hamburger"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "hamburguesa-clasica-de-ternera",
+      "nombre": [
+       "Hamburguesa clásica de ternera",
+       "Classic beef burger",
+       "Hamburger classique au bœuf",
+       "Klassischer Rindfleischburger",
+       "Hamburger classico di manzo"
+      ],
+      "detalle": [
+       "Lechuga, tomate y cebolla",
+       "Lettuce, tomato and onion",
+       "Salade, tomate et oignon",
+       "Salat, Tomate und Zwiebel",
+       "Lattuga, pomodoro e cipolla"
+      ],
+      "precio": 13,
+      "alergenos": [
+       "G",
+       "H",
+       "L"
+      ]
+     },
+     {
+      "id": "hamburguesa-de-pollo-crujiente",
+      "nombre": [
+       "Hamburguesa de pollo crujiente",
+       "Crispy chicken burger",
+       "Hamburger au poulet croustillant",
+       "Knuspriger Hähnchenburger",
+       "Hamburger di pollo croccante"
+      ],
+      "detalle": [
+       "Lechuga, tomate y cebolla",
+       "Lettuce, tomato and onion",
+       "Salade, tomate et oignon",
+       "Salat, Tomate und Zwiebel",
+       "Lattuga, pomodoro e cipolla"
+      ],
+      "precio": 12.5,
+      "alergenos": [
+       "G",
+       "H",
+       "L",
+       "J",
+       "Z"
+      ]
+     },
+     {
+      "id": "hamburguesa-vegana",
+      "nombre": [
+       "Hamburguesa vegana",
+       "Vegan burger",
+       "Hamburger végan",
+       "Veganer Burger",
+       "Hamburger vegano"
+      ],
+      "detalle": [
+       "Aguacate y tomate",
+       "Avocado and tomato",
+       "Avocat et tomate",
+       "Avocado und Tomate",
+       "Avocado e pomodoro"
+      ],
+      "precio": 13.5,
+      "alergenos": [
+       "G",
+       "H",
+       "L"
+      ],
+      "porConfirmar": true
+     },
+     {
+      "id": "hamburguesa-double-smash",
+      "nombre": [
+       "Hamburguesa double smash",
+       "Double smash burger",
+       "Hamburger double smash",
+       "Double Smash Burger",
+       "Double smash burger"
+      ],
+      "detalle": [
+       "Queso de Mahón y beicon",
+       "Mahón cheese and bacon",
+       "Fromage de Mahón et bacon",
+       "Mahón-Käse und Bacon",
+       "Formaggio di Mahón e bacon"
+      ],
+      "precio": 14.5,
+      "alergenos": [
+       "G",
+       "H",
+       "L",
+       "J",
+       "Z"
+      ]
+     },
+     {
+      "id": "hamburguesa-menorquina",
+      "nombre": [
+       "Hamburguesa menorquina",
+       "Menorcan burger",
+       "Hamburger minorquin",
+       "Menorquinischer Burger",
+       "Hamburger minorchino"
+      ],
+      "detalle": [
+       "Mermelada de sobrasada y queso de Mahón",
+       "Sobrasada jam and Mahón cheese",
+       "Confiture de sobrasada et fromage de Mahón",
+       "Sobrasada-Marmelade und Mahón-Käse",
+       "Marmellata di sobrasada e formaggio di Mahón"
+      ],
+      "precio": 14,
+      "alergenos": [
+       "G",
+       "H",
+       "L",
+       "J"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ninos",
+    "titulo": [
+     "Para los niños",
+     "For the kids",
+     "Pour les enfants",
+     "Für Kinder",
+     "Per i bambini"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "hamburguesa-para-ninos",
+      "nombre": [
+       "Hamburguesa para niños",
+       "Kids’ burger",
+       "Hamburger enfant",
+       "Kinderburger",
+       "Hamburger per bambini"
+      ],
+      "precio": 8,
+      "alergenos": [
+       "G",
+       "H",
+       "L"
+      ]
+     },
+     {
+      "id": "espaguetis-a-la-bolonesa",
+      "nombre": [
+       "Espaguetis a la boloñesa",
+       "Spaghetti bolognese",
+       "Spaghettis à la bolognaise",
+       "Spaghetti Bolognese",
+       "Spaghetti alla bolognese"
+      ],
+      "precio": 8,
+      "alergenos": [
+       "G",
+       "S"
+      ]
+     },
+     {
+      "id": "pollo-empanado-con-patatas",
+      "nombre": [
+       "Pollo empanado con patatas",
+       "Breaded chicken with chips",
+       "Poulet pané avec frites",
+       "Paniertes Hähnchen mit Pommes",
+       "Pollo impanato con patatine"
+      ],
+      "precio": 8,
+      "alergenos": [
+       "H"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vinos",
+  "grupos": [
+   {
+    "id": "blancos",
+    "titulo": [
+     "Blancos",
+     "White",
+     "Blancs",
+     "Weißweine",
+     "Bianchi"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "b-binitord-blanc",
+      "nombre": [
+       "Binitord Blanc",
+       "Binitord Blanc",
+       "Binitord Blanc",
+       "Binitord Blanc",
+       "Binitord Blanc"
+      ],
+      "detalle": [
+       "Menorca, Chardonnay, Malvasía, Macabeo",
+       "Menorca, Chardonnay, Malvasía, Macabeo",
+       "Menorca, Chardonnay, Malvasía, Macabeo",
+       "Menorca, Chardonnay, Malvasía, Macabeo",
+       "Menorca, Chardonnay, Malvasía, Macabeo"
+      ],
+      "precio": 28
+     },
+     {
+      "id": "b-habla-de-ti",
+      "nombre": [
+       "Habla de ti",
+       "Habla de ti",
+       "Habla de ti",
+       "Habla de ti",
+       "Habla de ti"
+      ],
+      "detalle": [
+       "Extremadura, Sauvignon Blanc",
+       "Extremadura, Sauvignon Blanc",
+       "Extremadura, Sauvignon Blanc",
+       "Extremadura, Sauvignon Blanc",
+       "Extremadura, Sauvignon Blanc"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "b-txomin-etxaniz",
+      "nombre": [
+       "Txomin Etxaniz",
+       "Txomin Etxaniz",
+       "Txomin Etxaniz",
+       "Txomin Etxaniz",
+       "Txomin Etxaniz"
+      ],
+      "detalle": [
+       "Getariako Txakolina, Hondarrabi Zuri",
+       "Getariako Txakolina, Hondarrabi Zuri",
+       "Getariako Txakolina, Hondarrabi Zuri",
+       "Getariako Txakolina, Hondarrabi Zuri",
+       "Getariako Txakolina, Hondarrabi Zuri"
+      ],
+      "precio": 21.5
+     },
+     {
+      "id": "b-nereida",
+      "nombre": [
+       "Nereida",
+       "Nereida",
+       "Nereida",
+       "Nereida",
+       "Nereida"
+      ],
+      "detalle": [
+       "Ribeiro, Treixadura, Godello, Torrontés",
+       "Ribeiro, Treixadura, Godello, Torrontés",
+       "Ribeiro, Treixadura, Godello, Torrontés",
+       "Ribeiro, Treixadura, Godello, Torrontés",
+       "Ribeiro, Treixadura, Godello, Torrontés"
+      ],
+      "precio": 19
+     },
+     {
+      "id": "b-gotas-de-mar",
+      "nombre": [
+       "Gotas de Mar",
+       "Gotas de Mar",
+       "Gotas de Mar",
+       "Gotas de Mar",
+       "Gotas de Mar"
+      ],
+      "detalle": [
+       "Ribeiro, Godello",
+       "Ribeiro, Godello",
+       "Ribeiro, Godello",
+       "Ribeiro, Godello",
+       "Ribeiro, Godello"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "b-pazo-de-seoanes",
+      "nombre": [
+       "Pazo de Seoanes",
+       "Pazo de Seoanes",
+       "Pazo de Seoanes",
+       "Pazo de Seoanes",
+       "Pazo de Seoanes"
+      ],
+      "detalle": [
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "b-mar-de-frades",
+      "nombre": [
+       "Mar de Frades",
+       "Mar de Frades",
+       "Mar de Frades",
+       "Mar de Frades",
+       "Mar de Frades"
+      ],
+      "detalle": [
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño"
+      ],
+      "precio": 29
+     },
+     {
+      "id": "b-terras-gauda",
+      "nombre": [
+       "Terras Gauda",
+       "Terras Gauda",
+       "Terras Gauda",
+       "Terras Gauda",
+       "Terras Gauda"
+      ],
+      "detalle": [
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño",
+       "Rías Baixas, Albariño"
+      ],
+      "precio": 28
+     },
+     {
+      "id": "b-peces-de-ciudad",
+      "nombre": [
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad"
+      ],
+      "detalle": [
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo"
+      ],
+      "precio": 19
+     },
+     {
+      "id": "b-javier-sanz",
+      "nombre": [
+       "Javier Sanz",
+       "Javier Sanz",
+       "Javier Sanz",
+       "Javier Sanz",
+       "Javier Sanz"
+      ],
+      "detalle": [
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "b-pecho-liebre",
+      "nombre": [
+       "Pecho Liebre",
+       "Pecho Liebre",
+       "Pecho Liebre",
+       "Pecho Liebre",
+       "Pecho Liebre"
+      ],
+      "detalle": [
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "b-jose-pariente",
+      "nombre": [
+       "José Pariente",
+       "José Pariente",
+       "José Pariente",
+       "José Pariente",
+       "José Pariente"
+      ],
+      "detalle": [
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "b-bicicletas-y-peces",
+      "nombre": [
+       "Bicicletas y Peces",
+       "Bicicletas y Peces",
+       "Bicicletas y Peces",
+       "Bicicletas y Peces",
+       "Bicicletas y Peces"
+      ],
+      "detalle": [
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo",
+       "Rueda, Verdejo"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "b-cyatho",
+      "nombre": [
+       "Cyatho",
+       "Cyatho",
+       "Cyatho",
+       "Cyatho",
+       "Cyatho"
+      ],
+      "detalle": [
+       "Rueda, Sauvignon Blanc",
+       "Rueda, Sauvignon Blanc",
+       "Rueda, Sauvignon Blanc",
+       "Rueda, Sauvignon Blanc",
+       "Rueda, Sauvignon Blanc"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "b-can-sumoi",
+      "nombre": [
+       "Can Sumoi",
+       "Can Sumoi",
+       "Can Sumoi",
+       "Can Sumoi",
+       "Can Sumoi"
+      ],
+      "detalle": [
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "b-il-lusio-raventos-rosell",
+      "nombre": [
+       "Il·lusió Raventós Rosell",
+       "Il·lusió Raventós Rosell",
+       "Il·lusió Raventós Rosell",
+       "Il·lusió Raventós Rosell",
+       "Il·lusió Raventós Rosell"
+      ],
+      "detalle": [
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo",
+       "Penedès, Xarel·lo"
+      ],
+      "precio": 19
+     },
+     {
+      "id": "b-o-luar-do-sil",
+      "nombre": [
+       "O Luar do Sil",
+       "O Luar do Sil",
+       "O Luar do Sil",
+       "O Luar do Sil",
+       "O Luar do Sil"
+      ],
+      "detalle": [
+       "Bierzo, Godello",
+       "Bierzo, Godello",
+       "Bierzo, Godello",
+       "Bierzo, Godello",
+       "Bierzo, Godello"
+      ],
+      "precio": 24.5
+     },
+     {
+      "id": "b-ladairo",
+      "nombre": [
+       "Ladairo",
+       "Ladairo",
+       "Ladairo",
+       "Ladairo",
+       "Ladairo"
+      ],
+      "detalle": [
+       "Monterrei, Treixadura, Godello",
+       "Monterrei, Treixadura, Godello",
+       "Monterrei, Treixadura, Godello",
+       "Monterrei, Treixadura, Godello",
+       "Monterrei, Treixadura, Godello"
+      ],
+      "precio": 22
+     },
+     {
+      "id": "b-ropiteau",
+      "nombre": [
+       "Ropiteau",
+       "Ropiteau",
+       "Ropiteau",
+       "Ropiteau",
+       "Ropiteau"
+      ],
+      "detalle": [
+       "Bourgogne, Chardonnay",
+       "Bourgogne, Chardonnay",
+       "Bourgogne, Chardonnay",
+       "Bourgogne, Chardonnay",
+       "Bourgogne, Chardonnay"
+      ],
+      "precio": 21.5
+     },
+     {
+      "id": "b-cloudy-bay",
+      "nombre": [
+       "Cloudy Bay",
+       "Cloudy Bay",
+       "Cloudy Bay",
+       "Cloudy Bay",
+       "Cloudy Bay"
+      ],
+      "detalle": [
+       "New Zealand, Sauvignon Blanc",
+       "New Zealand, Sauvignon Blanc",
+       "New Zealand, Sauvignon Blanc",
+       "New Zealand, Sauvignon Blanc",
+       "New Zealand, Sauvignon Blanc"
+      ],
+      "precio": 46
+     }
+    ]
+   },
+   {
+    "id": "rosados",
+    "titulo": [
+     "Rosados",
+     "Rosé",
+     "Rosés",
+     "Roséweine",
+     "Rosati"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "r-binitord",
+      "nombre": [
+       "Binitord",
+       "Binitord",
+       "Binitord",
+       "Binitord",
+       "Binitord"
+      ],
+      "detalle": [
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah",
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah",
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah",
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah",
+       "Menorca, Cabernet Sauvignon, Merlot, Syrah"
+      ],
+      "precio": 26
+     },
+     {
+      "id": "r-chivite-las-fincas",
+      "nombre": [
+       "Chivite Las Fincas",
+       "Chivite Las Fincas",
+       "Chivite Las Fincas",
+       "Chivite Las Fincas",
+       "Chivite Las Fincas"
+      ],
+      "detalle": [
+       "Navarra, Garnacha, Tempranillo",
+       "Navarra, Garnacha, Tempranillo",
+       "Navarra, Garnacha, Tempranillo",
+       "Navarra, Garnacha, Tempranillo",
+       "Navarra, Garnacha, Tempranillo"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "r-muga",
+      "nombre": [
+       "Muga",
+       "Muga",
+       "Muga",
+       "Muga",
+       "Muga"
+      ],
+      "detalle": [
+       "Rioja, Garnacha, Viura, Tempranillo",
+       "Rioja, Garnacha, Viura, Tempranillo",
+       "Rioja, Garnacha, Viura, Tempranillo",
+       "Rioja, Garnacha, Viura, Tempranillo",
+       "Rioja, Garnacha, Viura, Tempranillo"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "r-barcolobo",
+      "nombre": [
+       "Barcolobo",
+       "Barcolobo",
+       "Barcolobo",
+       "Barcolobo",
+       "Barcolobo"
+      ],
+      "detalle": [
+       "Castilla y León, Tempranillo",
+       "Castilla y León, Tempranillo",
+       "Castilla y León, Tempranillo",
+       "Castilla y León, Tempranillo",
+       "Castilla y León, Tempranillo"
+      ],
+      "precio": 25
+     },
+     {
+      "id": "r-chateau-de-berne-romance",
+      "nombre": [
+       "Château de Berne Romance",
+       "Château de Berne Romance",
+       "Château de Berne Romance",
+       "Château de Berne Romance",
+       "Château de Berne Romance"
+      ],
+      "detalle": [
+       "Côtes de Provence, Garnacha",
+       "Côtes de Provence, Garnacha",
+       "Côtes de Provence, Garnacha",
+       "Côtes de Provence, Garnacha",
+       "Côtes de Provence, Garnacha"
+      ],
+      "precio": 23
+     }
+    ]
+   },
+   {
+    "id": "tintos",
+    "titulo": [
+     "Tintos",
+     "Red",
+     "Rouges",
+     "Rotweine",
+     "Rossi"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "t-binitord",
+      "nombre": [
+       "Binitord",
+       "Binitord",
+       "Binitord",
+       "Binitord",
+       "Binitord"
+      ],
+      "detalle": [
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot",
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot",
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot",
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot",
+       "Menorca, Cabernet Sauvignon, Syrah, Merlot"
+      ],
+      "precio": 28
+     },
+     {
+      "id": "t-luis-canas",
+      "nombre": [
+       "Luis Cañas",
+       "Luis Cañas",
+       "Luis Cañas",
+       "Luis Cañas",
+       "Luis Cañas"
+      ],
+      "detalle": [
+       "Rioja, Tempranillo, Garnacha",
+       "Rioja, Tempranillo, Garnacha",
+       "Rioja, Tempranillo, Garnacha",
+       "Rioja, Tempranillo, Garnacha",
+       "Rioja, Tempranillo, Garnacha"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "t-muga",
+      "nombre": [
+       "Muga",
+       "Muga",
+       "Muga",
+       "Muga",
+       "Muga"
+      ],
+      "detalle": [
+       "Rioja, Tempranillo, Garnacha, Mazuelo",
+       "Rioja, Tempranillo, Garnacha, Mazuelo",
+       "Rioja, Tempranillo, Garnacha, Mazuelo",
+       "Rioja, Tempranillo, Garnacha, Mazuelo",
+       "Rioja, Tempranillo, Garnacha, Mazuelo"
+      ],
+      "precio": 29
+     },
+     {
+      "id": "t-peces-de-ciudad",
+      "nombre": [
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad",
+       "Peces de Ciudad"
+      ],
+      "detalle": [
+       "Rioja, Tempranillo",
+       "Rioja, Tempranillo",
+       "Rioja, Tempranillo",
+       "Rioja, Tempranillo",
+       "Rioja, Tempranillo"
+      ],
+      "precio": 20
+     },
+     {
+      "id": "t-200-monges",
+      "nombre": [
+       "200 Monges",
+       "200 Monges",
+       "200 Monges",
+       "200 Monges",
+       "200 Monges"
+      ],
+      "detalle": [
+       "Rioja, Tempranillo, Graciano, Garnacha",
+       "Rioja, Tempranillo, Graciano, Garnacha",
+       "Rioja, Tempranillo, Graciano, Garnacha",
+       "Rioja, Tempranillo, Graciano, Garnacha",
+       "Rioja, Tempranillo, Graciano, Garnacha"
+      ],
+      "precio": 56
+     },
+     {
+      "id": "t-montelaguna",
+      "nombre": [
+       "Montelaguna",
+       "Montelaguna",
+       "Montelaguna",
+       "Montelaguna",
+       "Montelaguna"
+      ],
+      "detalle": [
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo"
+      ],
+      "precio": 22.5
+     },
+     {
+      "id": "t-prado-rey-origen",
+      "nombre": [
+       "Prado Rey Origen",
+       "Prado Rey Origen",
+       "Prado Rey Origen",
+       "Prado Rey Origen",
+       "Prado Rey Origen"
+      ],
+      "detalle": [
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo"
+      ],
+      "precio": 19
+     },
+     {
+      "id": "t-arzuaga",
+      "nombre": [
+       "Arzuaga",
+       "Arzuaga",
+       "Arzuaga",
+       "Arzuaga",
+       "Arzuaga"
+      ],
+      "detalle": [
+       "Ribera, Albillo, Merlot, Tempranillo",
+       "Ribera, Albillo, Merlot, Tempranillo",
+       "Ribera, Albillo, Merlot, Tempranillo",
+       "Ribera, Albillo, Merlot, Tempranillo",
+       "Ribera, Albillo, Merlot, Tempranillo"
+      ],
+      "precio": 37
+     },
+     {
+      "id": "t-pago-de-capellanes-crianza",
+      "nombre": [
+       "Pago de Capellanes Crianza",
+       "Pago de Capellanes Crianza",
+       "Pago de Capellanes Crianza",
+       "Pago de Capellanes Crianza",
+       "Pago de Capellanes Crianza"
+      ],
+      "detalle": [
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo"
+      ],
+      "precio": 35
+     },
+     {
+      "id": "t-carantona",
+      "nombre": [
+       "Carantoña",
+       "Carantoña",
+       "Carantoña",
+       "Carantoña",
+       "Carantoña"
+      ],
+      "detalle": [
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo",
+       "Ribera, Tempranillo"
+      ],
+      "precio": 23
+     },
+     {
+      "id": "t-scala-dei-prior",
+      "nombre": [
+       "Scala Dei Prior",
+       "Scala Dei Prior",
+       "Scala Dei Prior",
+       "Scala Dei Prior",
+       "Scala Dei Prior"
+      ],
+      "detalle": [
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah",
+       "Priorat, Garnacha, Cariñena, Cabernet Sauvignon, Syrah"
+      ],
+      "precio": 26.5
+     },
+     {
+      "id": "t-mimetic",
+      "nombre": [
+       "Mimetic",
+       "Mimetic",
+       "Mimetic",
+       "Mimetic",
+       "Mimetic"
+      ],
+      "detalle": [
+       "Calatayud, Garnacha",
+       "Calatayud, Garnacha",
+       "Calatayud, Garnacha",
+       "Calatayud, Garnacha",
+       "Calatayud, Garnacha"
+      ],
+      "precio": 21
+     },
+     {
+      "id": "t-habla-del-silencio",
+      "nombre": [
+       "Habla del Silencio",
+       "Habla del Silencio",
+       "Habla del Silencio",
+       "Habla del Silencio",
+       "Habla del Silencio"
+      ],
+      "detalle": [
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo",
+       "Extremadura, Syrah, Cabernet Sauvignon, Tempranillo"
+      ],
+      "precio": 24.5
+     },
+     {
+      "id": "t-lopetito",
+      "nombre": [
+       "Lopetitó",
+       "Lopetitó",
+       "Lopetitó",
+       "Lopetitó",
+       "Lopetitó"
+      ],
+      "detalle": [
+       "Montsant, Syrah, Merlot",
+       "Montsant, Syrah, Merlot",
+       "Montsant, Syrah, Merlot",
+       "Montsant, Syrah, Merlot",
+       "Montsant, Syrah, Merlot"
+      ],
+      "precio": 18.5
+     },
+     {
+      "id": "t-vinaredo",
+      "nombre": [
+       "Viñaredo",
+       "Viñaredo",
+       "Viñaredo",
+       "Viñaredo",
+       "Viñaredo"
+      ],
+      "detalle": [
+       "Valdeorras, Mencía",
+       "Valdeorras, Mencía",
+       "Valdeorras, Mencía",
+       "Valdeorras, Mencía",
+       "Valdeorras, Mencía"
+      ],
+      "precio": 19.5
+     }
+    ]
+   },
+   {
+    "id": "cavas",
+    "titulo": [
+     "Cavas",
+     "Cava",
+     "Cavas",
+     "Cava",
+     "Cava"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "c-ivette",
+      "nombre": [
+       "Ivette",
+       "Ivette",
+       "Ivette",
+       "Ivette",
+       "Ivette"
+      ],
+      "detalle": [
+       "Cava, Macabeo, Xarel·lo, Parellada",
+       "Cava, Macabeo, Xarel·lo, Parellada",
+       "Cava, Macabeo, Xarel·lo, Parellada",
+       "Cava, Macabeo, Xarel·lo, Parellada",
+       "Cava, Macabeo, Xarel·lo, Parellada"
+      ],
+      "precio": 23.5
+     },
+     {
+      "id": "c-parxet",
+      "nombre": [
+       "Parxet",
+       "Parxet",
+       "Parxet",
+       "Parxet",
+       "Parxet"
+      ],
+      "detalle": [
+       "Cava, Pansa Blanca, Macabeo, Parellada",
+       "Cava, Pansa Blanca, Macabeo, Parellada",
+       "Cava, Pansa Blanca, Macabeo, Parellada",
+       "Cava, Pansa Blanca, Macabeo, Parellada",
+       "Cava, Pansa Blanca, Macabeo, Parellada"
+      ],
+      "precio": 28.5
+     },
+     {
+      "id": "c-portium",
+      "nombre": [
+       "Portium",
+       "Portium",
+       "Portium",
+       "Portium",
+       "Portium"
+      ],
+      "detalle": [
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay",
+       "Cava, Macabeo, Xarel·lo, Parellada, Chardonnay"
+      ],
+      "precio": 18.5
+     },
+     {
+      "id": "c-portium-rose",
+      "nombre": [
+       "Portium Rosé",
+       "Portium Rosé",
+       "Portium Rosé",
+       "Portium Rosé",
+       "Portium Rosé"
+      ],
+      "detalle": [
+       "Cava, Pinot Noir",
+       "Cava, Pinot Noir",
+       "Cava, Pinot Noir",
+       "Cava, Pinot Noir",
+       "Cava, Pinot Noir"
+      ],
+      "precio": 19.5
+     }
+    ]
+   },
+   {
+    "id": "champan",
+    "titulo": [
+     "Champán",
+     "Champagne",
+     "Champagnes",
+     "Champagner",
+     "Champagne"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "h-veuve-clicquot",
+      "nombre": [
+       "Veuve Clicquot",
+       "Veuve Clicquot",
+       "Veuve Clicquot",
+       "Veuve Clicquot",
+       "Veuve Clicquot"
+      ],
+      "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier"
+      ],
+      "precio": 70
+     },
+     {
+      "id": "h-gosset",
+      "nombre": [
+       "Gosset",
+       "Gosset",
+       "Gosset",
+       "Gosset",
+       "Gosset"
+      ],
+      "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier"
+      ],
+      "precio": 85
+     },
+     {
+      "id": "h-lallier",
+      "nombre": [
+       "Lallier",
+       "Lallier",
+       "Lallier",
+       "Lallier",
+       "Lallier"
+      ],
+      "detalle": [
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier",
+       "Champagne, Chardonnay, Pinot Noir, Meunier"
+      ],
+      "precio": 65
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cocteles",
+  "grupos": [
+   {
+    "id": "de-la-casa",
+    "titulo": [
+     "De la casa",
+     "House cocktails",
+     "Créations maison",
+     "Cocktails des Hauses",
+     "Della casa"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "pa-polen-de-xoriguer",
+      "nombre": [
+       "Polen de Xoriguer",
+       "Polen de Xoriguer",
+       "Polen de Xoriguer",
+       "Polen de Xoriguer",
+       "Polen de Xoriguer"
+      ],
+      "detalle": [
+       "Ginebra, polen, limón, clara de huevo y camomila",
+       "Gin, pollen, lemon, egg white and camomile",
+       "Gin, pollen, citron, blanc d’œuf et camomille",
+       "Gin, Blütenpollen, Zitrone, Eiweiß und Kamille",
+       "Gin, polline, limone, albume e camomilla"
+      ],
+      "precio": 9.5,
+      "foto": "polen-de-xoriguer"
+     },
+     {
+      "id": "pa-pinche-paloma",
+      "nombre": [
+       "Pinche Paloma",
+       "Pinche Paloma",
+       "Pinche Paloma",
+       "Pinche Paloma",
+       "Pinche Paloma"
+      ],
+      "detalle": [
+       "Tequila, soda de pomelo y chile, lima y camomila",
+       "Tequila, grapefruit and chilli soda, lime and camomile",
+       "Tequila, soda pamplemousse-piment, citron vert et camomille",
+       "Tequila, Grapefruit-Chili-Soda, Limette und Kamille",
+       "Tequila, soda al pompelmo e peperoncino, lime e camomilla"
+      ],
+      "precio": 11
+     },
+     {
+      "id": "pa-torrijas",
+      "nombre": [
+       "Torrijas",
+       "Torrijas",
+       "Torrijas",
+       "Torrijas",
+       "Torrijas"
+      ],
+      "detalle": [
+       "Vodka, pan, limón, canela y clara de huevo",
+       "Vodka, toasted bread, lemon, cinnamon and egg white",
+       "Vodka, pain, citron, cannelle et blanc d’œuf",
+       "Wodka, Brot, Zitrone, Zimt und Eiweiß",
+       "Vodka, pane, limone, cannella e albume"
+      ],
+      "precio": 10
+     },
+     {
+      "id": "pa-tiki-paralia",
+      "nombre": [
+       "Tiki Paralia",
+       "Tiki Paralia",
+       "Tiki Paralia",
+       "Tiki Paralia",
+       "Tiki Paralia"
+      ],
+      "detalle": [
+       "Ron, café, mango, limón y zumo tropical",
+       "Rum, coffee, mango, lemon and tropical juice",
+       "Rhum, café, mangue, citron et jus tropical",
+       "Rum, Kaffee, Mango, Zitrone und Tropensaft",
+       "Rum, caffè, mango, limone e succo tropicale"
+      ],
+      "precio": 11,
+      "porConfirmar": true
+     },
+     {
+      "id": "pa-garillonga",
+      "nombre": [
+       "Garillonga",
+       "Garillonga",
+       "Garillonga",
+       "Garillonga",
+       "Garillonga"
+      ],
+      "detalle": [
+       "Campari, maracuyá, vermut rojo y zumo de naranja",
+       "Campari, passion fruit, red vermouth and orange juice",
+       "Campari, fruit de la passion, vermouth rouge et jus d’orange",
+       "Campari, Maracuja, roter Wermut und Orangensaft",
+       "Campari, frutto della passione, vermut rosso e succo d’arancia"
+      ],
+      "precio": 9
+     }
+    ]
+   },
+   {
+    "id": "clasicos",
+    "titulo": [
+     "Clásicos",
+     "Classics",
+     "Classiques",
+     "Klassiker",
+     "Classici"
+    ],
+    "porPersona": false,
+    "platos": [
+     {
+      "id": "cl-parchita-venezolana",
+      "nombre": [
+       "Parchita Venezolana",
+       "Parchita Venezolana",
+       "Parchita Venezolana",
+       "Parchita Venezolana",
+       "Parchita Venezolana"
+      ],
+      "detalle": [
+       "Ron, lima y fruta de la pasión",
+       "Rum, lime and passion fruit",
+       "Rhum, citron vert et fruit de la passion",
+       "Rum, Limette und Passionsfrucht",
+       "Rum, lime e frutto della passione"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-pina-colada",
+      "nombre": [
+       "Piña Colada",
+       "Piña Colada",
+       "Piña Colada",
+       "Piña Colada",
+       "Piña Colada"
+      ],
+      "detalle": [
+       "Ron, coco, piña y lima",
+       "Rum, coconut, pineapple and lime",
+       "Rhum, coco, ananas et citron vert",
+       "Rum, Kokos, Ananas und Limette",
+       "Rum, cocco, ananas e lime"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-clover-club",
+      "nombre": [
+       "Clover Club",
+       "Clover Club",
+       "Clover Club",
+       "Clover Club",
+       "Clover Club"
+      ],
+      "detalle": [
+       "Vodka, limón, frambuesa, azúcar y clara de huevo",
+       "Vodka, lemon, raspberry, sugar and egg white",
+       "Vodka, citron, framboise, sucre et blanc d’œuf",
+       "Wodka, Zitrone, Himbeere, Zucker und Eiweiß",
+       "Vodka, limone, lampone, zucchero e albume"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-gin-basil",
+      "nombre": [
+       "Gin Basil",
+       "Gin Basil",
+       "Gin Basil",
+       "Gin Basil",
+       "Gin Basil"
+      ],
+      "detalle": [
+       "Ginebra, limón, azúcar y albahaca",
+       "Gin, lemon, sugar and basil",
+       "Gin, citron, sucre et basilic",
+       "Gin, Zitrone, Zucker und Basilikum",
+       "Gin, limone, zucchero e basilico"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-mojito",
+      "nombre": [
+       "Mojito",
+       "Mojito",
+       "Mojito",
+       "Mojito",
+       "Mojito"
+      ],
+      "detalle": [
+       "Ron blanco, azúcar, lima, menta y soda",
+       "White rum, sugar, lime, mint and soda",
+       "Rhum blanc, sucre, citron vert, menthe et soda",
+       "Weißer Rum, Zucker, Limette, Minze und Soda",
+       "Rum bianco, zucchero, lime, menta e soda"
+      ],
+      "precio": 8.5
+     },
+     {
+      "id": "cl-espresso-martini",
+      "nombre": [
+       "Espresso Martini",
+       "Espresso Martini",
+       "Espresso Martini",
+       "Espresso Martini",
+       "Espresso Martini"
+      ],
+      "detalle": [
+       "Vodka, café y licor de café",
+       "Vodka, coffee and coffee liqueur",
+       "Vodka, café et liqueur de café",
+       "Wodka, Kaffee und Kaffeelikör",
+       "Vodka, caffè e liquore al caffè"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-pisco-sour",
+      "nombre": [
+       "Pisco Sour",
+       "Pisco Sour",
+       "Pisco Sour",
+       "Pisco Sour",
+       "Pisco Sour"
+      ],
+      "detalle": [
+       "Pisco, lima, azúcar y clara de huevo",
+       "Pisco, lime, sugar and egg white",
+       "Pisco, citron vert, sucre et blanc d’œuf",
+       "Pisco, Limette, Zucker und Eiweiß",
+       "Pisco, lime, zucchero e albume"
+      ],
+      "precio": 10
+     },
+     {
+      "id": "cl-whisky-sour",
+      "nombre": [
+       "Whisky Sour",
+       "Whisky Sour",
+       "Whisky Sour",
+       "Whisky Sour",
+       "Whisky Sour"
+      ],
+      "detalle": [
+       "Whisky, limón, azúcar y clara de huevo",
+       "Whisky, lemon, sugar and egg white",
+       "Whisky, citron, sucre et blanc d’œuf",
+       "Whisky, Zitrone, Zucker und Eiweiß",
+       "Whisky, limone, zucchero e albume"
+      ],
+      "precio": 10
+     },
+     {
+      "id": "cl-moscow-mule",
+      "nombre": [
+       "Moscow Mule",
+       "Moscow Mule",
+       "Moscow Mule",
+       "Moscow Mule",
+       "Moscow Mule"
+      ],
+      "detalle": [
+       "Vodka, lima y refresco de jengibre",
+       "Vodka, lime and ginger beer",
+       "Vodka, citron vert et ginger beer",
+       "Wodka, Limette und Ingwerbier",
+       "Vodka, lime e ginger beer"
+      ],
+      "precio": 9
+     },
+     {
+      "id": "cl-mai-tai",
+      "nombre": [
+       "Mai Tai",
+       "Mai Tai",
+       "Mai Tai",
+       "Mai Tai",
+       "Mai Tai"
+      ],
+      "detalle": [
+       "Rones, orgeat (almendra), lima y licor de naranja",
+       "Rums, orgeat (almond), lime and orange liqueur",
+       "Rhums, orgeat (amande), citron vert et liqueur d’orange",
+       "Rumsorten, Orgeat (Mandel), Limette und Orangenlikör",
+       "Rum, orzata (mandorla), lime e liquore all’arancia"
+      ],
+      "precio": 10
+     }
+    ]
+   }
+  ]
+ }
+]
