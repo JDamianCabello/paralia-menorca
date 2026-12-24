@@ -5,7 +5,6 @@
   "canal": "demo",
   "whatsapp": "",
   "correo": "grupoparalia@outlook.com",
-  "maxPersonas": 12,
   "comida": [
    {
     "horas": [
@@ -26,6 +25,7 @@
    "hasta": "21:30",
    "cada": 15,
    "mesas": 5
-  }
+  },
+  "grupoDesde": 12
  }
 }

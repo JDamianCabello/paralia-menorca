@@ -877,14 +877,6 @@
   "Cosa dicono i clienti",
   "Què diuen els clients"
  ],
- "revPh": [
-  "Aquí irá una reseña real de Google, elegida por el restaurante.",
-  "A real Google review, chosen by the restaurant, will go here.",
-  "Ici, un véritable avis Google choisi par le restaurant.",
-  "Hier steht später eine echte Google-Bewertung, vom Restaurant ausgewählt.",
-  "Qui andrà una vera recensione Google, scelta dal ristorante.",
-  "Aquí hi anirà una ressenya real de Google, triada pel restaurant."
- ],
  "panel": [
   "Ver el panel del restaurante",
   "See the restaurant’s panel",
@@ -980,5 +972,125 @@
   "Wir öffnen im {m}",
   "Apriamo in {m}",
   "Tornam a obrir: {m}"
+ ],
+ "revFrom": [
+  "Fragmentos de reseñas publicadas en Tripadvisor, en su idioma original.",
+  "Excerpts from reviews on Tripadvisor, in their original language.",
+  "Extraits d’avis publiés sur Tripadvisor, dans leur langue d’origine.",
+  "Auszüge aus Bewertungen auf Tripadvisor, in Originalsprache.",
+  "Estratti di recensioni su Tripadvisor, in lingua originale.",
+  "Fragments de ressenyes publicades a Tripadvisor, en l’idioma original."
+ ],
+ "revTrip": [
+  "Ver todas en Tripadvisor",
+  "See all on Tripadvisor",
+  "Tout voir sur Tripadvisor",
+  "Alle auf Tripadvisor ansehen",
+  "Vedi tutte su Tripadvisor",
+  "Veure-les totes a Tripadvisor"
+ ],
+ "group": [
+  "¿Sois {n} o más? Llámanos y os preparamos las mesas.",
+  "Are you {n} or more? Call us and we’ll arrange the tables.",
+  "Vous êtes {n} ou plus ? Appelez-nous, nous préparerons les tables.",
+  "Seid ihr {n} oder mehr? Ruft uns an, wir bereiten die Tische vor.",
+  "Siete in {n} o più? Chiamateci e prepariamo i tavoli.",
+  "Sou {n} o més? Truca’ns i us preparam les taules."
+ ],
+ "sug": [
+  "A las {h} estamos completos. ¿Te va bien otra hora?",
+  "We’re full at {h}. Would another time work?",
+  "Nous sommes complets à {h}. Une autre heure vous convient ?",
+  "Um {h} Uhr sind wir ausgebucht. Passt eine andere Uhrzeit?",
+  "Alle {h} siamo al completo. Va bene un altro orario?",
+  "A les {h} estam complets. Et va bé una altra hora?"
+ ],
+ "sugNo": [
+  "A las {h} estamos completos. Prueba con otro servicio u otro día.",
+  "We’re full at {h}. Try another meal or day.",
+  "Nous sommes complets à {h}. Essayez un autre service ou un autre jour.",
+  "Um {h} Uhr sind wir ausgebucht. Versuche eine andere Mahlzeit oder einen anderen Tag.",
+  "Alle {h} siamo al completo. Prova un altro servizio o giorno.",
+  "A les {h} estam complets. Prova un altre servei o un altre dia."
+ ],
+ "cal": [
+  "Guardar en el calendario",
+  "Add to calendar",
+  "Ajouter au calendrier",
+  "Im Kalender speichern",
+  "Aggiungi al calendario",
+  "Desar al calendari"
+ ],
+ "calT": [
+  "Paralia (mesa por confirmar)",
+  "Paralia (table to be confirmed)",
+  "Paralia (table à confirmer)",
+  "Paralia (Tisch noch nicht bestätigt)",
+  "Paralia (tavolo da confermare)",
+  "Paralia (taula per confirmar)"
+ ],
+ "todayH": [
+  "Hoy recomendamos",
+  "Today we recommend",
+  "Aujourd’hui, nous recommandons",
+  "Heute empfehlen wir",
+  "Oggi consigliamo",
+  "Avui recomanam"
+ ],
+ "carH": [
+  "En coche",
+  "By car",
+  "En voiture",
+  "Mit dem Auto",
+  "In auto",
+  "En cotxe"
+ ],
+ "carP": [
+  "Desde Ciutadella, por la Me-24 hacia Cap d’Artrutx. Hay aparcamiento gratuito cerca de la playa; en verano, ven con tiempo.",
+  "From Ciutadella, take the Me-24 towards Cap d’Artrutx. There’s free parking near the beach; in summer, allow extra time.",
+  "Depuis Ciutadella, prenez la Me-24 vers Cap d’Artrutx. Parking gratuit près de la plage ; en été, prévoyez du temps.",
+  "Von Ciutadella über die Me-24 Richtung Cap d’Artrutx. Kostenlose Parkplätze in Strandnähe; im Sommer etwas mehr Zeit einplanen.",
+  "Da Ciutadella, prendi la Me-24 verso Cap d’Artrutx. Parcheggio gratuito vicino alla spiaggia; in estate, arriva per tempo.",
+  "Des de Ciutadella, per la Me-24 cap a Cap d’Artrutx. Hi ha aparcament gratuït a prop de la platja; a l’estiu, vine amb temps."
+ ],
+ "busH": [
+  "En autobús",
+  "By bus",
+  "En bus",
+  "Mit dem Bus",
+  "In autobus",
+  "Amb autobús"
+ ],
+ "busP": [
+  "La línea 64 une Ciutadella con Cala Blanca. Los horarios cambian según la temporada.",
+  "Line 64 links Ciutadella and Cala Blanca. Times change with the season.",
+  "La ligne 64 relie Ciutadella à Cala Blanca. Les horaires varient selon la saison.",
+  "Die Linie 64 verbindet Ciutadella mit Cala Blanca. Die Fahrzeiten ändern sich je nach Saison.",
+  "La linea 64 collega Ciutadella a Cala Blanca. Gli orari cambiano con la stagione.",
+  "La línia 64 uneix Ciutadella amb Cala Blanca. Els horaris canvien segons la temporada."
+ ],
+ "busL": [
+  "Ver horarios",
+  "See timetables",
+  "Voir les horaires",
+  "Fahrpläne ansehen",
+  "Vedi gli orari",
+  "Veure horaris"
+ ],
+ "accH": [
+  "Con carrito o silla de ruedas",
+  "With a pushchair or wheelchair",
+  "Avec poussette ou fauteuil roulant",
+  "Mit Kinderwagen oder Rollstuhl",
+  "Con passeggino o sedia a rotelle",
+  "Amb cotxet o cadira de rodes"
+ ],
+ "accP": [
+  "Llámanos antes de venir y te decimos por dónde es mejor entrar.",
+  "Call us before you come and we’ll tell you the best way in.",
+  "Appelez-nous avant de venir, nous vous indiquerons le meilleur accès.",
+  "Ruf uns vorher an, wir sagen dir, wo du am besten hineinkommst.",
+  "Chiamaci prima di venire e ti diremo da dove è meglio entrare.",
+  "Truca’ns abans de venir i et direm per on és millor entrar."
  ]
 }

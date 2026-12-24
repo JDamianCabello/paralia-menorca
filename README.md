@@ -15,7 +15,7 @@
 - `dominio`: dirección final, sin barra al final. La usan Google y la vista previa de WhatsApp.
 - `reservas.canal`: `demo`, `whatsapp` o `correo`. Para WhatsApp, rellena `whatsapp` con prefijo (34...).
 - `reservas.comida`: los dos turnos, con sus horas y el máximo de mesas de cada turno (`null` es sin límite). `reservas.cena`: primera y última hora, cada cuántos minutos y máximo de mesas por hora. Una reserva cuenta como una mesa. En la web publicada las mesas no se descuentan solas: hace falta un servidor.
-- `reservas.maxPersonas`: valor de ejemplo, por confirmar.
+- `reservas.grupoDesde`: a partir de cuántas personas la web pide llamar.
 
 ## Antes de publicar en el dominio real
 
@@ -31,3 +31,7 @@
 
 - `/panel/`: muestra para enseñar al restaurante. Guarda todo en el dispositivo de quien lo abre y no se genera con `publicada: true`. Uno de verdad necesita servidor y contraseña.
 - `/mesa/`: tarjetas con QR para imprimir. El QR usa `dominio`: vuelve a imprimirlas si cambia.
+
+## Reseñas
+
+`fuente/datos/resenas.json`: fragmentos cortos de reseñas reales, con autor, fecha y enlace. No se inventan ni se traducen.

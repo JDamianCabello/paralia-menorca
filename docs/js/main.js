@@ -33,7 +33,10 @@ window.paraliaInit = () => {
   const notice = () => { const el = $('#notice'); if (!el) return; const a = store.get('paralia-aviso'), n = madrid().day; let m = '';
     if (a?.tipo == 'nTemp') { if (n < a.desde) m = t('nTemp', { m: new Intl.DateTimeFormat(loc, { month: 'long', timeZone: 'UTC' }).format(new Date(a.desde + 'T12:00Z')) }) } else if (a?.tipo == 'libre') m = a.texto; else if (a && a.dia == n && D.t[a.tipo]) m = t(a.tipo);
     el.hidden = !m; if (el.textContent != m) el.textContent = m };
-  if (D.demo) { notice(); on(window, 'storage', notice); on(window, 'pageshow', e => e.persisted && location.reload()) }
+  // Plato del día (panel): si es de la carta sale traducido
+  const today = () => { const el = $('#today'); if (!el) return; const p = store.get('paralia-plato'), x = p?.id && D.platos[p.id], off = p?.id && store.get('paralia-carta')?.[p.id]?.off, y = p && p.dia == madrid().day && !off && (x || p.texto); el.hidden = !y; if (!y) return el.textContent = '';
+    const pr = p.precio ?? (x ? store.get('paralia-carta')?.[p.id]?.p ?? x[1] : null); el.innerHTML = `<p>${t('todayH')}</p><h2>${esc(x ? x[0] : p.texto)}</h2>${pr != null ? `<p class="pr">${eur(pr)}${x && x[2] ? ' ' + esc(x[2]) : ''}</p>` : ''}` };
+  if (D.demo) { today(); on(window, 'storage', today); notice(); on(window, 'storage', notice); on(window, 'pageshow', e => e.persisted && location.reload()) }
 
   // Cabecera y parallax (solo portada y atardecer)
   const hero = $('.hero'), hd = $('header'), hi = $('.hero>img'), band = $('.band'), bi = $('.band>img'), calm = matchMedia('(prefers-reduced-motion:reduce)');
@@ -57,19 +60,24 @@ window.paraliaInit = () => {
     // Días y turnos cerrados, y mesas ocupadas (en la demo, según las reservas de este dispositivo)
     const shut = d => { if (!D.demo) return false; const a = store.get('paralia-aviso'); return (store.get('paralia-cierres') || []).includes(d) || a?.tipo == 'nTemp' && d < a.desde }, shutT = (d, h) => D.demo && (store.get('paralia-cierres') || []).includes(d + ' ' + h);
     const lleno = (d, { b }) => b.mesas != null && D.demo && (store.get('paralia-reservas') || []).filter(r => r.dia == d && b.horas.includes(r.hora) && r.estado != 'no').length >= b.mesas;
+    const conf = () => D.demo && store.get('paralia-horario') || R, G = () => conf().grupo ?? R.grupoDesde;
     const meal = () => f.meal.value, err = (id, m) => { $('#e-' + id).textContent = m || ''; const c = id == 'slot' ? null : $('#' + id); if (c) m ? c.setAttribute('aria-invalid', 'true') : c.removeAttribute('aria-invalid') };
     const slots = () => { const v = date.value, s = v ? sunset(v) : '', keep = $('input:checked', box)?.value, a = !v || shut(v) ? [] : hrs(meal()).filter(x => ok(x.hora) && !shutT(v, x.hora)), best = s && a.filter(x => !lleno(v, x) && mins(s) - mins(x.hora) >= 0 && mins(s) - mins(x.hora) <= 60).pop();
-      box.innerHTML = a.map(x => { const no = lleno(v, x); return `<label><input type="radio" name="slot" value="${x.hora}"${no ? ' disabled' : x.hora == keep ? ' checked' : ''}><span>${x.hora}${no ? `<small>${t('full')}</small>` : x == best ? `<small>${t('sunTag')}</small>` : ''}</span></label>` }).join('') || `<p style="grid-column:1/-1">${v ? t(shut(v) ? 'dayClosed' : 'noSlots') : ''}</p>`; $('#sunline').textContent = s ? t('sunDay', { t: s }) : '' };
+      box.innerHTML = a.map(x => { const no = lleno(v, x); if (no) return `<button type="button" class="lleno" data-lleno="${x.hora}">${x.hora}<small>${t('full')}</small></button>`; return `<label><input type="radio" name="slot" value="${x.hora}"${x.hora == keep ? ' checked' : ''}><span>${x.hora}${x == best ? `<small>${t('sunTag')}</small>` : ''}</span></label>` }).join('') || `<p style="grid-column:1/-1">${v ? t(shut(v) ? 'dayClosed' : 'noSlots') : ''}</p>`; $('#sunline').textContent = s ? t('sunDay', { t: s }) : ''; $('#sug').hidden = true };
+    // Hora completa: ofrecer la libre anterior y la siguiente
+    on(box, 'click', e => { const h = e.target.closest('[data-lleno]')?.dataset.lleno; if (!h) return; const fr = $$('input', box).map(i => i.value), o = [fr.filter(x => x < h).pop(), fr.find(x => x > h)].filter(Boolean), el = $('#sug'); el.innerHTML = `<p>${t(o.length ? 'sug' : 'sugNo', { h })}</p>${o.map(x => `<button type="button" class="btn line" data-h="${x}">${x}</button>`).join('')}`; el.hidden = false });
+    on($('#sug'), 'click', e => { const h = e.target.closest('[data-h]')?.dataset.h; if (!h) return; const i = $(`input[value="${h}"]`, box); if (i) { i.checked = true; i.focus() } err('slot'); $('#sug').hidden = true });
+    const grupo = () => { const g = G(), y = pax >= g; $('#grp').hidden = !y; $('#rest').hidden = y; $('#grpT').textContent = y ? t('group', { n: g }) : ''; $('[data-pax="1"]').disabled = y };
     const n = madrid(), usable = (d, m) => !shut(d) && hrs(m).some(x => (d > n.day || mins(x.hora) > n.min) && !shutT(d, x.hora)); let d0 = n.day;
     for (let i = 0; i < 366 && !usable(d0, 'comida') && !usable(d0, 'cena'); i++) d0 = next(d0);
     date.min = n.day; date.value = d0; if (!usable(d0, 'comida')) f.meal.value = 'cena';
     // Arroces apagados en el panel
     const chg = D.demo && store.get('paralia-carta') || {}, rice = $('#rice'); $$('option', rice).forEach(o => { if (chg[o.dataset.id]?.off) o.remove() });
-    on(rice, 'change', () => err('rice')); if (D.demo) on(window, 'storage', () => slots());
-    slots(); on(date, 'change', () => { err('date'); slots() }); $$('[name=meal]').forEach(m => on(m, 'change', slots)); on(box, 'change', () => err('slot')); ['name', 'contact'].forEach(i => on($('#' + i), 'input', () => err(i)));
-    $$('[data-pax]').forEach(b => on(b, 'click', () => { pax = Math.min(R.maxPersonas, Math.max(1, pax + +b.dataset.pax)); out.textContent = pax; err('rice') }));
+    on(rice, 'change', () => err('rice')); if (D.demo) on(window, 'storage', () => { slots(); pax = Math.min(G(), pax); out.textContent = pax; grupo() });
+    slots(); on(date, 'change', () => { err('date'); slots() }); $$('[name=meal]').forEach(m => on(m, 'change', slots)); on(box, 'change', () => { err('slot'); $('#sug').hidden = true }); ['name', 'contact'].forEach(i => on($('#' + i), 'input', () => err(i)));
+    $$('[data-pax]').forEach(b => on(b, 'click', () => { pax = Math.min(G(), Math.max(1, pax + +b.dataset.pax)); out.textContent = pax; err('rice'); grupo() }));
     on(f, 'submit', e => {
-      e.preventDefault(); const slot = $('input:checked', box)?.value, nm = $('#name').value.trim(), ct = $('#contact').value.trim(), v = date.value;
+      e.preventDefault(); if (pax >= G()) return; const slot = $('input:checked', box)?.value, nm = $('#name').value.trim(), ct = $('#contact').value.trim(), v = date.value;
       const okC = /^\+?[\d\s().-]+$/.test(ct) && ct.replace(/\D/g, '').length >= 9;
       const bad = []; const chk = (id, good, m) => { err(id, good ? '' : m); if (!good) bad.push(id) };
       chk('date', v && v >= madrid().day, t('eDate')); chk('slot', slot && ok(slot) && !hrs(meal()).some(x => x.hora == slot && lleno(v, x)), t('eTime')); chk('rice', !rice.value || pax > 1, t('riceMin')); chk('name', nm, t('eName')); chk('contact', okC, t('eContact'));
@@ -79,8 +87,15 @@ window.paraliaInit = () => {
       const msg = `Hola, me gustaría reservar mesa en Paralia.\nDía: ${day}\nHora: ${slot}\nPersonas: ${pax}\nNombre: ${nm}\nTeléfono: ${ct}${rice.value ? '\nArroz por encargo: ' + rice.value : ''}${rq ? '\nPetición: ' + rq : ''}\nIdioma del cliente: ${D.idiomaEs}`;
       const url = R.canal == 'whatsapp' && R.whatsapp ? `https://wa.me/${R.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(msg)}` : R.canal == 'correo' && R.correo ? `mailto:${R.correo}?subject=${encodeURIComponent('Solicitud de reserva: ' + day + ', ' + slot)}&body=${encodeURIComponent(msg.replace(/\n/g, '\r\n'))}` : '';
       if (D.demo) { const a = store.get('paralia-reservas') || []; a.unshift({ id: Date.now(), dia: v, hora: slot, pax, nombre: nm, contacto: ct, peticion: rq, arroz: rice.value, arrozL: rice.value ? rice.selectedOptions[0].textContent : '', lang: D.lang, idioma: D.idiomaEs, estado: 'nueva' }); store.set('paralia-reservas', a.slice(0, 30)); track('reserva') }
-      const dl = $('#done'); dl.innerHTML = `<h2 id="doneH">${t('doneH')}</h2><p>${t(url ? 'doneReal' : 'doneDemo')}</p><p class="msg" lang="es">${esc(msg)}</p><div class="cta">${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${t('sendMsg')}</a>` : ''}${D.demo && !url ? `<a class="btn" href="${D.raiz}panel/">${t('seePanel')}</a>` : ''}<button class="btn line" data-close>${t('close')}</button></div>`; dl.showModal(); slots();
+      const dl = $('#done'); dl.innerHTML = `<h2 id="doneH">${t('doneH')}</h2><p>${t(url ? 'doneReal' : 'doneDemo')}</p><p class="msg" lang="es">${esc(msg)}</p><div class="cta">${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${t('sendMsg')}</a>` : ''}${D.demo && !url ? `<a class="btn" href="${D.raiz}panel/">${t('seePanel')}</a>` : ''}<button class="btn line" data-cal>${t('cal')}</button><button class="quiet lnk" data-close>${t('close')}</button></div>`; on($('[data-cal]', dl), 'click', () => ics(v, slot, pax)); dl.showModal(); slots();
     });
+  }
+
+  // Archivo de calendario, con la hora de Menorca pasada a UTC
+  function ics(d, h, n) {
+    const u = Date.parse(`${d}T${h}:00Z`), p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(u)).map(x => [x.type, x.value])), ini = 2 * u - Date.parse(`${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:00Z`);
+    const z = x => new Date(x).toISOString().replace(/[-:]|\.\d{3}/g, ''), q = x => x.replace(/([\\,;])/g, '\\$1');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Paralia//Web//ES', 'BEGIN:VEVENT', `UID:${Date.now()}@paralia`, `DTSTAMP:${z(Date.now())}`, `DTSTART:${z(ini)}`, `DTEND:${z(ini + 54e5)}`, 'STATUS:TENTATIVE', `SUMMARY:${q(t('calT'))}`, `DESCRIPTION:${n} pers. +34 971 38 51 10`, 'LOCATION:Paralia\\, Av. de la Platja\\, 07769 Cala Blanca\\, Menorca', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n')], { type: 'text/calendar' })); a.download = 'paralia.ics'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
 
   // Carta: tipos, categorías, buscador y lista
