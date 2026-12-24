@@ -6,27 +6,26 @@
   "whatsapp": "",
   "correo": "grupoparalia@outlook.com",
   "maxPersonas": 12,
-  "turnos": [
+  "comida": [
    {
-    "servicio": "comida",
-    "hora": "13:00",
-    "plazas": 40
+    "horas": [
+     "13:30"
+    ],
+    "mesas": null
    },
    {
-    "servicio": "comida",
-    "hora": "15:00",
-    "plazas": 40
-   },
-   {
-    "servicio": "cena",
-    "hora": "19:30",
-    "plazas": 40
-   },
-   {
-    "servicio": "cena",
-    "hora": "21:30",
-    "plazas": 40
+    "horas": [
+     "15:00",
+     "15:15"
+    ],
+    "mesas": null
    }
-  ]
+  ],
+  "cena": {
+   "desde": "19:00",
+   "hasta": "21:30",
+   "cada": 15,
+   "mesas": 5
+  }
  }
 }

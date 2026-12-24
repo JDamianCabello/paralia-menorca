@@ -51,13 +51,15 @@ window.paraliaInit = () => {
   if (f) {
     const R = D.reservas, date = $('#date'), out = $('#pax'), box = $('#slots'); let pax = 2;
     const next = d => new Date(Date.parse(d + 'T12:00Z') + 864e5).toISOString().slice(0, 10), ok = s => { const n = madrid(); return date.value > n.day || date.value == n.day && mins(s) > n.min };
-    const TN = () => D.demo && store.get('paralia-turnos') || R.turnos, hrs = m => TN().filter(x => x.servicio == m).sort((a, b) => a.hora < b.hora ? -1 : 1);
-    // Días y turnos cerrados, y plazas libres (en la demo, según las reservas de este dispositivo)
+    // Bloques: en comida, un turno puede tener varias horas; en cena, cada hora es un bloque. Una reserva ocupa una mesa.
+    const bloques = c => { const out = c.comida.filter(t => t.horas.length).map((t, i) => ({ servicio: 'comida', nombre: ['Primer turno', 'Segundo turno'][i] || `Turno ${i + 1}`, horas: t.horas, mesas: t.mesas })), m = h => +h.slice(0, 2) * 60 + +h.slice(3); for (let x = m(c.cena.desde); x <= m(c.cena.hasta); x += c.cena.cada) out.push({ servicio: 'cena', nombre: '', horas: [`${x / 60 | 0}:${String(x % 60).padStart(2, '0')}`], mesas: c.cena.mesas }); return out };
+    const hrs = m => bloques(D.demo && store.get('paralia-horario') || R).filter(b => b.servicio == m).flatMap(b => b.horas.map(hora => ({ hora, b })));
+    // Días y turnos cerrados, y mesas ocupadas (en la demo, según las reservas de este dispositivo)
     const shut = d => { if (!D.demo) return false; const a = store.get('paralia-aviso'); return (store.get('paralia-cierres') || []).includes(d) || a?.tipo == 'nTemp' && d < a.desde }, shutT = (d, h) => D.demo && (store.get('paralia-cierres') || []).includes(d + ' ' + h);
-    const left = (d, x) => x.plazas - (D.demo ? (store.get('paralia-reservas') || []).filter(r => r.dia == d && r.hora == x.hora && r.estado != 'no').reduce((n, r) => n + r.pax, 0) : 0);
+    const lleno = (d, { b }) => b.mesas != null && D.demo && (store.get('paralia-reservas') || []).filter(r => r.dia == d && b.horas.includes(r.hora) && r.estado != 'no').length >= b.mesas;
     const meal = () => f.meal.value, err = (id, m) => { $('#e-' + id).textContent = m || ''; const c = id == 'slot' ? null : $('#' + id); if (c) m ? c.setAttribute('aria-invalid', 'true') : c.removeAttribute('aria-invalid') };
-    const slots = () => { const v = date.value, s = v ? sunset(v) : '', keep = $('input:checked', box)?.value, a = !v || shut(v) ? [] : hrs(meal()).filter(x => ok(x.hora) && !shutT(v, x.hora)), best = s && a.filter(x => left(v, x) >= pax && mins(s) - mins(x.hora) >= 0 && mins(s) - mins(x.hora) <= 120).pop();
-      box.innerHTML = a.map(x => { const no = left(v, x) < pax; return `<label><input type="radio" name="slot" value="${x.hora}"${no ? ' disabled' : x.hora == keep ? ' checked' : ''}><span>${x.hora}${no ? `<small>${t('full')}</small>` : x == best ? `<small>${t('sunTag')}</small>` : ''}</span></label>` }).join('') || `<p style="grid-column:1/-1">${v ? t(shut(v) ? 'dayClosed' : 'noSlots') : ''}</p>`; $('#sunline').textContent = s ? t('sunDay', { t: s }) : '' };
+    const slots = () => { const v = date.value, s = v ? sunset(v) : '', keep = $('input:checked', box)?.value, a = !v || shut(v) ? [] : hrs(meal()).filter(x => ok(x.hora) && !shutT(v, x.hora)), best = s && a.filter(x => !lleno(v, x) && mins(s) - mins(x.hora) >= 0 && mins(s) - mins(x.hora) <= 60).pop();
+      box.innerHTML = a.map(x => { const no = lleno(v, x); return `<label><input type="radio" name="slot" value="${x.hora}"${no ? ' disabled' : x.hora == keep ? ' checked' : ''}><span>${x.hora}${no ? `<small>${t('full')}</small>` : x == best ? `<small>${t('sunTag')}</small>` : ''}</span></label>` }).join('') || `<p style="grid-column:1/-1">${v ? t(shut(v) ? 'dayClosed' : 'noSlots') : ''}</p>`; $('#sunline').textContent = s ? t('sunDay', { t: s }) : '' };
     const n = madrid(), usable = (d, m) => !shut(d) && hrs(m).some(x => (d > n.day || mins(x.hora) > n.min) && !shutT(d, x.hora)); let d0 = n.day;
     for (let i = 0; i < 366 && !usable(d0, 'comida') && !usable(d0, 'cena'); i++) d0 = next(d0);
     date.min = n.day; date.value = d0; if (!usable(d0, 'comida')) f.meal.value = 'cena';
@@ -65,16 +67,16 @@ window.paraliaInit = () => {
     const chg = D.demo && store.get('paralia-carta') || {}, rice = $('#rice'); $$('option', rice).forEach(o => { if (chg[o.dataset.id]?.off) o.remove() });
     on(rice, 'change', () => err('rice')); if (D.demo) on(window, 'storage', () => slots());
     slots(); on(date, 'change', () => { err('date'); slots() }); $$('[name=meal]').forEach(m => on(m, 'change', slots)); on(box, 'change', () => err('slot')); ['name', 'contact'].forEach(i => on($('#' + i), 'input', () => err(i)));
-    $$('[data-pax]').forEach(b => on(b, 'click', () => { pax = Math.min(R.maxPersonas, Math.max(1, pax + +b.dataset.pax)); out.textContent = pax; err('rice'); slots() }));
+    $$('[data-pax]').forEach(b => on(b, 'click', () => { pax = Math.min(R.maxPersonas, Math.max(1, pax + +b.dataset.pax)); out.textContent = pax; err('rice') }));
     on(f, 'submit', e => {
       e.preventDefault(); const slot = $('input:checked', box)?.value, nm = $('#name').value.trim(), ct = $('#contact').value.trim(), v = date.value;
-      const okC = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(ct) || /^\+?[\d\s().-]+$/.test(ct) && ct.replace(/\D/g, '').length >= 9;
+      const okC = /^\+?[\d\s().-]+$/.test(ct) && ct.replace(/\D/g, '').length >= 9;
       const bad = []; const chk = (id, good, m) => { err(id, good ? '' : m); if (!good) bad.push(id) };
-      chk('date', v && v >= madrid().day, t('eDate')); chk('slot', slot && ok(slot), t('eTime')); chk('rice', !rice.value || pax > 1, t('riceMin')); chk('name', nm, t('eName')); chk('contact', okC, t('eContact'));
+      chk('date', v && v >= madrid().day, t('eDate')); chk('slot', slot && ok(slot) && !hrs(meal()).some(x => x.hora == slot && lleno(v, x)), t('eTime')); chk('rice', !rice.value || pax > 1, t('riceMin')); chk('name', nm, t('eName')); chk('contact', okC, t('eContact'));
       if (bad.includes('rice')) $('#riceBox').open = true;
       if (bad.length) { if (bad.includes('slot') && slot) slots(); (bad[0] == 'slot' ? $('input', box) || $('[name=meal]') : $('#' + bad[0])).focus(); return }
       const day = new Intl.DateTimeFormat('es', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(v + 'T12:00Z')), rq = $('#req').value;
-      const msg = `Hola, me gustaría reservar mesa en Paralia.\nDía: ${day}\nHora: ${slot}\nPersonas: ${pax}\nNombre: ${nm}\nContacto: ${ct}${rice.value ? '\nArroz por encargo: ' + rice.value : ''}${rq ? '\nPetición: ' + rq : ''}\nIdioma del cliente: ${D.idiomaEs}`;
+      const msg = `Hola, me gustaría reservar mesa en Paralia.\nDía: ${day}\nHora: ${slot}\nPersonas: ${pax}\nNombre: ${nm}\nTeléfono: ${ct}${rice.value ? '\nArroz por encargo: ' + rice.value : ''}${rq ? '\nPetición: ' + rq : ''}\nIdioma del cliente: ${D.idiomaEs}`;
       const url = R.canal == 'whatsapp' && R.whatsapp ? `https://wa.me/${R.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(msg)}` : R.canal == 'correo' && R.correo ? `mailto:${R.correo}?subject=${encodeURIComponent('Solicitud de reserva: ' + day + ', ' + slot)}&body=${encodeURIComponent(msg.replace(/\n/g, '\r\n'))}` : '';
       if (D.demo) { const a = store.get('paralia-reservas') || []; a.unshift({ id: Date.now(), dia: v, hora: slot, pax, nombre: nm, contacto: ct, peticion: rq, arroz: rice.value, arrozL: rice.value ? rice.selectedOptions[0].textContent : '', lang: D.lang, idioma: D.idiomaEs, estado: 'nueva' }); store.set('paralia-reservas', a.slice(0, 30)); track('reserva') }
       const dl = $('#done'); dl.innerHTML = `<h2 id="doneH">${t('doneH')}</h2><p>${t(url ? 'doneReal' : 'doneDemo')}</p><p class="msg" lang="es">${esc(msg)}</p><div class="cta">${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${t('sendMsg')}</a>` : ''}${D.demo && !url ? `<a class="btn" href="${D.raiz}panel/">${t('seePanel')}</a>` : ''}<button class="btn line" data-close>${t('close')}</button></div>`; dl.showModal(); slots();

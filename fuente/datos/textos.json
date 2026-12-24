@@ -464,12 +464,12 @@
   "Digues-nos quan vols venir. La taula no està reservada fins que el restaurant t’ho confirmi."
  ],
  "slotsEx": [
-  "En esta demo las horas y las plazas son un ejemplo.",
-  "Times and seats are examples in this demo.",
-  "Dans cette démo, les horaires et les places sont des exemples.",
-  "Uhrzeiten und Plätze in dieser Demo sind Beispiele.",
-  "In questa demo orari e posti sono un esempio.",
-  "En aquesta demo les hores i les places són un exemple."
+  "En esta demo no se envía ninguna reserva.",
+  "This demo doesn’t send any booking.",
+  "Cette démo n’envoie aucune réservation.",
+  "Diese Demo sendet keine Reservierung.",
+  "Questa demo non invia alcuna prenotazione.",
+  "Aquesta demo no envia cap reserva."
  ],
  "service": [
   "Servicio",
@@ -488,12 +488,12 @@
   "Hora desitjada"
  ],
  "contact": [
-  "Teléfono o correo",
-  "Phone or email",
-  "Téléphone ou e-mail",
-  "Telefon oder E-Mail",
-  "Telefono o email",
-  "Telèfon o correu"
+  "Teléfono",
+  "Phone number",
+  "Téléphone",
+  "Telefonnummer",
+  "Telefono",
+  "Telèfon"
  ],
  "less": [
   "Quitar una persona",
@@ -544,12 +544,12 @@
   "Escriu el teu nom."
  ],
  "eContact": [
-  "Escribe un teléfono con prefijo o un correo válido.",
-  "Enter a phone number with country code or a valid email.",
-  "Indiquez un téléphone avec indicatif ou un e-mail valide.",
-  "Gib eine Telefonnummer mit Vorwahl oder eine gültige E-Mail ein.",
-  "Scrivi un telefono con prefisso o un’email valida.",
-  "Escriu un telèfon amb prefix o un correu vàlid."
+  "Escribe un teléfono válido. Si no es español, con prefijo.",
+  "Enter a valid phone number with country code, such as +44.",
+  "Indiquez un numéro valide avec l’indicatif, par exemple +33.",
+  "Gib eine gültige Telefonnummer mit Vorwahl ein, zum Beispiel +49.",
+  "Scrivi un numero valido con il prefisso, per esempio +39.",
+  "Escriu un telèfon vàlid. Si no és espanyol, amb prefix."
  ],
  "doneH": [
   "Solicitud preparada",
