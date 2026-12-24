@@ -34,4 +34,4 @@
 
 ## Reseñas
 
-`fuente/datos/resenas.json`: fragmentos cortos de reseñas reales, con autor, fecha y enlace. No se inventan ni se traducen.
+`fuente/datos/resenas.json`: fragmentos cortos de reseñas reales, con autor, fecha y enlace. No se inventan ni se traducen. El restaurante las cambia desde el panel, en «Portada».

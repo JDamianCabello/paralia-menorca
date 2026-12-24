@@ -36,7 +36,9 @@ window.paraliaInit = () => {
   // Plato del día (panel): si es de la carta sale traducido
   const today = () => { const el = $('#today'); if (!el) return; const p = store.get('paralia-plato'), x = p?.id && D.platos[p.id], off = p?.id && store.get('paralia-carta')?.[p.id]?.off, y = p && p.dia == madrid().day && !off && (x || p.texto); el.hidden = !y; if (!y) return el.textContent = '';
     const pr = p.precio ?? (x ? store.get('paralia-carta')?.[p.id]?.p ?? x[1] : null); el.innerHTML = `<p>${t('todayH')}</p><h2>${esc(x ? x[0] : p.texto)}</h2>${pr != null ? `<p class="pr">${eur(pr)}${x && x[2] ? ' ' + esc(x[2]) : ''}</p>` : ''}` };
-  if (D.demo) { today(); on(window, 'storage', today); notice(); on(window, 'storage', notice); on(window, 'pageshow', e => e.persisted && location.reload()) }
+  // Reseñas puestas desde el panel (salen las tres primeras)
+  const revs = () => { const el = $('#quotes'), a = store.get('paralia-resenas'); if (!el || !a) return; el.innerHTML = a.slice(0, 3).map(q => `<figure><blockquote lang="${esc(q.idioma)}">${esc(q.texto)}</blockquote><figcaption>${esc(q.autor)}, ${new Intl.DateTimeFormat(loc, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(q.fecha + '-15'))}. ${esc(q.web)}</figcaption></figure>`).join(''); el.hidden = $('#revFrom').hidden = !a.length };
+  if (D.demo) { revs(); on(window, 'storage', revs); today(); on(window, 'storage', today); notice(); on(window, 'storage', notice); on(window, 'pageshow', e => e.persisted && location.reload()) }
 
   // Cabecera y parallax (solo portada y atardecer)
   const hero = $('.hero'), hd = $('header'), hi = $('.hero>img'), band = $('.band'), bi = $('.band>img'), calm = matchMedia('(prefers-reduced-motion:reduce)');
