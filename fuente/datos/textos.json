@@ -464,12 +464,12 @@
   "Digues-nos quan vols venir. La taula no està reservada fins que el restaurant t’ho confirmi."
  ],
  "slotsEx": [
-  "En esta demo las horas son un ejemplo.",
-  "Times are examples in this demo.",
-  "Dans cette démo, les horaires sont des exemples.",
-  "Die Uhrzeiten in dieser Demo sind Beispiele.",
-  "In questa demo gli orari sono un esempio.",
-  "En aquesta demo les hores són un exemple."
+  "En esta demo las horas y las plazas son un ejemplo.",
+  "Times and seats are examples in this demo.",
+  "Dans cette démo, les horaires et les places sont des exemples.",
+  "Uhrzeiten und Plätze in dieser Demo sind Beispiele.",
+  "In questa demo orari e posti sono un esempio.",
+  "En aquesta demo les hores i les places són un exemple."
  ],
  "service": [
   "Servicio",
@@ -900,5 +900,85 @@
   "So kommt sie beim Restaurant an",
   "Vedi come arriva al ristorante",
   "Veure com arriba al restaurant"
+ ],
+ "full": [
+  "completo",
+  "full",
+  "complet",
+  "ausgebucht",
+  "completo",
+  "complet"
+ ],
+ "dayClosed": [
+  "Ese día no abrimos. Elige otro día.",
+  "We’re closed that day. Please pick another.",
+  "Nous sommes fermés ce jour-là. Choisissez un autre jour.",
+  "An diesem Tag haben wir geschlossen. Wähle einen anderen Tag.",
+  "Quel giorno siamo chiusi. Scegli un altro giorno.",
+  "Aquell dia no obrim. Tria un altre dia."
+ ],
+ "rice": [
+  "Encargar un arroz (opcional)",
+  "Pre-order a rice dish (optional)",
+  "Commander un riz à l’avance (facultatif)",
+  "Reisgericht vorbestellen (optional)",
+  "Ordina un riso in anticipo (facoltativo)",
+  "Encarregar un arròs (opcional)"
+ ],
+ "riceNo": [
+  "Lo decidimos allí",
+  "We’ll decide there",
+  "Nous choisirons sur place",
+  "Wir entscheiden vor Ort",
+  "Decidiamo sul posto",
+  "Ho decidim allà"
+ ],
+ "riceP": [
+  "Mínimo dos personas. Así cocina lo sabe antes de que llegues.",
+  "Minimum two people. The kitchen will know before you arrive.",
+  "Minimum deux personnes. La cuisine sera prévenue avant votre arrivée.",
+  "Ab zwei Personen. So weiß die Küche vorher Bescheid.",
+  "Minimo due persone. Così la cucina lo sa prima del tuo arrivo.",
+  "Mínim dues persones. Així la cuina ho sap abans que arribis."
+ ],
+ "riceMin": [
+  "Los arroces son para dos personas o más.",
+  "Rice dishes are for two people or more.",
+  "Les riz sont servis à partir de deux personnes.",
+  "Reisgerichte gibt es ab zwei Personen.",
+  "I risi sono per almeno due persone.",
+  "Els arrossos són per a dues persones o més."
+ ],
+ "nViento": [
+  "Hoy cerramos por viento",
+  "Closed today due to wind",
+  "Fermé aujourd’hui à cause du vent",
+  "Heute wegen Wind geschlossen",
+  "Oggi chiusi per vento",
+  "Avui tancam pel vent"
+ ],
+ "nEvento": [
+  "Hoy cerramos por un evento privado",
+  "Closed today for a private event",
+  "Fermé aujourd’hui pour un événement privé",
+  "Heute wegen einer privaten Feier geschlossen",
+  "Oggi chiusi per un evento privato",
+  "Avui tancam per un esdeveniment privat"
+ ],
+ "nLleno": [
+  "Hoy estamos completos",
+  "We’re fully booked today",
+  "Nous sommes complets aujourd’hui",
+  "Heute sind wir ausgebucht",
+  "Oggi siamo al completo",
+  "Avui estam complets"
+ ],
+ "nTemp": [
+  "Abrimos en {m}",
+  "We open in {m}",
+  "Ouverture en {m}",
+  "Wir öffnen im {m}",
+  "Apriamo in {m}",
+  "Tornam a obrir: {m}"
  ]
 }

@@ -14,7 +14,7 @@
 - `publicada`: con `false` hay avisos de demo y Google no la indexa. Ponlo en `true` solo con todo validado.
 - `dominio`: dirección final, sin barra al final. La usan Google y la vista previa de WhatsApp.
 - `reservas.canal`: `demo`, `whatsapp` o `correo`. Para WhatsApp, rellena `whatsapp` con prefijo (34...).
-- `reservas.comida`, `cena` y `maxPersonas`: valores de ejemplo, por confirmar con el restaurante.
+- `reservas.turnos` (hora, servicio y plazas) y `maxPersonas`: valores de ejemplo, por confirmar con el restaurante. En la web publicada las plazas no se descuentan solas: hace falta un servidor.
 
 ## Antes de publicar en el dominio real
 
