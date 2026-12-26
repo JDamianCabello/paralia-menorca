@@ -1,5 +1,6 @@
 /* Paralia: comportamiento de la página. Sin librerías. */
 (() => {
+const yo = document.currentScript.src;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
@@ -59,6 +60,9 @@ window.paraliaInit = () => {
   // Cabecera y parallax (solo portada y atardecer)
   const hero = $('.hero'), hd = $('header'), hi = $('.hero>img'), band = $('.band'), bi = $('.band>img'), calm = matchMedia('(prefers-reduced-motion:reduce)');
   if (hero) { let q = 0; const go = () => { q = 0; const y = scrollY, H = innerHeight, b = band.getBoundingClientRect(), top = hero.offsetTop; hd.classList.toggle('solid', y > top + hero.offsetHeight - 70); if (calm.matches) return; if (y < top + hero.offsetHeight) hi.style.transform = `translate3d(0,${Math.max(0, y - top) * .22}px,0)`; if (b.bottom > 0 && b.top < H) { const m = b.height * .11; bi.style.transform = `translate3d(0,${Math.max(-m, Math.min(m, (H / 2 - b.top - b.height / 2) * .12))}px,0)` } }, ask = () => { q ||= requestAnimationFrame(go) }; on(window, 'scroll', ask, { passive: true }); on(window, 'resize', ask); go(); $('#sunset').textContent = t('sunToday', { t: sunset(madrid().day) }) }
+
+  // Ondas de agua en la foto: se cargan al final y solo si el movimiento está permitido
+  if (hero && !calm.matches && !navigator.connection?.saveData) { const src = yo.replace(/main\.js.*$/, 'agua.js'), pon = () => setTimeout(() => { const s = document.createElement('script'); s.src = src; document.head.append(s) }, 200); document.readyState == 'complete' ? pon() : on(window, 'load', pon) }
 
   // Fotos ampliables
   const zs = $$('[data-zoom]'), zd = $('#zoom');

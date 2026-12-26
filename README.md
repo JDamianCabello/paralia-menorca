@@ -30,6 +30,7 @@
 ## Panel y tarjetas
 
 - `/panel/`: muestra para enseñar al restaurante. Guarda todo en el dispositivo de quien lo abre y no se genera con `publicada: true`. Uno de verdad necesita servidor y contraseña.
+- `fuente/js/agua.js`: ondas de agua en la foto de portada (WebGL). Se carga al final y solo en la portada. Sin WebGL, con ahorro de datos o con «reducir movimiento», queda la foto normal. Para quitarlo, borra en `main.js` la línea que lo carga.
 - `/mesa/`: tarjetas con QR para imprimir. El QR usa `dominio`: vuelve a imprimirlas si cambia.
 
 ## Reseñas
