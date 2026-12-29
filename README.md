@@ -36,3 +36,9 @@
 ## Reseñas
 
 `fuente/datos/resenas.json`: fragmentos cortos de reseñas reales, con autor, fecha y enlace. No se inventan ni se traducen. El restaurante las cambia desde el panel, en «Reseñas de clientes».
+
+## Uso con una mano en el móvil
+
+- La barra fija de abajo lleva Carta, Cómo llegar, Llamar y Reservar. Al poner un número en `reservas.whatsapp` de `config.json`, «Llamar» pasa a ser «WhatsApp» en los seis idiomas.
+- Botones de 44 × 44 px o más y 8 px entre los que van sueltos.
+- Si el panel definitivo pide un código por SMS, el campo debe llevar `autocomplete="one-time-code" inputmode="numeric"`.

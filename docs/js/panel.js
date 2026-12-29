@@ -77,7 +77,7 @@ apuntar() {
 <div><span class="lab" id="lp">¿Cuántas personas?</span><div class="step"><button type="button" class="rnd" data-pax="-1" aria-label="Una persona menos">−</button><output id="tp" aria-labelledby="lp">${r.pax || 2}</output><button type="button" class="rnd" data-pax="1" aria-label="Una persona más">+</button></div></div>
 <fieldset><legend>¿A qué hora?</legend><div id="ths"></div></fieldset>
 <div><label for="tn">¿A nombre de quién?</label><input class="field" id="tn" maxlength="60" autocomplete="off" value="${esc(r.nombre)}"></div>
-<div><label for="tc">Teléfono, si te lo da</label><input class="field" id="tc" maxlength="40" inputmode="tel" autocomplete="off" value="${esc(r.contacto)}"></div>
+<div><label for="tc">Teléfono, si te lo da</label><input class="field" id="tc" type="tel" maxlength="40" inputmode="tel" autocomplete="off" value="${esc(r.contacto)}"></div>
 <div><label for="ta">¿Encarga arroz?</label><select class="field" id="ta"><option value="">No</option>${arroces.map(x => `<option${x == r.arroz ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
 <div><label for="tq">Algo más (trona, alergia, junto al mar)</label><input class="field" id="tq" maxlength="200" autocomplete="off" value="${esc(r.peticion)}"></div>
 <p class="err" id="te" role="alert"></p><button class="btn">${edit ? 'Guardar los cambios' : 'Guardar la reserva'}</button></form>`;
