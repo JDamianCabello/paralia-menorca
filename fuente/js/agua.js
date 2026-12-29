@@ -13,8 +13,8 @@ const VS = 'attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x+1.,1.-p.y)*.5
 const FS = `precision highp float;varying vec2 v;uniform sampler2D foto,mapa;uniform vec2 caja,tam,pos;
 void main(){vec2 d=(texture2D(mapa,v).rg-.50196)*2.;
 vec2 q=(v*caja-pos)/tam;
-float mar=1.-smoothstep(.3,.6,q.y);                 // más fuerte en el mar que en la mesa
-vec2 r=(v*caja-pos+d*mix(26.,44.,mar))/tam;
+float mar=smoothstep(.3,.42,q.y)*(1.-smoothstep(.5,.78,q.x))*(1.-smoothstep(.72,.9,q.y));   // más fuerte en el mar que en la terraza
+vec2 r=(v*caja-pos+d*mix(17.,44.,mar))/tam;
 vec3 c=texture2D(foto,clamp(r,.002,.998)).rgb;
 c+=vec3(.86,1.,1.)*clamp(-(d.x+d.y)*.5,-.12,.34);   // brillo de la cresta
 gl_FragColor=vec4(c,1);}`;
@@ -68,5 +68,5 @@ addEventListener('resize', () => { const r = foto.getBoundingClientRect(); if (r
 foto.addEventListener('load', () => listo = false);
 cv.addEventListener('webglcontextlost', () => { U = null; para() });
 // Una sola gota al entrar, en el mar, para que se vea que la foto responde
-if (monta()) setTimeout(() => { if (scrollY < 80 && !viva) gota(foto.offsetWidth * .7, foto.offsetHeight * .1, 34, 1.2) }, 900);
+if (monta()) setTimeout(() => { if (scrollY < 80 && !viva) gota(foto.offsetWidth * .5, foto.offsetHeight * .52, 34, 1.2) }, 900);
 })();
