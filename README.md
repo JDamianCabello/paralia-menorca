@@ -42,3 +42,11 @@
 - La barra fija de abajo lleva Carta, Cómo llegar, Llamar y Reservar. Al poner un número en `reservas.whatsapp` de `config.json`, «Llamar» pasa a ser «WhatsApp» en los seis idiomas.
 - Botones de 44 × 44 px o más y 8 px entre los que van sueltos.
 - Si el panel definitivo pide un código por SMS, el campo debe llevar `autocomplete="one-time-code" inputmode="numeric"`.
+
+## Fichas de los platos y filtro de alérgenos
+
+- `fuente/datos/fichas.json`: descripción en seis idiomas, ilustración y `porConfirmar` (alérgenos que la receta habitual podría llevar y la carta no indica).
+- **Las descripciones son inventadas.** Solo salen en la demo. Al publicar desaparecen, salvo las que lleven `"validada": true`.
+- `foto` en `carta.json` pone la foto del plato. Con `"fotoOrientativa": true` se avisa en la ficha y no sale al publicar. Sin foto, sale la ilustración de `iconos.mjs`.
+- El filtro quita los platos que llevan el alérgeno, los que pueden llevarlo, los que tienen trazas y los que no indican nada. La selección no se guarda en el móvil del cliente.
+- **Antes de publicar, cocina tiene que revisar los alérgenos de todos los platos.** Al confirmar uno, pásalo de `porConfirmar` a `alergenos` o bórralo.

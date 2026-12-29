@@ -33,7 +33,7 @@ window.paraliaInit = () => {
     const lista = $('#carta-lista'), line = lista ? 60 + $('.tools').offsetHeight + 60 : 140, vis = $$(lista ? '.kind:not([hidden]) .group:not([hidden])' : 'main>section[id]:not([hidden])'); let cur = null;
     vis.forEach(e => { if (e.getBoundingClientRect().top <= line) cur = e });
     const f = $('#form'), sel = lista && $('.cats [aria-current]')?.hash.slice(1), id = cur?.id || (lista && $('[data-kind][aria-pressed=true]')?.dataset.kind != 'comida' && !$('#search').value ? sel : '') || '';
-    const b = cur?.getBoundingClientRect(), g = { t: Date.now(), id: cur?.id, r: b ? (line - b.top) / b.height : 0, line, q: $('#search')?.value };
+    const b = cur?.getBoundingClientRect(), g = { t: Date.now(), id: cur?.id, r: b ? (line - b.top) / b.height : 0, line, q: $('#search')?.value, fa: window.paraliaFiltro?.() };
     if (f) { g.f = Object.fromEntries(campos.map(k => [k, $('#' + k).value])); g.f.meal = f.meal.value; g.f.slot = $('#slots input:checked')?.value; g.f.pax = +$('#pax').textContent; g.f.ab = $$('.extra').map(x => x.open) }
     try { sessionStorage.setItem(PASO, JSON.stringify(g)) } catch {}
     a.href = a.href.split('#')[0] + (id && !g.q ? '#' + id : '');
@@ -126,25 +126,31 @@ window.paraliaInit = () => {
   // Carta: tipos, categorías, buscador y lista
   const list = $('#carta-lista');
   if (list) {
-    const kinds = $$('.kind'), btns = $$('[data-kind]'), se = $('#search'), cats = $$('.cats a'), dish = $$('.dish'); let kind = 'comida', io;
+    const kinds = $$('.kind'), btns = $$('[data-kind]'), se = $('#search'), cats = $$('.cats a'), dish = $$('.dish'); let kind = 'comida', io; const act = new Set(paso?.fa || []); window.paraliaFiltro = () => [...act];
     const ch = D.demo && store.get('paralia-carta') || {}; let any = 0;
     dish.forEach(d => { const c = ch[d.dataset.id]; if (!c) return; any = 1; if (c.p != null) { d.dataset.p = c.p; const s = $('.price small', d), pp = 'pp' in d.dataset; $('.price', d).innerHTML = eur(c.p) + (pp && s ? s.outerHTML : '') } if (c.off) { d.classList.add('off'); $('.rnd', d).remove(); $('.txt', d).insertAdjacentHTML('beforeend', `<small class="wait">${t('soldOut')}</small>`) } });
     if (any) $('#local').hidden = false;
     dish.forEach(d => d._s = norm($('.txt', d).textContent + ' ' + $('b', d).dataset.es));
     const mark = id => cats.forEach(a => { const y = a.hash == '#' + id; if (y != a.hasAttribute('aria-current')) { y ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); if (y) a.parentNode.scrollTo({ left: a.offsetLeft - 60, behavior: calm.matches ? 'auto' : 'smooth' }) } });
-    const show = () => { const q = norm(se.value.trim()).split(/\s+/).filter(Boolean); let n = 0; dish.forEach(d => { const y = q.every(w => d._s.includes(w)); d.hidden = !y; n += y });
+    // Filtro de alérgenos: quita lo que lo lleva, lo que puede llevarlo y lo que no indica nada. No se guarda en el dispositivo.
+    dish.forEach(d => { const s = k => (d.dataset[k] || '').split(' ').filter(Boolean); d._a = s('a'); d._y = s('y'); d._t = s('t'); d._nd = d.dataset.a === '' });
+    const veto = d => act.size > 0 && (d._nd || [...d._a, ...d._y, ...d._t].some(x => act.has(x))), lf = a => new Intl.ListFormat(loc).format(a.map(x => D.al[x])), ORD = 'GLHFKPCMJSZEOU'.split('');
+    const cuenta = () => { const c = $$('.dish', $('#comida')), q = c.filter(veto).length; return t('fR', { a: lf(ORD.filter(x => act.has(x))), n: c.length - q, q }) };
+    const show = () => { const q = norm(se.value.trim()).split(/\s+/).filter(Boolean); let n = 0; dish.forEach(d => { const y = q.every(w => d._s.includes(w)) && !veto(d); d.hidden = !y; n += y });
       $$('.group').forEach(g => g.hidden = !$('.dish:not([hidden])', g)); kinds.forEach(k => k.hidden = q.length ? !$('.dish:not([hidden])', k) : k.id != kind);
-      btns.forEach(b => b.setAttribute('aria-pressed', !q.length && b.dataset.kind == kind)); cats.forEach(a => a.hidden = !!q.length || a.dataset.k != kind); $('.cats').hidden = !!q.length;
-      $('#found').textContent = q.length ? n ? t('found', { n }) : t('noRes') : ''; const g = $$('.group', $('#' + kind))[0]; if (!q.length) mark(g.id) };
+      btns.forEach(b => b.setAttribute('aria-pressed', !q.length && b.dataset.kind == kind)); cats.forEach(a => a.hidden = !!q.length || a.dataset.k != kind || $(a.hash).hidden); $('.cats').hidden = !!q.length;
+      $('#found').textContent = q.length ? n ? t('found', { n }) : t('noRes') : ''; const g = $('.group:not([hidden])', $('#' + kind)); if (!q.length && g) mark(g.id);
+      const fb = $('#filB'), fx = $('#filtro'); fb.textContent = t('alT') + (act.size ? ` (${act.size})` : ''); fb.classList.toggle('line', !act.size); fx.hidden = !act.size; if ($('#today')) $('#today').classList.toggle('fuera', !!act.size);
+      fx.innerHTML = act.size ? `<p><strong>${esc(cuenta())}</strong></p>${!q.length && !g ? `<p>${t('fN')}</p>` : ''}${q.length || kind != 'comida' ? `<p>${t('fD')}</p>` : ''}<p>${t('fG')}</p><button type="button" class="btn line" data-nofil>${t('fQ')}</button>` : '' };
     on(se, 'input', () => { show(); if (scrollY > list.offsetTop - 160) scrollTo({ top: list.offsetTop - 170, behavior: 'auto' }) });
     btns.forEach(b => on(b, 'click', () => { kind = b.dataset.kind; se.value = ''; show(); if (scrollY > list.offsetTop - 200) scrollTo({ top: list.offsetTop - 190, behavior: 'auto' }) }));
-    on(window, 'scroll', () => { io ||= requestAnimationFrame(() => { io = 0; if (se.value) return; const lim = 60 + $('.tools').offsetHeight + 60; let cur; $$('.group', $('#' + kind)).forEach(g => { if (!cur || g.getBoundingClientRect().top < lim) cur = g }); mark(cur.id) }) }, { passive: true });
+    on(window, 'scroll', () => { io ||= requestAnimationFrame(() => { io = 0; if (se.value) return; const lim = 60 + $('.tools').offsetHeight + 60; let cur; $$('.group:not([hidden])', $('#' + kind)).forEach(g => { if (!cur || g.getBoundingClientRect().top < lim) cur = g }); if (cur) mark(cur.id) }) }, { passive: true });
     cats.forEach(a => on(a, 'click', () => mark(a.hash.slice(1))));
     window.paraliaGoto = h => { const g = h && document.getElementById(h); if (g && g.closest('.kind')) { kind = g.closest('.kind').id; se.value = ''; show(); g.scrollIntoView({ behavior: 'auto' }); mark(h); return true } };
     show(); if (location.hash) paraliaGoto(location.hash.slice(1)); if (paso?.q) { se.value = paso.q; show() }
     // En móvil, el buscador se esconde bajo la cabecera al bajar y vuelve al subir. No cambia la altura, así que no hay saltos.
     { const tl = $('.tools'), sb = $('.tools .wrap>div'); let y0 = scrollY; const fija = () => { const m = innerWidth < 900; tl.style.setProperty('--hide', (m ? sb.offsetHeight + 8 : 0) + 'px') }; fija(); on(window, 'resize', fija);
-      on(window, 'scroll', () => { const y = scrollY, d = y - y0; if (Math.abs(d) < 8) return; y0 = y; tl.classList.toggle('corta', d > 0 && y > list.offsetTop - 180 && !se.value && document.activeElement != se) }, { passive: true }); on(se, 'focus', () => tl.classList.remove('corta')) } if (new URLSearchParams(location.search).has('imprimir')) setTimeout(() => print(), 600);
+      on(window, 'scroll', () => { const y = scrollY, d = y - y0; if (Math.abs(d) < 8) return; y0 = y; tl.classList.toggle('corta', d > 0 && y > list.offsetTop - 180 && !act.size && !se.value && document.activeElement != se) }, { passive: true }); on(se, 'focus', () => tl.classList.remove('corta')) } if (new URLSearchParams(location.search).has('imprimir')) setTimeout(() => print(), 600);
 
     const item = Object.fromEntries(dish.map(d => { const b = $('b', d); return [d.dataset.id, { es: b.dataset.es, n: b.textContent, p: d.dataset.p === '' ? null : +d.dataset.p, pp: 'pp' in d.dataset, d }] }));
     const sel = new Map((store.get('paralia-lista') || []).filter(([k, v]) => item[k] && !item[k].d.classList.contains('off') && v > 0)), mine = $('#mine'), dl = $('#pick');
@@ -155,6 +161,22 @@ window.paraliaInit = () => {
     on(mine, 'click', () => { draw(); dl.showModal() });
     on(dl, 'click', e => { const b = e.target.closest('button'); if (!b) return; if ('clear' in b.dataset) { sel.clear(); sync(); draw(); $('#pickH').focus() } else if (b.dataset.k) { const { k, d } = b.dataset, q = sel.get(k) + +d; q < (item[k].pp ? 2 : 1) ? sel.delete(k) : sel.set(k, q); sync(); const tot = draw(); ($(`[data-k="${k}"][data-d="${d}"]`, dl) || $('#pickH')).focus(); $('#live').textContent = `${sel.get(k) || 0} × ${item[k].n}. ${t('total')}: ${tot}` } });
     sync();
+
+    // Ficha del plato
+    const fd = $('#fic'), suma = k => { const x = item[k]; sel.set(k, sel.has(k) ? sel.get(k) + 1 : x.pp ? 2 : 1); sync() };
+    const ficha = k => { const x = item[k], d = x.d, im = $('.ver img', d), de = $('.txt small:not(.wait)', d), ing = d.closest('#cocteles') && de ? de.textContent : '', q = sel.get(k), li = (h, a) => a.length ? `<div><dt>${h}</dt><dd>${esc(lf(a))}</dd></div>` : '';
+      fd.innerHTML = `<div class="fimg">${im ? `<img src="${im.src.replace('-p.webp', '.webp')}" alt="${esc(x.n)}" width="400" height="400">` : $('.ver', d).innerHTML}</div><div class="ftxt">${im && !('fo' in d.dataset) ? '' : `<p class="mini">${t(im ? 'ficFoto' : 'ficIlu')}</p>`}<h2 id="ficH" tabindex="-1">${esc(x.n)}</h2>${x.n != x.es ? `<p class="soft" lang="es">${esc(x.es)}</p>` : ''}<div class="fpr">${$('.price', d).innerHTML}</div>${D.fichas[k] ? `<p>${esc(D.fichas[k])}</p>` : ''}${ing ? `<p>${esc(ing)}</p>` : ''}<h3>${t('alT')}</h3><dl class="fal">${li(t('contains'), d._a)}${li(t('alPc'), d._y)}${li(t('alTr'), d._t.filter(a => !d._a.includes(a) && !d._y.includes(a)))}</dl>${d._a.length ? '' : `<p>${t('noAl')}.</p>`}<p class="soft">${t('alAv')}</p>${D.fichas[k] && D.ejemplo.includes(k) ? `<p class="mini">${t('ficEj')}</p>` : ''}<div class="cta">${d.classList.contains('off') ? `<p class="wait">${t('soldOut')}</p>` : `<button class="btn" data-mas="${k}">${q ? t('inL', { n: q }) + ' +' : t('addB')}</button>`}<button class="btn line" data-close>${t('close')}</button></div></div>` };
+    on(list, 'click', e => { if (e.target.closest('.rnd,a')) return; const d = e.target.closest('.dish'); if (!d || !$('.ver', d) || !e.target.closest('.ver,.txt') || String(getSelection())) return; ficha(d.dataset.id); fd.showModal(); fd.scrollTop = 0; $('#ficH').focus() });
+    on(fd, 'click', e => { const b = e.target.closest('[data-mas]'); if (b) { const k = b.dataset.mas; suma(k); b.textContent = t('inL', { n: sel.get(k) }) + ' +' } });
+
+    // Ventana del filtro
+    const fl = $('#fil'), chip = (k, h) => `<button type="button" class="chip" data-al="${k}" aria-pressed="${[...k].every(x => act.has(x))}">${h}</button>`;
+    const pint = foco => { fl.innerHTML = `<h2 id="filH" tabindex="-1">${t('fH')}</h2><p>${t('fP')}</p><div class="chips">${chip('CM', `<b>${t('fM')}</b><small>${t('fMs')}</small>`)}${ORD.map(k => chip(k, esc(D.al[k]))).join('')}</div><p class="mini">${t('fG')}</p><div class="cta"><p class="fres" role="status">${act.size ? esc(cuenta()) : ''}</p><button class="btn" data-close>${t('fV')}</button>${act.size ? `<button class="btn line" data-nofil>${t('fQ')}</button>` : ''}</div>`; if (foco) $(`[data-al="${foco}"]`, fl)?.focus() };
+    const sinFiltro = () => { act.clear(); show() };
+    on($('#filB'), 'click', () => { pint(); fl.showModal(); $('#filH').focus() });
+    on(fl, 'click', e => { const b = e.target.closest('button'); if (!b) return; if ('nofil' in b.dataset) { sinFiltro(); pint(); $('#filH').focus() } else if (b.dataset.al) { const k = b.dataset.al, y = b.getAttribute('aria-pressed') == 'true'; [...k].forEach(x => y ? act.delete(x) : act.add(x)); show(); const s = fl.scrollTop; pint(k); fl.scrollTop = s } });
+    on(fl, 'close', () => { if (act.size) scrollTo({ top: list.offsetTop - $('.tools').offsetHeight - 64, behavior: 'auto' }) });
+    on($('#filtro'), 'click', e => { if (e.target.closest('[data-nofil]')) { sinFiltro(); $('#filB').focus() } });
   }
 };
 if (document.getElementById('datos')) paraliaInit();

@@ -1284,5 +1284,165 @@
   "Reisgerichte kosten ab {a} pro Person, Fisch ab {b}, Burger ab {c} und Cocktails ab {d}.",
   "I risi partono da {a} a persona, il pesce da {b}, gli hamburger da {c} e i cocktail da {d}.",
   "Els arrossos costen des de {a} per persona, el peix des de {b}, les hamburgueses des de {c} i els còctels des de {d}."
+ ],
+ "fic": [
+  "Ver más de {n}",
+  "More about {n}",
+  "En savoir plus : {n}",
+  "Mehr zu {n}",
+  "Scopri di più: {n}",
+  "Veure més de {n}"
+ ],
+ "ficEj": [
+  "Descripción de ejemplo, por validar con el restaurante.",
+  "Sample description, to be checked with the restaurant.",
+  "Description d’exemple, à valider avec le restaurant.",
+  "Beispieltext, vom Restaurant noch zu prüfen.",
+  "Descrizione di esempio, da verificare con il ristorante.",
+  "Descripció d’exemple, per validar amb el restaurant."
+ ],
+ "ficIlu": [
+  "Ilustración. Foto del plato pendiente.",
+  "Illustration. Photo of the dish to come.",
+  "Illustration. Photo du plat à venir.",
+  "Illustration. Foto des Gerichts folgt.",
+  "Illustrazione. Foto del piatto in arrivo.",
+  "Il·lustració. Foto del plat pendent."
+ ],
+ "ficFoto": [
+  "Foto orientativa.",
+  "Photo for guidance only.",
+  "Photo non contractuelle.",
+  "Foto nur zur Orientierung.",
+  "Foto indicativa.",
+  "Foto orientativa."
+ ],
+ "alT": [
+  "Alérgenos",
+  "Allergens",
+  "Allergènes",
+  "Allergene",
+  "Allergeni",
+  "Al·lèrgens"
+ ],
+ "alPc": [
+  "Por confirmar con cocina",
+  "To confirm with the kitchen",
+  "À confirmer avec la cuisine",
+  "Mit der Küche zu klären",
+  "Da confermare con la cucina",
+  "Per confirmar amb la cuina"
+ ],
+ "alTr": [
+  "Puede tener trazas de",
+  "May contain traces of",
+  "Peut contenir des traces de",
+  "Kann Spuren enthalten von",
+  "Può contenere tracce di",
+  "Pot tenir traces de"
+ ],
+ "alAv": [
+  "Dilo siempre al personal antes de pedir.",
+  "Always tell the staff before ordering.",
+  "Prévenez toujours le personnel avant de commander.",
+  "Sag dem Personal vor dem Bestellen immer Bescheid.",
+  "Avvisa sempre il personale prima di ordinare.",
+  "Digues-ho sempre al personal abans de demanar."
+ ],
+ "addB": [
+  "Añadir a mi lista",
+  "Add to my list",
+  "Ajouter à ma liste",
+  "Auf meine Liste",
+  "Aggiungi alla mia lista",
+  "Afegir a la meva llista"
+ ],
+ "inL": [
+  "En tu lista: {n}",
+  "On your list: {n}",
+  "Dans votre liste : {n}",
+  "Auf deiner Liste: {n}",
+  "Nella tua lista: {n}",
+  "A la teva llista: {n}"
+ ],
+ "fH": [
+  "¿Qué no puedes comer?",
+  "What can’t you eat?",
+  "Que ne pouvez-vous pas manger ?",
+  "Was verträgst du nicht?",
+  "Cosa non puoi mangiare?",
+  "Què no pots menjar?"
+ ],
+ "fP": [
+  "Quitamos de la carta los platos que lo llevan, los que pueden llevarlo y los que no lo indican.",
+  "We remove dishes that contain it, might contain it or don’t say.",
+  "Nous retirons les plats qui en contiennent, peuvent en contenir ou ne le précisent pas.",
+  "Wir blenden Gerichte aus, die es enthalten, enthalten können oder keine Angabe haben.",
+  "Togliamo i piatti che lo contengono, possono contenerlo o non lo indicano.",
+  "Llevam de la carta els plats que en duen, els que en poden dur i els que no ho indiquen."
+ ],
+ "fM": [
+  "Marisco",
+  "Shellfish",
+  "Fruits de mer",
+  "Meeresfrüchte",
+  "Frutti di mare",
+  "Marisc"
+ ],
+ "fMs": [
+  "crustáceos y moluscos",
+  "crustaceans and molluscs",
+  "crustacés et mollusques",
+  "Krebs- und Weichtiere",
+  "crostacei e molluschi",
+  "crustacis i mol·luscs"
+ ],
+ "fV": [
+  "Ver la carta",
+  "Show the menu",
+  "Voir la carte",
+  "Karte anzeigen",
+  "Mostra il menù",
+  "Veure la carta"
+ ],
+ "fQ": [
+  "Quitar el filtro",
+  "Clear filter",
+  "Retirer le filtre",
+  "Filter entfernen",
+  "Togli il filtro",
+  "Llevar el filtre"
+ ],
+ "fR": [
+  "Sin {a}: quedan {n} platos de comida y hemos quitado {q}.",
+  "Without {a}: {n} food dishes left, {q} removed.",
+  "Sans {a} : {n} plats restants, {q} retirés.",
+  "Ohne {a}: {n} Speisen übrig, {q} ausgeblendet.",
+  "Senza {a}: restano {n} piatti, {q} tolti.",
+  "Sense {a}: queden {n} plats de menjar i n’hem llevat {q}."
+ ],
+ "fG": [
+  "Es una ayuda, no una garantía: en cocina puede haber trazas. Dilo siempre al personal.",
+  "This is a guide, not a guarantee: the kitchen may have traces. Always tell the staff.",
+  "C’est une aide, pas une garantie : des traces sont possibles en cuisine. Prévenez toujours le personnel.",
+  "Nur eine Hilfe, keine Garantie: In der Küche sind Spuren möglich. Sag dem Personal immer Bescheid.",
+  "È un aiuto, non una garanzia: in cucina possono esserci tracce. Avvisa sempre il personale.",
+  "És una ajuda, no una garantia: a la cuina hi pot haver traces. Digues-ho sempre al personal."
+ ],
+ "fD": [
+  "Vinos y cócteles no llevan los alérgenos indicados. Pregunta antes de pedir.",
+  "Allergens aren’t stated for wines and cocktails. Ask before ordering.",
+  "Les allergènes ne sont pas indiqués pour les vins et cocktails. Demandez avant de commander.",
+  "Bei Weinen und Cocktails sind keine Allergene angegeben. Frag vor dem Bestellen.",
+  "Per vini e cocktail gli allergeni non sono indicati. Chiedi prima di ordinare.",
+  "Els vins i còctels no duen els al·lèrgens indicats. Demana abans de triar."
+ ],
+ "fN": [
+  "No queda ningún plato con ese filtro. Pregunta al personal qué te pueden preparar.",
+  "No dishes left with that filter. Ask the staff what they can prepare.",
+  "Aucun plat avec ce filtre. Demandez au personnel ce qu’il peut préparer.",
+  "Kein Gericht passt zu diesem Filter. Frag das Personal, was möglich ist.",
+  "Nessun piatto con questo filtro. Chiedi al personale cosa possono prepararti.",
+  "No queda cap plat amb aquest filtre. Demana al personal què et poden preparar."
  ]
 }

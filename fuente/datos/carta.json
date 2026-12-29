@@ -140,7 +140,9 @@
        "S",
        "C",
        "P"
-      ]
+      ],
+      "foto": "mejillones",
+      "fotoOrientativa": true
      },
      {
       "id": "gamba-frita-con-tempura-negra",
@@ -380,7 +382,9 @@
       "precio": 24.5,
       "alergenos": [
        "S"
-      ]
+      ],
+      "foto": "arroz-marisco",
+      "fotoOrientativa": true
      },
      {
       "id": "paella-mixta",
@@ -440,7 +444,9 @@
       "precio": 22.5,
       "alergenos": [
        "S"
-      ]
+      ],
+      "foto": "paella",
+      "fotoOrientativa": true
      },
      {
       "id": "arroz-de-solomillo-de-ternera",
@@ -473,6 +479,14 @@
        "S"
       ]
      }
+    ],
+    "trazas": [
+     "C",
+     "P",
+     "J",
+     "H",
+     "O",
+     "M"
     ]
    },
    {
@@ -1995,7 +2009,9 @@
        "Rom, cafè, mango, llimona i suc tropical"
       ],
       "precio": 11,
-      "porConfirmar": true
+      "porConfirmar": true,
+      "foto": "coctel-pina",
+      "fotoOrientativa": true
      },
      {
       "id": "pa-garillonga",
